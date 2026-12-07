@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-06T18:02:15.116Z",
+  "gerado_em": "2026-12-07T23:05:57.580Z",
   "filmes": [
     {
       "tmdb_id": 1600653,
@@ -72,7 +72,7 @@
         "Charli xcx",
         "Daniel Brühl"
       ],
-      "diretor": "Cathy Yan",
+      "diretor": "閻羽茜",
       "generos": [
         "Comédia",
         "Drama"
@@ -86,7 +86,7 @@
         "en"
       ],
       "duracao": 89,
-      "rt_critica": null,
+      "rt_critica": 45,
       "rt_publico": null,
       "metacritic": null,
       "imdb_publico": null,
@@ -94,7 +94,7 @@
       "historico": [],
       "pico_rt": null,
       "pico_metacritic": null,
-      "atual_rt": null,
+      "atual_rt": 45,
       "atual_metacritic": null,
       "disponibilidade_br": {
         "estado": "streaming",
@@ -116,6 +116,58 @@
         "imdb": "https://www.imdb.com/title/tt34382912/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Gallerist",
         "metacritic": "https://www.metacritic.com/search/The%20Gallerist/"
+      }
+    },
+    {
+      "tmdb_id": 1078446,
+      "imdb_id": "tt32432428",
+      "titulo_original": "Violent Night 2",
+      "titulo_ingles": "Violent Night 2",
+      "ano": 2026,
+      "data_lancamento": "2026-12-02",
+      "data_qualificacao": "",
+      "sinopse_pt": "O Papai Noel se encontra preso em um shopping, em Nova Jersey, e isolado do Polo Norte. Ele precisa fazer justiça à sua maneira contra um implacável Senhor do Crime e seus capangas, que invadem o estabelecimento.",
+      "elenco": [
+        "David Harbour",
+        "Jared Harris",
+        "Daniela Melchior",
+        "Kristen Bell",
+        "Joe Pantoliano",
+        "Maxwell Jacob Friedman",
+        "Andrew Bachelor",
+        "Maggie Robertson"
+      ],
+      "diretor": "Tommy Wirkola",
+      "generos": [
+        "Ação",
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/e2olETeXHDasOr30feVU7JCxFJN.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en",
+        "de"
+      ],
+      "duracao": 110,
+      "rt_critica": 43,
+      "rt_publico": null,
+      "metacritic": 48,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": 43,
+      "atual_metacritic": 48,
+      "disponibilidade_br": {
+        "estado": "cinema"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt32432428/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Violent%20Night%202",
+        "metacritic": "https://www.metacritic.com/search/Violent%20Night%202/"
       }
     },
     {
@@ -181,58 +233,6 @@
         "imdb": "https://www.imdb.com/title/tt34691287/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=In%20a%20Holidaze",
         "metacritic": "https://www.metacritic.com/search/In%20a%20Holidaze/"
-      }
-    },
-    {
-      "tmdb_id": 1078446,
-      "imdb_id": "tt32432428",
-      "titulo_original": "Violent Night 2",
-      "titulo_ingles": "Violent Night 2",
-      "ano": 2026,
-      "data_lancamento": "2026-12-02",
-      "data_qualificacao": "",
-      "sinopse_pt": "O Papai Noel se encontra preso em um shopping, em Nova Jersey, e isolado do Polo Norte. Ele precisa fazer justiça à sua maneira contra um implacável Senhor do Crime e seus capangas, que invadem o estabelecimento.",
-      "elenco": [
-        "David Harbour",
-        "Kristen Bell",
-        "Daniela Melchior",
-        "Jared Harris",
-        "Joe Pantoliano",
-        "Maxwell Jacob Friedman",
-        "Andrew Bachelor",
-        "Maggie Robertson"
-      ],
-      "diretor": "Tommy Wirkola",
-      "generos": [
-        "Ação",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/e2olETeXHDasOr30feVU7JCxFJN.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en",
-        "de"
-      ],
-      "duracao": 110,
-      "rt_critica": 43,
-      "rt_publico": null,
-      "metacritic": 48,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": 43,
-      "atual_metacritic": 48,
-      "disponibilidade_br": {
-        "estado": "cinema"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt32432428/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Violent%20Night%202",
-        "metacritic": "https://www.metacritic.com/search/Violent%20Night%202/"
       }
     },
     {
@@ -475,61 +475,6 @@
       }
     },
     {
-      "tmdb_id": 1538497,
-      "imdb_id": "tt38077943",
-      "titulo_original": "Hexed",
-      "titulo_ingles": "Hexed",
-      "ano": 2026,
-      "data_lancamento": "2026-11-25",
-      "data_qualificacao": "",
-      "sinopse_pt": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser poderes mágicos, transformando suas vidas e revelando um reino mágico oculto.",
-      "elenco": [
-        "Hailee Steinfeld",
-        "Rashida Jones",
-        "Jodie Foster",
-        "Walton Goggins",
-        "Henry Winkler",
-        "Dan Stevens",
-        "Brett Gelman",
-        "Tracey Ullman"
-      ],
-      "diretor": "Jason Hand, Fawn Veerasunthorn",
-      "generos": [
-        "Animação",
-        "Aventura",
-        "Fantasia",
-        "Família",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/lhDdE2Uvis4Khtr1o366cAbnb57.jpg",
-      "pais": [
-        "US",
-        "CA"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 103,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "cinema"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt38077943/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Hexed",
-        "metacritic": "https://www.metacritic.com/search/Hexed/"
-      }
-    },
-    {
       "tmdb_id": 1280115,
       "imdb_id": "tt32213169",
       "titulo_original": "Way of the Warrior Kid",
@@ -560,7 +505,7 @@
         "en"
       ],
       "duracao": 107,
-      "rt_critica": null,
+      "rt_critica": 27,
       "rt_publico": null,
       "metacritic": null,
       "imdb_publico": null,
@@ -568,7 +513,7 @@
       "historico": [],
       "pico_rt": null,
       "pico_metacritic": null,
-      "atual_rt": null,
+      "atual_rt": 27,
       "atual_metacritic": null,
       "disponibilidade_br": {
         "estado": "streaming",
@@ -830,38 +775,37 @@
       }
     },
     {
-      "tmdb_id": 1551025,
-      "imdb_id": "tt6611324",
-      "titulo_original": "Guarding Stars",
-      "titulo_ingles": "Guarding Stars",
+      "tmdb_id": 1502759,
+      "imdb_id": "tt37424290",
+      "titulo_original": "Jupiter",
+      "titulo_ingles": "Jupiter",
       "ano": 2026,
       "data_lancamento": "2026-11-18",
       "data_qualificacao": "",
-      "sinopse_pt": "Uma guarda-costas pragmática tem que proteger um ator de Hollywood durante as festas de fim de ano, mas o clima esquenta, segredos vêm à tona e o Natal fica bem mais complicado.",
+      "sinopse_pt": "",
       "elenco": [
-        "Leighton Meester",
-        "Jared Padalecki",
-        "Andie MacDowell",
-        "Noah LaLonde",
-        "Shaun Johnston",
-        "Toby Sandeman",
-        "Rachael Ancheril",
-        "Phil Brooks"
+        "Denis Ménochet",
+        "Ella Rumpf",
+        "Céline Sallette",
+        "Dominique Blanc",
+        "Reda Kateb",
+        "André Dussollier",
+        "Frédéric Pierrot",
+        "Cédric Kahn"
       ],
-      "diretor": "Elizabeth Allen Rosenbaum",
+      "diretor": "Alexandre Smia",
       "generos": [
-        "Romance",
-        "Comédia"
+        "Drama",
+        "Thriller"
       ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/lcjabMgrRfWGs81vq9vGK0tERDo.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/cl7wDxqCkEy0IEuvVq47SrH6dn3.jpg",
       "pais": [
-        "US"
+        "FR"
       ],
       "idiomas": [
-        "en",
-        "ur"
+        "fr"
       ],
-      "duracao": 109,
+      "duracao": 87,
       "rt_critica": null,
       "rt_publico": null,
       "metacritic": null,
@@ -873,25 +817,62 @@
       "atual_rt": null,
       "atual_metacritic": null,
       "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1551025-guarding-stars/watch?locale=BR"
+        "estado": "nao_lancado"
       },
       "links": {
-        "imdb": "https://www.imdb.com/title/tt6611324/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Guarding%20Stars",
-        "metacritic": "https://www.metacritic.com/search/Guarding%20Stars/"
+        "imdb": "https://www.imdb.com/title/tt37424290/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Jupiter",
+        "metacritic": "https://www.metacritic.com/search/Jupiter/"
+      }
+    },
+    {
+      "tmdb_id": 1613021,
+      "imdb_id": "tt39314834",
+      "titulo_original": "Camembert",
+      "titulo_ingles": "Camembert",
+      "ano": 2026,
+      "data_lancamento": "2026-11-18",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Kristin Scott Thomas",
+        "Alex Lutz",
+        "Pascale Arbillot",
+        "Bernard Le Coq",
+        "Guillermo Guiz",
+        "Bertrand Goncalves",
+        "Anaïde Rozam",
+        "Sacha Vanbockestal"
+      ],
+      "diretor": "Matthieu Rumani, Nicolas Slomka",
+      "generos": [
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/6SXZREznWh5vAQCcndzRuu2Q3Se.jpg",
+      "pais": [
+        "FR"
+      ],
+      "idiomas": [
+        "fr"
+      ],
+      "duracao": 91,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt39314834/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Camembert",
+        "metacritic": "https://www.metacritic.com/search/Camembert/"
       }
     },
     {
@@ -959,36 +940,38 @@
       }
     },
     {
-      "tmdb_id": 1613021,
-      "imdb_id": "tt39314834",
-      "titulo_original": "Camembert",
-      "titulo_ingles": "Camembert",
+      "tmdb_id": 1551025,
+      "imdb_id": "tt6611324",
+      "titulo_original": "Guarding Stars",
+      "titulo_ingles": "Guarding Stars",
       "ano": 2026,
       "data_lancamento": "2026-11-18",
       "data_qualificacao": "",
-      "sinopse_pt": "",
+      "sinopse_pt": "Uma guarda-costas pragmática tem que proteger um ator de Hollywood durante as festas de fim de ano, mas o clima esquenta, segredos vêm à tona e o Natal fica bem mais complicado.",
       "elenco": [
-        "Kristin Scott Thomas",
-        "Alex Lutz",
-        "Pascale Arbillot",
-        "Bernard Le Coq",
-        "Guillermo Guiz",
-        "Bertrand Goncalves",
-        "Anaïde Rozam",
-        "Sacha Vanbockestal"
+        "Leighton Meester",
+        "Jared Padalecki",
+        "Andie MacDowell",
+        "Noah LaLonde",
+        "Shaun Johnston",
+        "Toby Sandeman",
+        "Rachael Ancheril",
+        "Phil Brooks"
       ],
-      "diretor": "Matthieu Rumani, Nicolas Slomka",
+      "diretor": "Elizabeth Allen Rosenbaum",
       "generos": [
+        "Romance",
         "Comédia"
       ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/6SXZREznWh5vAQCcndzRuu2Q3Se.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/lcjabMgrRfWGs81vq9vGK0tERDo.jpg",
       "pais": [
-        "FR"
+        "US"
       ],
       "idiomas": [
-        "fr"
+        "en",
+        "ur"
       ],
-      "duracao": 91,
+      "duracao": 109,
       "rt_critica": null,
       "rt_publico": null,
       "metacritic": null,
@@ -1000,116 +983,25 @@
       "atual_rt": null,
       "atual_metacritic": null,
       "disponibilidade_br": {
-        "estado": "nao_lancado"
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1551025-guarding-stars/watch?locale=BR"
       },
       "links": {
-        "imdb": "https://www.imdb.com/title/tt39314834/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Camembert",
-        "metacritic": "https://www.metacritic.com/search/Camembert/"
-      }
-    },
-    {
-      "tmdb_id": 1300968,
-      "imdb_id": "tt32558705",
-      "titulo_original": "The Hunger Games: Sunrise on the Reaping",
-      "titulo_ingles": "The Hunger Games: Sunrise on the Reaping",
-      "ano": 2026,
-      "data_lancamento": "2026-11-18",
-      "data_qualificacao": "",
-      "sinopse_pt": "Revisite o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
-      "elenco": [
-        "Joseph Zada",
-        "Jesse Plemons",
-        "Mckenna Grace",
-        "Ralph Fiennes",
-        "Glenn Close",
-        "Whitney Peak",
-        "Elle Fanning",
-        "Kieran Culkin"
-      ],
-      "diretor": "Francis Lawrence",
-      "generos": [
-        "Ficção científica",
-        "Ação",
-        "Aventura"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/ibZ6GSHtCeC7fLDJ2uyXNemgYwr.jpg",
-      "pais": [
-        "US",
-        "DE"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 158,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": 56,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": 56,
-      "disponibilidade_br": {
-        "estado": "cinema"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt32558705/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Hunger%20Games%3A%20Sunrise%20on%20the%20Reaping",
-        "metacritic": "https://www.metacritic.com/search/The%20Hunger%20Games%3A%20Sunrise%20on%20the%20Reaping/"
-      }
-    },
-    {
-      "tmdb_id": 1502759,
-      "imdb_id": "tt37424290",
-      "titulo_original": "Jupiter",
-      "titulo_ingles": "Jupiter",
-      "ano": 2026,
-      "data_lancamento": "2026-11-18",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Denis Ménochet",
-        "Ella Rumpf",
-        "Céline Sallette",
-        "Dominique Blanc",
-        "Reda Kateb",
-        "André Dussollier",
-        "Frédéric Pierrot",
-        "Cédric Kahn"
-      ],
-      "diretor": "Alexandre Smia",
-      "generos": [
-        "Drama",
-        "Thriller"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/cl7wDxqCkEy0IEuvVq47SrH6dn3.jpg",
-      "pais": [
-        "FR"
-      ],
-      "idiomas": [
-        "fr"
-      ],
-      "duracao": 87,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt37424290/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Jupiter",
-        "metacritic": "https://www.metacritic.com/search/Jupiter/"
+        "imdb": "https://www.imdb.com/title/tt6611324/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Guarding%20Stars",
+        "metacritic": "https://www.metacritic.com/search/Guarding%20Stars/"
       }
     },
     {
@@ -1328,7 +1220,7 @@
         "en"
       ],
       "duracao": 113,
-      "rt_critica": null,
+      "rt_critica": 55,
       "rt_publico": null,
       "metacritic": null,
       "imdb_publico": null,
@@ -1336,7 +1228,7 @@
       "historico": [],
       "pico_rt": null,
       "pico_metacritic": null,
-      "atual_rt": null,
+      "atual_rt": 55,
       "atual_metacritic": null,
       "disponibilidade_br": {
         "estado": "streaming",
@@ -1358,58 +1250,6 @@
         "imdb": "https://www.imdb.com/title/tt38213251/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Heartland",
         "metacritic": "https://www.metacritic.com/search/Heartland/"
-      }
-    },
-    {
-      "tmdb_id": 1615596,
-      "imdb_id": "tt38258118",
-      "titulo_original": "Best Pancakes in the County",
-      "titulo_ingles": "Best Pancakes in the County",
-      "ano": 2026,
-      "data_lancamento": "2026-11-12",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Nicolas Cage",
-        "Justin Long",
-        "Shelley Hennig",
-        "Ravi Patel",
-        "Brandon Mychal Smith",
-        "Kelly Greyson",
-        "Jaylen Moore",
-        "Michael Sirow"
-      ],
-      "diretor": "Ken Sanzel",
-      "generos": [
-        "Ação",
-        "Thriller",
-        "Crime"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/qHBwf1eAY5CJVywGHKQbE5Lpmit.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 91,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt38258118/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Best%20Pancakes%20in%20the%20County",
-        "metacritic": "https://www.metacritic.com/search/Best%20Pancakes%20in%20the%20County/"
       }
     },
     {
@@ -1542,6 +1382,108 @@
       }
     },
     {
+      "tmdb_id": 1615596,
+      "imdb_id": "tt38258118",
+      "titulo_original": "Best Pancakes in the County",
+      "titulo_ingles": "Best Pancakes in the County",
+      "ano": 2026,
+      "data_lancamento": "2026-11-12",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Nicolas Cage",
+        "Justin Long",
+        "Shelley Hennig",
+        "Ravi Patel",
+        "Brandon Mychal Smith",
+        "Kelly Greyson",
+        "Jaylen Moore",
+        "Michael Sirow"
+      ],
+      "diretor": "Ken Sanzel",
+      "generos": [
+        "Ação",
+        "Thriller",
+        "Crime"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/qHBwf1eAY5CJVywGHKQbE5Lpmit.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 91,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt38258118/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Best%20Pancakes%20in%20the%20County",
+        "metacritic": "https://www.metacritic.com/search/Best%20Pancakes%20in%20the%20County/"
+      }
+    },
+    {
+      "tmdb_id": 1544126,
+      "imdb_id": "tt38281377",
+      "titulo_original": "Il rumore delle cose nuove",
+      "titulo_ingles": "The Noise of New Things",
+      "ano": 2026,
+      "data_lancamento": "2026-11-12",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Edoardo Pesce",
+        "Stefano Accorsi",
+        "Emanuela Fanelli",
+        "Lino Musella",
+        "Claudia Pandolfi",
+        "Claudio Santamaria",
+        "Vittoria Puccini",
+        "Rolando Ravello"
+      ],
+      "diretor": "Paolo Genovese",
+      "generos": [
+        "Drama"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/2Wq59OquoiAmgs1A86FfJcnzxfs.jpg",
+      "pais": [
+        "IT"
+      ],
+      "idiomas": [
+        "it"
+      ],
+      "duracao": 113,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt38281377/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Noise%20of%20New%20Things",
+        "metacritic": "https://www.metacritic.com/search/The%20Noise%20of%20New%20Things/"
+      }
+    },
+    {
       "tmdb_id": 1780407,
       "imdb_id": "tt47791876",
       "titulo_original": "Snoopy Presents: 12 Days of Snoopy",
@@ -1607,56 +1549,6 @@
       }
     },
     {
-      "tmdb_id": 1544126,
-      "imdb_id": "tt38281377",
-      "titulo_original": "Il rumore delle cose nuove",
-      "titulo_ingles": "The Noise of New Things",
-      "ano": 2026,
-      "data_lancamento": "2026-11-12",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Edoardo Pesce",
-        "Stefano Accorsi",
-        "Emanuela Fanelli",
-        "Lino Musella",
-        "Claudia Pandolfi",
-        "Claudio Santamaria",
-        "Vittoria Puccini",
-        "Rolando Ravello"
-      ],
-      "diretor": "Paolo Genovese",
-      "generos": [
-        "Drama"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/2Wq59OquoiAmgs1A86FfJcnzxfs.jpg",
-      "pais": [
-        "IT"
-      ],
-      "idiomas": [
-        "it"
-      ],
-      "duracao": 113,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt38281377/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Noise%20of%20New%20Things",
-        "metacritic": "https://www.metacritic.com/search/The%20Noise%20of%20New%20Things/"
-      }
-    },
-    {
       "tmdb_id": 1611767,
       "imdb_id": "tt39316936",
       "titulo_original": "Clashing Through the Snow",
@@ -1688,7 +1580,7 @@
         "en"
       ],
       "duracao": 110,
-      "rt_critica": null,
+      "rt_critica": 46,
       "rt_publico": null,
       "metacritic": null,
       "imdb_publico": null,
@@ -1696,7 +1588,7 @@
       "historico": [],
       "pico_rt": null,
       "pico_metacritic": null,
-      "atual_rt": null,
+      "atual_rt": 46,
       "atual_metacritic": null,
       "disponibilidade_br": {
         "estado": "streaming",
@@ -1773,40 +1665,37 @@
       }
     },
     {
-      "tmdb_id": 1616687,
-      "imdb_id": "tt39370926",
-      "titulo_original": "Serangan Balik",
-      "titulo_ingles": "Never Surrender",
+      "tmdb_id": 1193614,
+      "imdb_id": "tt39562962",
+      "titulo_original": "Il faut brûler maman",
+      "titulo_ingles": "Il faut brûler maman",
       "ano": 2026,
       "data_lancamento": "2026-11-11",
       "data_qualificacao": "",
-      "sinopse_pt": "Depois que uma gangue violenta invade sua casa isolada, um veterano atormentado pela culpa e os netos que ele mal conhece precisam unir forças para sobreviver.",
+      "sinopse_pt": "",
       "elenco": [
-        "Lukman Sardi",
-        "Callista Arum",
-        "Sulthan Hamonangan",
-        "Derby Romero",
-        "Donny Alamsyah",
-        "Dennis Adishwara",
-        "Ismi Melinda",
-        "David Hendrawan"
+        "Louise Coldefy",
+        "Julia Piaton",
+        "Artus",
+        "Albert Dupontel",
+        "Johann Dionnet",
+        "Fred Epaud",
+        "Henri Gruvman",
+        "Matthieu Cante"
       ],
-      "diretor": "Sidharta Tata",
+      "diretor": "Albert Dupontel",
       "generos": [
-        "Ação",
-        "Crime",
-        "Thriller"
+        "Comédia",
+        "Drama"
       ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/rIRUvcOFqDaRDdPtyIxZGODfyjx.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/3KDbl3m07R9hsFgM04JetRSJWeR.jpg",
       "pais": [
-        "ID"
+        "FR"
       ],
       "idiomas": [
-        "id",
-        "jv",
-        "en"
+        "fr"
       ],
-      "duracao": 140,
+      "duracao": 0,
       "rt_critica": null,
       "rt_publico": null,
       "metacritic": null,
@@ -1818,25 +1707,12 @@
       "atual_rt": null,
       "atual_metacritic": null,
       "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1616687-serangan-balik/watch?locale=BR"
+        "estado": "nao_lancado"
       },
       "links": {
-        "imdb": "https://www.imdb.com/title/tt39370926/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Never%20Surrender",
-        "metacritic": "https://www.metacritic.com/search/Never%20Surrender/"
+        "imdb": "https://www.imdb.com/title/tt39562962/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Il%20faut%20br%C3%BBler%20maman",
+        "metacritic": "https://www.metacritic.com/search/Il%20faut%20br%C3%BBler%20maman/"
       }
     },
     {
@@ -1969,37 +1845,40 @@
       }
     },
     {
-      "tmdb_id": 1193614,
-      "imdb_id": "tt39562962",
-      "titulo_original": "Il faut brûler maman",
-      "titulo_ingles": "Il faut brûler maman",
+      "tmdb_id": 1616687,
+      "imdb_id": "tt39370926",
+      "titulo_original": "Serangan Balik",
+      "titulo_ingles": "Never Surrender",
       "ano": 2026,
       "data_lancamento": "2026-11-11",
       "data_qualificacao": "",
-      "sinopse_pt": "",
+      "sinopse_pt": "Depois que uma gangue violenta invade sua casa isolada, um veterano atormentado pela culpa e os netos que ele mal conhece precisam unir forças para sobreviver.",
       "elenco": [
-        "Louise Coldefy",
-        "Julia Piaton",
-        "Artus",
-        "Albert Dupontel",
-        "Johann Dionnet",
-        "Fred Epaud",
-        "Henri Gruvman",
-        "Matthieu Cante"
+        "Lukman Sardi",
+        "Callista Arum",
+        "Sulthan Hamonangan",
+        "Derby Romero",
+        "Donny Alamsyah",
+        "Dennis Adishwara",
+        "Ismi Melinda",
+        "David Hendrawan"
       ],
-      "diretor": "Albert Dupontel",
+      "diretor": "Sidharta Tata",
       "generos": [
-        "Comédia",
-        "Drama"
+        "Ação",
+        "Crime",
+        "Thriller"
       ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/3KDbl3m07R9hsFgM04JetRSJWeR.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/rIRUvcOFqDaRDdPtyIxZGODfyjx.jpg",
       "pais": [
-        "FR"
+        "ID"
       ],
       "idiomas": [
-        "fr"
+        "id",
+        "jv",
+        "en"
       ],
-      "duracao": 0,
+      "duracao": 140,
       "rt_critica": null,
       "rt_publico": null,
       "metacritic": null,
@@ -2011,12 +1890,25 @@
       "atual_rt": null,
       "atual_metacritic": null,
       "disponibilidade_br": {
-        "estado": "nao_lancado"
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1616687-serangan-balik/watch?locale=BR"
       },
       "links": {
-        "imdb": "https://www.imdb.com/title/tt39562962/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Il%20faut%20br%C3%BBler%20maman",
-        "metacritic": "https://www.metacritic.com/search/Il%20faut%20br%C3%BBler%20maman/"
+        "imdb": "https://www.imdb.com/title/tt39370926/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Never%20Surrender",
+        "metacritic": "https://www.metacritic.com/search/Never%20Surrender/"
       }
     },
     {
@@ -2052,7 +1944,7 @@
         "en"
       ],
       "duracao": 122,
-      "rt_critica": null,
+      "rt_critica": 42,
       "rt_publico": null,
       "metacritic": null,
       "imdb_publico": null,
@@ -2060,7 +1952,7 @@
       "historico": [],
       "pico_rt": null,
       "pico_metacritic": null,
-      "atual_rt": null,
+      "atual_rt": 42,
       "atual_metacritic": null,
       "disponibilidade_br": {
         "estado": "cinema"
@@ -2069,70 +1961,6 @@
         "imdb": "https://www.imdb.com/title/tt35866986/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=How%20to%20Rob%20a%20Bank",
         "metacritic": "https://www.metacritic.com/search/How%20to%20Rob%20a%20Bank/"
-      }
-    },
-    {
-      "tmdb_id": 1050981,
-      "imdb_id": "tt15095848",
-      "titulo_original": "Being Heumann",
-      "titulo_ingles": "Being Heumann",
-      "ano": 2026,
-      "data_lancamento": "2026-11-06",
-      "data_qualificacao": "",
-      "sinopse_pt": "Firme, exigente e cansada de ser tratada como um fardo, Judy Heumann faz de sua indignação uma revolução. Em 1977, ela e mais de 100 manifestantes pelos direitos das pessoas com deficiência enviam uma mensagem contundente: o sistema é deficiente, não nós.",
-      "elenco": [
-        "Ruth Madeley",
-        "Mark Ruffalo",
-        "Dylan O'Brien",
-        "Madeline Delp",
-        "Roberta Colindrez",
-        "Jon Beavers",
-        "Antwan Tolliver",
-        "Ray Fisher"
-      ],
-      "diretor": "Sian Heder",
-      "generos": [
-        "Drama",
-        "História"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/k9uyh5Fdm2d2cdpNryVvlsnpTnM.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 127,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Apple TV",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
-          },
-          {
-            "nome": "Apple TV Amazon Channel",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/giKLP7saeUA0WykEPRyZUcOVv92.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1050981-being-heumann/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt15095848/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Being%20Heumann",
-        "metacritic": "https://www.metacritic.com/search/Being%20Heumann/"
       }
     },
     {
@@ -2253,108 +2081,6 @@
       }
     },
     {
-      "tmdb_id": 656908,
-      "imdb_id": "tt27988879",
-      "titulo_original": "रामायणम्",
-      "titulo_ingles": "Ramayana: Rise of a Legend",
-      "ano": 2026,
-      "data_lancamento": "2026-11-05",
-      "data_qualificacao": "",
-      "sinopse_pt": "Rama é um príncipe cujo destino é marcado pelo sacrifício, enquanto Ravana é um rei imortal movido pela vingança. Uma profecia une os destinos dos dois.",
-      "elenco": [
-        "Ranbir Kapoor",
-        "Yash",
-        "Sai Pallavi",
-        "Ravi Dubey",
-        "अरुण गोविल",
-        "Shobana",
-        "लारा दत्ता",
-        "Rakul Preet Singh"
-      ],
-      "diretor": "Nitesh Tiwari",
-      "generos": [
-        "Ação",
-        "Aventura",
-        "Drama"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/lV7b3n4tqwlKGUsl72r3fI7COH1.jpg",
-      "pais": [
-        "IN",
-        "GB"
-      ],
-      "idiomas": [
-        "hi",
-        "sa"
-      ],
-      "duracao": 193,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "cinema"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt27988879/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Ramayana%3A%20Rise%20of%20a%20Legend",
-        "metacritic": "https://www.metacritic.com/search/Ramayana%3A%20Rise%20of%20a%20Legend/"
-      }
-    },
-    {
-      "tmdb_id": 1583853,
-      "imdb_id": "tt38984314",
-      "titulo_original": "Se domani non torno",
-      "titulo_ingles": "Se domani non torno",
-      "ano": 2026,
-      "data_lancamento": "2026-11-05",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Sabrina Martina",
-        "Filippo Timi",
-        "Tecla Bossi",
-        "Tommaso Allione",
-        "Paolo Braghetto",
-        "Sarah Biacchi"
-      ],
-      "diretor": "Paola Randi",
-      "generos": [
-        "Drama"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/yfnAxbirYCIm1qP9ZT9LjYIj6DQ.jpg",
-      "pais": [
-        "IT"
-      ],
-      "idiomas": [
-        "it"
-      ],
-      "duracao": 107,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt38984314/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Se%20domani%20non%20torno",
-        "metacritic": "https://www.metacritic.com/search/Se%20domani%20non%20torno/"
-      }
-    },
-    {
       "tmdb_id": 1402181,
       "imdb_id": "tt38192494",
       "titulo_original": "சீன்",
@@ -2362,7 +2088,7 @@
       "ano": 2026,
       "data_lancamento": "2026-11-05",
       "data_qualificacao": "",
-      "sinopse_pt": "Inbaraj, um agente da polícia, é obrigado a regressar da reforma quando um novo caso se assemelha a um que encerrou há vários anos. Desta vez, tem de o resolver com uma equipa caótica e problemática. Enquanto lutam para trabalhar em conjunto e lidar com as reviravoltas do caso, a investigação leva-os numa viagem caótica e imprevisível.",
+      "sinopse_pt": "O policial aposentado Inbaraj é forçado a voltar à ativa quando um novo caso espelha uma investigação que ele encerrou anos atrás. Ao lado de uma equipe caótica e problemática, ele precisa superar os atritos internos e encarar as reviravoltas do crime em uma jornada imprevisível.",
       "elenco": [
         "Suriya",
         "Nazriya Nazim",
@@ -2486,6 +2212,54 @@
       }
     },
     {
+      "tmdb_id": 1583853,
+      "imdb_id": "tt38984314",
+      "titulo_original": "Se domani non torno",
+      "titulo_ingles": "Se domani non torno",
+      "ano": 2026,
+      "data_lancamento": "2026-11-05",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Sabrina Martina",
+        "Filippo Timi",
+        "Tecla Bossi",
+        "Tommaso Allione",
+        "Paolo Braghetto",
+        "Sarah Biacchi"
+      ],
+      "diretor": "Paola Randi",
+      "generos": [
+        "Drama"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/yfnAxbirYCIm1qP9ZT9LjYIj6DQ.jpg",
+      "pais": [
+        "IT"
+      ],
+      "idiomas": [
+        "it"
+      ],
+      "duracao": 107,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt38984314/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Se%20domani%20non%20torno",
+        "metacritic": "https://www.metacritic.com/search/Se%20domani%20non%20torno/"
+      }
+    },
+    {
       "tmdb_id": 1562642,
       "imdb_id": "tt38686316",
       "titulo_original": "Ghost Soldier",
@@ -2538,6 +2312,119 @@
       }
     },
     {
+      "tmdb_id": 1753205,
+      "imdb_id": "tt46000907",
+      "titulo_original": "Rammstein: Live in Mexico City",
+      "titulo_ingles": "Rammstein: Live in Mexico City",
+      "ano": 2026,
+      "data_lancamento": "2026-11-04",
+      "data_qualificacao": "",
+      "sinopse_pt": "Filmado ao longo de três noites lotadas no Foro Sol, com capacidade para 65 mil pessoas, Rammstein - Live in Mexico City registra uma das apresentações mais marcantes da monumental turnê mundial de estádios de cinco anos da banda.",
+      "elenco": [
+        "Till Lindemann",
+        "Richard Kruspe",
+        "Christoph Schneider",
+        "Paul Landers",
+        "Oliver Riedel",
+        "Christian Lorenz"
+      ],
+      "diretor": "Paul Dugdale",
+      "generos": [
+        "Música",
+        "Documentário"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/6M4nPsDpV38qOI62gDmBvJFUx7s.jpg",
+      "pais": [
+        "DE"
+      ],
+      "idiomas": [
+        "de"
+      ],
+      "duracao": 110,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "cinema"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt46000907/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Rammstein%3A%20Live%20in%20Mexico%20City",
+        "metacritic": "https://www.metacritic.com/search/Rammstein%3A%20Live%20in%20Mexico%20City/"
+      }
+    },
+    {
+      "tmdb_id": 1570488,
+      "imdb_id": "tt38515310",
+      "titulo_original": "A Dog's Perfect Christmas",
+      "titulo_ingles": "A Dog's Perfect Christmas",
+      "ano": 2026,
+      "data_lancamento": "2026-11-04",
+      "data_qualificacao": "",
+      "sinopse_pt": "Depois que uma emergência médica separa a família Goss, o determinado cãozinho Winstead faz de tudo para reunir seus humanos antes da véspera de Natal.",
+      "elenco": [
+        "Dennis Quaid",
+        "Milo Ventimiglia",
+        "Brooke Lena Johnson",
+        "Kathleen Rose Perkins",
+        "Jennifer Tilly",
+        "Thomas Haden Church",
+        "Mary Steenburgen",
+        "Ethan Loomis"
+      ],
+      "diretor": "Cathryn Michon",
+      "generos": [
+        "Comédia",
+        "Drama"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/2YhgEEGYOQfl3CzoRcYys8b6JxH.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 102,
+      "rt_critica": 33,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": 33,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1570488-a-dog-s-perfect-christmas/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt38515310/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=A%20Dog's%20Perfect%20Christmas",
+        "metacritic": "https://www.metacritic.com/search/A%20Dog's%20Perfect%20Christmas/"
+      }
+    },
+    {
       "tmdb_id": 1003494,
       "imdb_id": "tt35494574",
       "titulo_original": "L’Affaire Marie-Claire",
@@ -2556,7 +2443,7 @@
         "Xavier Robic",
         "Quentin Gouverneur"
       ],
-      "diretor": "Yvo Muller, Lauriane Escaffre",
+      "diretor": "Lauriane Escaffre, Yvo Muller",
       "generos": [
         "História",
         "Drama"
@@ -2589,39 +2476,39 @@
       }
     },
     {
-      "tmdb_id": 1642568,
-      "imdb_id": "tt40210362",
-      "titulo_original": "The Last Temptation of Becky",
-      "titulo_ingles": "The Last Temptation of Becky",
+      "tmdb_id": 1792170,
+      "imdb_id": "tt13884466",
+      "titulo_original": "Model Citizen",
+      "titulo_ingles": "Model Citizen",
       "ano": 2026,
-      "data_lancamento": "2026-11-04",
+      "data_lancamento": "2026-11-03",
       "data_qualificacao": "",
-      "sinopse_pt": "A agente da CIA Becky se infiltra na Polônia em uma família que administra uma pousada em The Wolf's Lair, um dos bunkers de Hitler na Segunda Guerra Mundial. Aí descobre que o pai dela planeja iniciar o Quarto Reich, e Becky deve detê-lo.",
+      "sinopse_pt": "Com a memória apagada e o passado nebuloso, o ex-policial Steven Bay busca tratamento para sua amnésia enquanto trabalha em uma fazenda isolada. Em vez disso, ele se depara com crescente hostilidade, estranha vigilância e instintos que não consegue controlar completamente. Quando a pressão se torna insuportável, Bay inicia uma busca desesperada pela verdade por trás de sua realidade fragmentada.",
       "elenco": [
-        "Lulu Wilson",
-        "Neil Patrick Harris",
-        "Kate Siegel",
-        "James Urbaniak",
-        "Brandon Flynn",
-        "Catherine Walker",
-        "Aoife Hughes",
-        "Noah Leggott"
+        "Aaron Eckhart",
+        "Emmanuelle Chriqui",
+        "Paul Braunstein",
+        "David Hewlett",
+        "Sebastian Pigott",
+        "Zion Forrest Lee",
+        "Avery Mendillo",
+        "Talia Asseraf"
       ],
-      "diretor": "Jenn Wexler",
+      "diretor": "Tag Mendillo",
       "generos": [
-        "Ação",
-        "Terror",
+        "Crime",
+        "Ficção científica",
         "Thriller"
       ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/nzSx9jiInWGWumMV1n1qyRqrpbq.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
       "pais": [
-        "GB",
-        "US"
+        "US",
+        "CA"
       ],
       "idiomas": [
         "en"
       ],
-      "duracao": 89,
+      "duracao": 93,
       "rt_critica": null,
       "rt_publico": null,
       "metacritic": null,
@@ -2636,9 +2523,9 @@
         "estado": "nao_lancado"
       },
       "links": {
-        "imdb": "https://www.imdb.com/title/tt40210362/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Last%20Temptation%20of%20Becky",
-        "metacritic": "https://www.metacritic.com/search/The%20Last%20Temptation%20of%20Becky/"
+        "imdb": "https://www.imdb.com/title/tt13884466/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Model%20Citizen",
+        "metacritic": "https://www.metacritic.com/search/Model%20Citizen/"
       }
     },
     {
@@ -2697,6 +2584,203 @@
       }
     },
     {
+      "tmdb_id": 1760311,
+      "imdb_id": "tt45922240",
+      "titulo_original": "Barbie in the Nutcracker",
+      "titulo_ingles": "Barbie in the Nutcracker",
+      "ano": 2026,
+      "data_lancamento": "2026-10-31",
+      "data_qualificacao": "",
+      "sinopse_pt": "Nesta nova aventura, Barbie “Brooklyn” Roberts assume o papel da Fada Açucarada e Barbie “Malibu” Roberts estrela como Clara, enquanto viajam por um mundo de sonho musical e mágico cheio de maravilhas.",
+      "elenco": [
+        "Tim Curry",
+        "Tatiana Varria",
+        "America Young",
+        "Ritesh Rajan",
+        "Natalie Lashkari",
+        "Alan Adelberg",
+        "Cassandra Lee Morris",
+        "Carla Renata"
+      ],
+      "diretor": "Bianca Ansems",
+      "generos": [
+        "Animação",
+        "Família",
+        "Fantasia",
+        "Aventura"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/qVtMMzazs31nTcD9UDtDqHAPGvg.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 42,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1760311-barbie-in-the-nutcracker/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt45922240/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Barbie%20in%20the%20Nutcracker",
+        "metacritic": "https://www.metacritic.com/search/Barbie%20in%20the%20Nutcracker/"
+      }
+    },
+    {
+      "tmdb_id": 1813355,
+      "imdb_id": "tt50389959",
+      "titulo_original": "A Story of Derry",
+      "titulo_ingles": "A Story of Derry",
+      "ano": 2026,
+      "data_lancamento": "2026-10-31",
+      "data_qualificacao": "",
+      "sinopse_pt": "Séculos antes da aparição do palhaço Pennywise em Derry, três jovens nativos americanos encontram um aterrorizante espírito ancestral na floresta.",
+      "elenco": [
+        "Kiawentiio",
+        "Isabel DeRoy-Olson",
+        "Michael Podemski-Bedard",
+        "Zahn McClarnon",
+        "MorningStar Angeline",
+        "Brandon Oakes",
+        "Jennifer Podemski",
+        "Eric Trask"
+      ],
+      "diretor": "Tazbah Chavez",
+      "generos": [
+        "Drama",
+        "Terror",
+        "Mistério"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/9duTLm4Xk62wGIWJBfdco9lPHvW.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 29,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "HBO Max",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/skypuy7SXuugIQeYg0IglmzoKaS.png"
+          },
+          {
+            "nome": "HBO Max Amazon Channel",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/64fLWeSyZ1KQZhIdvTdy4QHeWty.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1813355-a-story-of-derry/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt50389959/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=A%20Story%20of%20Derry",
+        "metacritic": "https://www.metacritic.com/search/A%20Story%20of%20Derry/"
+      }
+    },
+    {
+      "tmdb_id": 1571955,
+      "imdb_id": "tt38793125",
+      "titulo_original": "Colisión",
+      "titulo_ingles": "Collision Course",
+      "ano": 2026,
+      "data_lancamento": "2026-10-30",
+      "data_qualificacao": "",
+      "sinopse_pt": "Em meio à crise financeira espanhola, um grupo planeja roubar um banco. Mas o acidente envolvendo seu carro de fuga destrói a frágil aliança que existe entre eles.",
+      "elenco": [
+        "Laia Costa",
+        "Karra Elejalde",
+        "Luis Zahera",
+        "Tamar Novas",
+        "Álvaro Cervantes",
+        "Lluís Homar",
+        "Luz Valdenebro",
+        "Víctor Duplá"
+      ],
+      "diretor": "Daniel Sánchez Arévalo",
+      "generos": [
+        "Thriller",
+        "Drama",
+        "Crime"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/2UcuNset77zceI6dCO59pkIcctZ.jpg",
+      "pais": [
+        "ES"
+      ],
+      "idiomas": [
+        "es",
+        "pt"
+      ],
+      "duracao": 106,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1571955-colision/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt38793125/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Collision%20Course",
+        "metacritic": "https://www.metacritic.com/search/Collision%20Course/"
+      }
+    },
+    {
       "tmdb_id": 1458300,
       "imdb_id": "tt36413910",
       "titulo_original": "The Mosquito Bowl",
@@ -2728,7 +2812,7 @@
         "en"
       ],
       "duracao": 129,
-      "rt_critica": null,
+      "rt_critica": 43,
       "rt_publico": null,
       "metacritic": null,
       "imdb_publico": null,
@@ -2736,7 +2820,7 @@
       "historico": [],
       "pico_rt": null,
       "pico_metacritic": null,
-      "atual_rt": null,
+      "atual_rt": 43,
       "atual_metacritic": null,
       "disponibilidade_br": {
         "estado": "streaming",
@@ -3172,60 +3256,6 @@
         "imdb": "https://www.imdb.com/title/tt33451014/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Beloved",
         "metacritic": "https://www.metacritic.com/search/The%20Beloved/"
-      }
-    },
-    {
-      "tmdb_id": 1404684,
-      "imdb_id": "tt36842933",
-      "titulo_original": "Juste une illusion",
-      "titulo_ingles": "Just an Illusion",
-      "ano": 2026,
-      "data_lancamento": "2026-04-15",
-      "data_qualificacao": "",
-      "sinopse_pt": "Em 1985, Vincent, prestes a completar 13 anos, vive em uma família de classe média na periferia de Paris, entre um irmão mais velho e pais em conflito constante. Nesse universo instável entre a infância e a adolescência, surgem as primeiras questões sobre identidade, família, amizade e religião, e os primeiros impulsos amorosos que começam a redesenhar sua relação com o mundo.",
-      "elenco": [
-        "Louis Garrel",
-        "Camille Cottin",
-        "Simon Boublil",
-        "Alexis Rosenstiehl",
-        "Pierre Lottin",
-        "Jeanne Lamartine",
-        "Rony Kramer",
-        "Giorgia Sinicorni"
-      ],
-      "diretor": "Olivier Nakache, Éric Toledano",
-      "generos": [
-        "Comédia",
-        "Drama"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/t900fOIoXaIfztfBQqLunAysfTH.jpg",
-      "pais": [
-        "FR"
-      ],
-      "idiomas": [
-        "fr",
-        "en",
-        "it",
-        "he"
-      ],
-      "duracao": 118,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "cinema"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt36842933/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Just%20an%20Illusion",
-        "metacritic": "https://www.metacritic.com/search/Just%20an%20Illusion/"
       }
     },
     {
