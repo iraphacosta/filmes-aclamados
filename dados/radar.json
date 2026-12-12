@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-11T02:46:41.650Z",
+  "gerado_em": "2026-12-12T02:40:24.798Z",
   "filmes": [
     {
       "tmdb_id": 1600653,
@@ -54,6 +54,56 @@
       }
     },
     {
+      "tmdb_id": 1515392,
+      "imdb_id": "tt37593192",
+      "titulo_original": "Bad Day",
+      "titulo_ingles": "Bad Day",
+      "ano": 2026,
+      "data_lancamento": "2026-12-11",
+      "data_qualificacao": "",
+      "sinopse_pt": "Nesta comédia estrelada por Cameron Diaz, a mãe solo Joy faz de tudo para cumprir uma promessa que fez à filha ao longo de um dia horrível e totalmente caótico.",
+      "elenco": [
+        "Cameron Diaz",
+        "Ed O'Neill",
+        "John Higgins",
+        "Jessica Belkin",
+        "Rhenzy Feliz",
+        "Danielle Brooks",
+        "Emma Pearson",
+        "Ben Schwartz"
+      ],
+      "diretor": "Jake Szymanski",
+      "generos": [
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/9o5Mqm63VXfqZBoBzMwaFO9sNPl.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 103,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt37593192/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Bad%20Day",
+        "metacritic": "https://www.metacritic.com/search/Bad%20Day/"
+      }
+    },
+    {
       "tmdb_id": 1421967,
       "imdb_id": "tt29122074",
       "titulo_original": "Changer l'Eau des Fleurs",
@@ -103,68 +153,6 @@
         "imdb": "https://www.imdb.com/title/tt29122074/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Violette",
         "metacritic": "https://www.metacritic.com/search/Violette/"
-      }
-    },
-    {
-      "tmdb_id": 1519780,
-      "imdb_id": "tt48503221",
-      "titulo_original": "Diary of a Wimpy Kid Christmas: The Getaway",
-      "titulo_ingles": "Diary of a Wimpy Kid Christmas: The Getaway",
-      "ano": 2026,
-      "data_lancamento": "2026-12-04",
-      "data_qualificacao": "",
-      "sinopse_pt": "Com o estresse das festas de fim de ano chegando, a família Heffley, a contragosto de Greg, resolve ir para um resort all-inclusive numa ilha paradisíaca para ter um merecido descanso e relaxar. Os Heffleys acabam se metendo em confusões hilárias e logo descobrem que esse paraíso pode não ser tudo o que prometeram. Será que a viagem ainda tem salvação, ou as férias na ilha vão terminar em desastre?",
-      "elenco": [
-        "Jacob Isaac Peterson",
-        "Chris Diamantopoulos",
-        "Erica Cerra",
-        "Hunter Dillon",
-        "Gracen Newton",
-        "Jude Zarzaur",
-        "Fred Armisen",
-        "Beau Bridges"
-      ],
-      "diretor": "Matt Danner, Gino Nichele",
-      "generos": [
-        "Animação",
-        "Comédia",
-        "Família"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/zM8pysNWkKeVi2ePEjYxApLRCJA.jpg",
-      "pais": [
-        "US",
-        "CA"
-      ],
-      "idiomas": [
-        "en",
-        "es"
-      ],
-      "duracao": 74,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Disney Plus",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1519780-diary-of-a-wimpy-kid-christmas-the-getaway/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt48503221/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Diary%20of%20a%20Wimpy%20Kid%20Christmas%3A%20The%20Getaway",
-        "metacritic": "https://www.metacritic.com/search/Diary%20of%20a%20Wimpy%20Kid%20Christmas%3A%20The%20Getaway/"
       }
     },
     {
@@ -230,6 +218,68 @@
         "imdb": "https://www.imdb.com/title/tt34382912/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Gallerist",
         "metacritic": "https://www.metacritic.com/search/The%20Gallerist/"
+      }
+    },
+    {
+      "tmdb_id": 1519780,
+      "imdb_id": "tt48503221",
+      "titulo_original": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "titulo_ingles": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "ano": 2026,
+      "data_lancamento": "2026-12-04",
+      "data_qualificacao": "",
+      "sinopse_pt": "Com o estresse das festas de fim de ano chegando, a família Heffley, a contragosto de Greg, resolve ir para um resort all-inclusive numa ilha paradisíaca para ter um merecido descanso e relaxar. Os Heffleys acabam se metendo em confusões hilárias e logo descobrem que esse paraíso pode não ser tudo o que prometeram. Será que a viagem ainda tem salvação, ou as férias na ilha vão terminar em desastre?",
+      "elenco": [
+        "Jacob Isaac Peterson",
+        "Chris Diamantopoulos",
+        "Erica Cerra",
+        "Hunter Dillon",
+        "Gracen Newton",
+        "Jude Zarzaur",
+        "Fred Armisen",
+        "Beau Bridges"
+      ],
+      "diretor": "Matt Danner, Gino Nichele",
+      "generos": [
+        "Animação",
+        "Comédia",
+        "Família"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/zM8pysNWkKeVi2ePEjYxApLRCJA.jpg",
+      "pais": [
+        "US",
+        "CA"
+      ],
+      "idiomas": [
+        "en",
+        "es"
+      ],
+      "duracao": 74,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Disney Plus",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1519780-diary-of-a-wimpy-kid-christmas-the-getaway/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt48503221/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Diary%20of%20a%20Wimpy%20Kid%20Christmas%3A%20The%20Getaway",
+        "metacritic": "https://www.metacritic.com/search/Diary%20of%20a%20Wimpy%20Kid%20Christmas%3A%20The%20Getaway/"
       }
     },
     {
@@ -595,6 +645,56 @@
       }
     },
     {
+      "tmdb_id": 1708090,
+      "imdb_id": "tt43339389",
+      "titulo_original": "La notte delle fragole",
+      "titulo_ingles": "La notte delle fragole",
+      "ano": 2026,
+      "data_lancamento": "2026-11-26",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Salvatore Ficarra",
+        "Valentino Picone",
+        "Vittoria Puccini",
+        "Anna Foglietta",
+        "Giulia Fiume",
+        "Enzo Casertano",
+        "Pif",
+        "Rocco Loschiavo"
+      ],
+      "diretor": "Alessandro Genovesi",
+      "generos": [
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/zW9saC1YPpD4VPVCyDbhsGdzjxu.jpg",
+      "pais": [
+        "IT"
+      ],
+      "idiomas": [
+        "it"
+      ],
+      "duracao": 91,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt43339389/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=La%20notte%20delle%20fragole",
+        "metacritic": "https://www.metacritic.com/search/La%20notte%20delle%20fragole/"
+      }
+    },
+    {
       "tmdb_id": 1715686,
       "imdb_id": "tt43589736",
       "titulo_original": "Mickey's Home Alone",
@@ -653,56 +753,6 @@
         "imdb": "https://www.imdb.com/title/tt43589736/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Mickey's%20Home%20Alone",
         "metacritic": "https://www.metacritic.com/search/Mickey's%20Home%20Alone/"
-      }
-    },
-    {
-      "tmdb_id": 1708090,
-      "imdb_id": "tt43339389",
-      "titulo_original": "La notte delle fragole",
-      "titulo_ingles": "La notte delle fragole",
-      "ano": 2026,
-      "data_lancamento": "2026-11-26",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Salvatore Ficarra",
-        "Valentino Picone",
-        "Vittoria Puccini",
-        "Anna Foglietta",
-        "Giulia Fiume",
-        "Enzo Casertano",
-        "Pif",
-        "Rocco Loschiavo"
-      ],
-      "diretor": "Alessandro Genovesi",
-      "generos": [
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/zW9saC1YPpD4VPVCyDbhsGdzjxu.jpg",
-      "pais": [
-        "IT"
-      ],
-      "idiomas": [
-        "it"
-      ],
-      "duracao": 91,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt43339389/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=La%20notte%20delle%20fragole",
-        "metacritic": "https://www.metacritic.com/search/La%20notte%20delle%20fragole/"
       }
     },
     {
@@ -942,6 +992,120 @@
       }
     },
     {
+      "tmdb_id": 1613021,
+      "imdb_id": "tt39314834",
+      "titulo_original": "Camembert",
+      "titulo_ingles": "Camembert",
+      "ano": 2026,
+      "data_lancamento": "2026-11-18",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Kristin Scott Thomas",
+        "Alex Lutz",
+        "Pascale Arbillot",
+        "Bernard Le Coq",
+        "Guillermo Guiz",
+        "Bertrand Goncalves",
+        "Anaïde Rozam",
+        "Sacha Vanbockestal"
+      ],
+      "diretor": "Matthieu Rumani, Nicolas Slomka",
+      "generos": [
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/6SXZREznWh5vAQCcndzRuu2Q3Se.jpg",
+      "pais": [
+        "FR"
+      ],
+      "idiomas": [
+        "fr"
+      ],
+      "duracao": 91,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt39314834/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Camembert",
+        "metacritic": "https://www.metacritic.com/search/Camembert/"
+      }
+    },
+    {
+      "tmdb_id": 1131943,
+      "imdb_id": "tt24818230",
+      "titulo_original": "Madden",
+      "titulo_ingles": "Madden",
+      "ano": 2026,
+      "data_lancamento": "2026-11-18",
+      "data_qualificacao": "",
+      "sinopse_pt": "Inspirado na vida de um querido ícone americano, este filme narra a incrível jornada de John Madden ao lado de seu melhor amigo e autêntico Al Davis. A trama acompanha desde a parceria campeã do Super Bowl com a equipe do Raiders, até ele se tornar a voz mais reconhecível do futebol americano e construir a franquia mundial de videogame Madden NFL. É a celebração de uma mente brilhante, cujo espírito e personalidade únicos, a parceria com sua ousada esposa Virginia, as amizades duradouras e o amor contagiante pelas pessoas e pelo esporte transcenderam o mundo do futebol americano.",
+      "elenco": [
+        "Nicolas Cage",
+        "Christian Bale",
+        "Kathryn Hahn",
+        "Sienna Miller",
+        "John Mulaney",
+        "Snoop Dogg",
+        "Shane Gillis",
+        "Marshawn Lynch"
+      ],
+      "diretor": "David O. Russell",
+      "generos": [
+        "Drama",
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/hCJ93wcAb0zGFK3G4MgkWJKx6Lm.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 112,
+      "rt_critica": 17,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": 17,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Amazon Prime Video",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "nome": "Amazon Prime Video with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1131943-madden/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt24818230/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Madden",
+        "metacritic": "https://www.metacritic.com/search/Madden/"
+      }
+    },
+    {
       "tmdb_id": 1502759,
       "imdb_id": "tt37424290",
       "titulo_original": "Jupiter",
@@ -1119,120 +1283,6 @@
         "imdb": "https://www.imdb.com/title/tt6611324/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Guarding%20Stars",
         "metacritic": "https://www.metacritic.com/search/Guarding%20Stars/"
-      }
-    },
-    {
-      "tmdb_id": 1131943,
-      "imdb_id": "tt24818230",
-      "titulo_original": "Madden",
-      "titulo_ingles": "Madden",
-      "ano": 2026,
-      "data_lancamento": "2026-11-18",
-      "data_qualificacao": "",
-      "sinopse_pt": "Inspirado na vida de um querido ícone americano, este filme narra a incrível jornada de John Madden ao lado de seu melhor amigo e autêntico Al Davis. A trama acompanha desde a parceria campeã do Super Bowl com a equipe do Raiders, até ele se tornar a voz mais reconhecível do futebol americano e construir a franquia mundial de videogame Madden NFL. É a celebração de uma mente brilhante, cujo espírito e personalidade únicos, a parceria com sua ousada esposa Virginia, as amizades duradouras e o amor contagiante pelas pessoas e pelo esporte transcenderam o mundo do futebol americano.",
-      "elenco": [
-        "Nicolas Cage",
-        "Christian Bale",
-        "Kathryn Hahn",
-        "Sienna Miller",
-        "John Mulaney",
-        "Snoop Dogg",
-        "Shane Gillis",
-        "Marshawn Lynch"
-      ],
-      "diretor": "David O. Russell",
-      "generos": [
-        "Drama",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/hCJ93wcAb0zGFK3G4MgkWJKx6Lm.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 112,
-      "rt_critica": 17,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": 17,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Amazon Prime Video",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-          },
-          {
-            "nome": "Amazon Prime Video with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1131943-madden/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt24818230/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Madden",
-        "metacritic": "https://www.metacritic.com/search/Madden/"
-      }
-    },
-    {
-      "tmdb_id": 1613021,
-      "imdb_id": "tt39314834",
-      "titulo_original": "Camembert",
-      "titulo_ingles": "Camembert",
-      "ano": 2026,
-      "data_lancamento": "2026-11-18",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Kristin Scott Thomas",
-        "Alex Lutz",
-        "Pascale Arbillot",
-        "Bernard Le Coq",
-        "Guillermo Guiz",
-        "Bertrand Goncalves",
-        "Anaïde Rozam",
-        "Sacha Vanbockestal"
-      ],
-      "diretor": "Matthieu Rumani, Nicolas Slomka",
-      "generos": [
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/6SXZREznWh5vAQCcndzRuu2Q3Se.jpg",
-      "pais": [
-        "FR"
-      ],
-      "idiomas": [
-        "fr"
-      ],
-      "duracao": 91,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt39314834/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Camembert",
-        "metacritic": "https://www.metacritic.com/search/Camembert/"
       }
     },
     {
@@ -1417,6 +1467,71 @@
       }
     },
     {
+      "tmdb_id": 1823907,
+      "imdb_id": "tt50969289",
+      "titulo_original": "Russell Brand: Open Secret",
+      "titulo_ingles": "Russell Brand: Open Secret",
+      "ano": 2026,
+      "data_lancamento": "2026-11-13",
+      "data_qualificacao": "",
+      "sinopse_pt": "Este documentário acompanha a investigação sobre os supostos crimes sexuais cometidos pelo comediante Russell Brand e as jornalistas determinadas que trouxeram a história à tona.",
+      "elenco": [
+        "Russell Brand",
+        "George Monbiot",
+        "Nish Kumar",
+        "Amanda Alguero Alejos",
+        "Mark Pinheiro",
+        "Harriet Kemsley",
+        "Rosamund Urwin",
+        "Charlotte Wace"
+      ],
+      "diretor": "Olivia Issacs",
+      "generos": [
+        "Documentário",
+        "Crime"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/y69KNVpj3emldDfZ8lV2DuHYdye.jpg",
+      "pais": [
+        "GB"
+      ],
+      "idiomas": [
+        "en",
+        "pt"
+      ],
+      "duracao": 83,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1823907-russell-brand-open-secret/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt50969289/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Russell%20Brand%3A%20Open%20Secret",
+        "metacritic": "https://www.metacritic.com/search/Russell%20Brand%3A%20Open%20Secret/"
+      }
+    },
+    {
       "tmdb_id": 1543469,
       "imdb_id": "tt38213251",
       "titulo_original": "Heartland",
@@ -1481,38 +1596,38 @@
       }
     },
     {
-      "tmdb_id": 1823907,
-      "imdb_id": "tt50969289",
-      "titulo_original": "Russell Brand: Open Secret",
-      "titulo_ingles": "Russell Brand: Open Secret",
+      "tmdb_id": 1518204,
+      "imdb_id": "tt37675123",
+      "titulo_original": "Allen",
+      "titulo_ingles": "Allen",
       "ano": 2026,
-      "data_lancamento": "2026-11-13",
+      "data_lancamento": "2026-11-12",
       "data_qualificacao": "",
-      "sinopse_pt": "Este documentário acompanha a investigação sobre os supostos crimes sexuais cometidos pelo comediante Russell Brand e as jornalistas determinadas que trouxeram a história à tona.",
+      "sinopse_pt": "Vinte anos se passaram, e Petey nunca conseguiu tirar da cabeça seu encontro extraterrestre. Até que o amigo alienígena retorna, mas por um motivo complicado e muito inesperado.",
       "elenco": [
-        "Russell Brand",
-        "George Monbiot",
-        "Nish Kumar",
-        "Amanda Alguero Alejos",
-        "Mark Pinheiro",
-        "Harriet Kemsley",
-        "Rosamund Urwin",
-        "Charlotte Wace"
+        "T.J. Power",
+        "Charlotte Nicdao",
+        "Josh Helman",
+        "Emily Barclay",
+        "Benedict Hardie",
+        "Elijah Tamati",
+        "Edward A O'Sullivan",
+        "Caitlin Niemotko"
       ],
-      "diretor": "Olivia Issacs",
+      "diretor": "Daley Pearson, Jeffrey Walker",
       "generos": [
-        "Documentário",
-        "Crime"
+        "Ficção científica",
+        "Aventura",
+        "Comédia"
       ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/y69KNVpj3emldDfZ8lV2DuHYdye.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/alhhrpj1PSAn5bfz4Os1k7Bweoj.jpg",
       "pais": [
-        "GB"
+        "AU"
       ],
       "idiomas": [
-        "en",
-        "pt"
+        "en"
       ],
-      "duracao": 83,
+      "duracao": 107,
       "rt_critica": null,
       "rt_publico": null,
       "metacritic": null,
@@ -1537,12 +1652,76 @@
             "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
           }
         ],
-        "link_br": "https://www.themoviedb.org/movie/1823907-russell-brand-open-secret/watch?locale=BR"
+        "link_br": "https://www.themoviedb.org/movie/1518204-allen/watch?locale=BR"
       },
       "links": {
-        "imdb": "https://www.imdb.com/title/tt50969289/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Russell%20Brand%3A%20Open%20Secret",
-        "metacritic": "https://www.metacritic.com/search/Russell%20Brand%3A%20Open%20Secret/"
+        "imdb": "https://www.imdb.com/title/tt37675123/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Allen",
+        "metacritic": "https://www.metacritic.com/search/Allen/"
+      }
+    },
+    {
+      "tmdb_id": 1757174,
+      "imdb_id": "tt39313557",
+      "titulo_original": "Bara till jul",
+      "titulo_ingles": "The Christmas Switch",
+      "ano": 2026,
+      "data_lancamento": "2026-11-12",
+      "data_qualificacao": "",
+      "sinopse_pt": "Freddie é uma garota estressada da cidade grande. Mathilda curte a rotina e adora ficar em casa. Até que elas resolvem trocar de lugar bem antes do Natal, e tudo vira um caos.",
+      "elenco": [
+        "Felice Jankell",
+        "Happy Jankell",
+        "Christian Fandango Sundgren",
+        "Celie Sparre",
+        "Anastasios Soulis",
+        "Maria Kulle",
+        "Dag Malmberg",
+        "Bengt Braskered"
+      ],
+      "diretor": "Adam Pålsson",
+      "generos": [
+        "Romance",
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/cwbRuD96GobB3YSRMnKVw3LVRLx.jpg",
+      "pais": [
+        "SE"
+      ],
+      "idiomas": [
+        "sv"
+      ],
+      "duracao": 103,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1757174-bara-till-jul/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt39313557/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Christmas%20Switch",
+        "metacritic": "https://www.metacritic.com/search/The%20Christmas%20Switch/"
       }
     },
     {
@@ -1713,135 +1892,6 @@
       }
     },
     {
-      "tmdb_id": 1518204,
-      "imdb_id": "tt37675123",
-      "titulo_original": "Allen",
-      "titulo_ingles": "Allen",
-      "ano": 2026,
-      "data_lancamento": "2026-11-12",
-      "data_qualificacao": "",
-      "sinopse_pt": "Vinte anos se passaram, e Petey nunca conseguiu tirar da cabeça seu encontro extraterrestre. Até que o amigo alienígena retorna, mas por um motivo complicado e muito inesperado.",
-      "elenco": [
-        "T.J. Power",
-        "Charlotte Nicdao",
-        "Josh Helman",
-        "Emily Barclay",
-        "Benedict Hardie",
-        "Elijah Tamati",
-        "Edward A O'Sullivan",
-        "Caitlin Niemotko"
-      ],
-      "diretor": "Daley Pearson, Jeffrey Walker",
-      "generos": [
-        "Ficção científica",
-        "Aventura",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/alhhrpj1PSAn5bfz4Os1k7Bweoj.jpg",
-      "pais": [
-        "AU"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 107,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1518204-allen/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt37675123/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Allen",
-        "metacritic": "https://www.metacritic.com/search/Allen/"
-      }
-    },
-    {
-      "tmdb_id": 1757174,
-      "imdb_id": "tt39313557",
-      "titulo_original": "Bara till jul",
-      "titulo_ingles": "The Christmas Switch",
-      "ano": 2026,
-      "data_lancamento": "2026-11-12",
-      "data_qualificacao": "",
-      "sinopse_pt": "Freddie é uma garota estressada da cidade grande. Mathilda curte a rotina e adora ficar em casa. Até que elas resolvem trocar de lugar bem antes do Natal, e tudo vira um caos.",
-      "elenco": [
-        "Felice Jankell",
-        "Happy Jankell",
-        "Christian Fandango Sundgren",
-        "Celie Sparre",
-        "Anastasios Soulis",
-        "Maria Kulle",
-        "Dag Malmberg",
-        "Bengt Braskered"
-      ],
-      "diretor": "Adam Pålsson",
-      "generos": [
-        "Romance",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/cwbRuD96GobB3YSRMnKVw3LVRLx.jpg",
-      "pais": [
-        "SE"
-      ],
-      "idiomas": [
-        "sv"
-      ],
-      "duracao": 103,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1757174-bara-till-jul/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt39313557/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Christmas%20Switch",
-        "metacritic": "https://www.metacritic.com/search/The%20Christmas%20Switch/"
-      }
-    },
-    {
       "tmdb_id": 1611767,
       "imdb_id": "tt39316936",
       "titulo_original": "Clashing Through the Snow",
@@ -1903,58 +1953,6 @@
         "imdb": "https://www.imdb.com/title/tt39316936/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Clashing%20Through%20the%20Snow",
         "metacritic": "https://www.metacritic.com/search/Clashing%20Through%20the%20Snow/"
-      }
-    },
-    {
-      "tmdb_id": 1567605,
-      "imdb_id": "tt38773219",
-      "titulo_original": "Ebenezer",
-      "titulo_ingles": "Ebenezer",
-      "ano": 2026,
-      "data_lancamento": "2026-11-11",
-      "data_qualificacao": "",
-      "sinopse_pt": "Ebenezer Scrooge é um velho avarento que recebe a visita do fantasma de seu antigo sócio, Jacob Marley, e dos Espíritos do Natal Passado, Presente e Futuro. Os encontros o força a confrontar o próprio passado e a lutar por uma segunda chance de ser feliz.",
-      "elenco": [
-        "Johnny Depp",
-        "Rupert Grint",
-        "Daisy Ridley",
-        "Ian McKellen",
-        "Andrea Riseborough",
-        "Sam Claflin",
-        "Tramell Tillman",
-        "Arthur Conti"
-      ],
-      "diretor": "Ti West",
-      "generos": [
-        "Fantasia",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/7MBeM27NNcCYUszjTNYJUycPDhV.jpg",
-      "pais": [
-        "US",
-        "GB"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 115,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "cinema"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt38773219/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Ebenezer",
-        "metacritic": "https://www.metacritic.com/search/Ebenezer/"
       }
     },
     {
@@ -2022,6 +2020,109 @@
         "imdb": "https://www.imdb.com/title/tt39370926/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Never%20Surrender",
         "metacritic": "https://www.metacritic.com/search/Never%20Surrender/"
+      }
+    },
+    {
+      "tmdb_id": 1567605,
+      "imdb_id": "tt38773219",
+      "titulo_original": "Ebenezer",
+      "titulo_ingles": "Ebenezer",
+      "ano": 2026,
+      "data_lancamento": "2026-11-11",
+      "data_qualificacao": "",
+      "sinopse_pt": "Ebenezer Scrooge é um velho avarento que recebe a visita do fantasma de seu antigo sócio, Jacob Marley, e dos Espíritos do Natal Passado, Presente e Futuro. Os encontros o força a confrontar o próprio passado e a lutar por uma segunda chance de ser feliz.",
+      "elenco": [
+        "Johnny Depp",
+        "Rupert Grint",
+        "Daisy Ridley",
+        "Ian McKellen",
+        "Andrea Riseborough",
+        "Sam Claflin",
+        "Tramell Tillman",
+        "Arthur Conti"
+      ],
+      "diretor": "Ti West",
+      "generos": [
+        "Fantasia",
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/7MBeM27NNcCYUszjTNYJUycPDhV.jpg",
+      "pais": [
+        "US",
+        "GB"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 115,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "cinema"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt38773219/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Ebenezer",
+        "metacritic": "https://www.metacritic.com/search/Ebenezer/"
+      }
+    },
+    {
+      "tmdb_id": 1193614,
+      "imdb_id": "tt39562962",
+      "titulo_original": "Il faut brûler maman",
+      "titulo_ingles": "Il faut brûler maman",
+      "ano": 2026,
+      "data_lancamento": "2026-11-11",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Louise Coldefy",
+        "Julia Piaton",
+        "Artus",
+        "Albert Dupontel",
+        "Johann Dionnet",
+        "Fred Epaud",
+        "Henri Gruvman",
+        "Matthieu Cante"
+      ],
+      "diretor": "Albert Dupontel",
+      "generos": [
+        "Comédia",
+        "Drama"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/3KDbl3m07R9hsFgM04JetRSJWeR.jpg",
+      "pais": [
+        "FR"
+      ],
+      "idiomas": [
+        "fr"
+      ],
+      "duracao": 0,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt39562962/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Il%20faut%20br%C3%BBler%20maman",
+        "metacritic": "https://www.metacritic.com/search/Il%20faut%20br%C3%BBler%20maman/"
       }
     },
     {
@@ -2154,57 +2255,6 @@
       }
     },
     {
-      "tmdb_id": 1193614,
-      "imdb_id": "tt39562962",
-      "titulo_original": "Il faut brûler maman",
-      "titulo_ingles": "Il faut brûler maman",
-      "ano": 2026,
-      "data_lancamento": "2026-11-11",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Louise Coldefy",
-        "Julia Piaton",
-        "Artus",
-        "Albert Dupontel",
-        "Johann Dionnet",
-        "Fred Epaud",
-        "Henri Gruvman",
-        "Matthieu Cante"
-      ],
-      "diretor": "Albert Dupontel",
-      "generos": [
-        "Comédia",
-        "Drama"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/3KDbl3m07R9hsFgM04JetRSJWeR.jpg",
-      "pais": [
-        "FR"
-      ],
-      "idiomas": [
-        "fr"
-      ],
-      "duracao": 0,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt39562962/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Il%20faut%20br%C3%BBler%20maman",
-        "metacritic": "https://www.metacritic.com/search/Il%20faut%20br%C3%BBler%20maman/"
-      }
-    },
-    {
       "tmdb_id": 1437511,
       "imdb_id": "tt35866986",
       "titulo_original": "How to Rob a Bank",
@@ -2229,7 +2279,7 @@
         "Crime",
         "Thriller"
       ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/6QOVs2PMyxHtE4tHiMZS1eIboxl.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/pEcf4yThzfVA438WEEwMWmWpn1z.jpg",
       "pais": [
         "US"
       ],
@@ -2254,60 +2304,6 @@
         "imdb": "https://www.imdb.com/title/tt35866986/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=How%20to%20Rob%20a%20Bank",
         "metacritic": "https://www.metacritic.com/search/How%20to%20Rob%20a%20Bank/"
-      }
-    },
-    {
-      "tmdb_id": 1798383,
-      "imdb_id": "tt49241977",
-      "titulo_original": "Wolves Up Close with Bertie Gregory",
-      "titulo_ingles": "Wolves Up Close with Bertie Gregory",
-      "ano": 2026,
-      "data_lancamento": "2026-11-06",
-      "data_qualificacao": "",
-      "sinopse_pt": "Bertie viaja ao Canadá para encarar, em uma região remota, sua missão mais desafiadora até hoje: filmar uma matilha de lobos enfrentando o alce, sua presa mais imponente e perigosa.",
-      "elenco": [
-        "Bertie Gregory",
-        "Albert 'Butch' Saunders",
-        "Mike Reimer"
-      ],
-      "diretor": "Rick Smith",
-      "generos": [
-        "Documentário"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/rZ7YcMTeNWKv2EINz0MWuZfNdUQ.jpg",
-      "pais": [
-        "US",
-        "GB"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 44,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Disney Plus",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1798383-wolves-up-close-with-bertie-gregory/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt49241977/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Wolves%20Up%20Close%20with%20Bertie%20Gregory",
-        "metacritic": "https://www.metacritic.com/search/Wolves%20Up%20Close%20with%20Bertie%20Gregory/"
       }
     },
     {
@@ -2371,6 +2367,189 @@
         "imdb": "https://www.imdb.com/title/tt48500521/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Unprotected%3A%20Murder%20in%20Galicia",
         "metacritic": "https://www.metacritic.com/search/Unprotected%3A%20Murder%20in%20Galicia/"
+      }
+    },
+    {
+      "tmdb_id": 1798383,
+      "imdb_id": "tt49241977",
+      "titulo_original": "Wolves Up Close with Bertie Gregory",
+      "titulo_ingles": "Wolves Up Close with Bertie Gregory",
+      "ano": 2026,
+      "data_lancamento": "2026-11-06",
+      "data_qualificacao": "",
+      "sinopse_pt": "Bertie viaja ao Canadá para encarar, em uma região remota, sua missão mais desafiadora até hoje: filmar uma matilha de lobos enfrentando o alce, sua presa mais imponente e perigosa.",
+      "elenco": [
+        "Bertie Gregory",
+        "Albert 'Butch' Saunders",
+        "Mike Reimer"
+      ],
+      "diretor": "Rick Smith",
+      "generos": [
+        "Documentário"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/rZ7YcMTeNWKv2EINz0MWuZfNdUQ.jpg",
+      "pais": [
+        "US",
+        "GB"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 44,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Disney Plus",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1798383-wolves-up-close-with-bertie-gregory/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt49241977/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Wolves%20Up%20Close%20with%20Bertie%20Gregory",
+        "metacritic": "https://www.metacritic.com/search/Wolves%20Up%20Close%20with%20Bertie%20Gregory/"
+      }
+    },
+    {
+      "tmdb_id": 1402181,
+      "imdb_id": "tt38192494",
+      "titulo_original": "சீன்",
+      "titulo_ingles": "Scene",
+      "ano": 2026,
+      "data_lancamento": "2026-11-05",
+      "data_qualificacao": "",
+      "sinopse_pt": "O policial aposentado Inbaraj é forçado a voltar à ativa quando um novo caso espelha uma investigação que ele encerrou anos atrás. Ao lado de uma equipe caótica e problemática, ele precisa superar os atritos internos e encarar as reviravoltas do crime em uma jornada imprevisível.",
+      "elenco": [
+        "Suriya",
+        "നസ്രിയ നസീം",
+        "Naslen",
+        "Anandaraj",
+        "Suresh Mathiyalagan",
+        "Lal",
+        "Raj Priyan",
+        "Thilagavathi"
+      ],
+      "diretor": "Jithu Madhavan",
+      "generos": [
+        "Comédia",
+        "Thriller"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+      "pais": [
+        "IN"
+      ],
+      "idiomas": [
+        "ta"
+      ],
+      "duracao": 149,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1402181-cin/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt38192494/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Scene",
+        "metacritic": "https://www.metacritic.com/search/Scene/"
+      }
+    },
+    {
+      "tmdb_id": 1654940,
+      "imdb_id": "tt39400541",
+      "titulo_original": "余命一年、男をかう",
+      "titulo_ingles": "One Year to Live, Buy a Man",
+      "ano": 2026,
+      "data_lancamento": "2026-11-05",
+      "data_qualificacao": "",
+      "sinopse_pt": "A cautelosa Yui Katakura, de 40 anos, recebe um diagnóstico de câncer com um ano de vida, transformando sua perspectiva. Ela conhece Sena, um anfitrião falido de cabelos rosados, paga 720.000 ienes por sua companhia, e seu vínculo incomum se transforma em um amor inesperado.",
+      "elenco": [
+        "柴咲コウ",
+        "赤楚衛二",
+        "筒井道隆",
+        "西田尚美",
+        "鳴海唯",
+        "宮世琉弥",
+        "近藤公園",
+        "濱田マリ"
+      ],
+      "diretor": "Hiroki Kazama",
+      "generos": [
+        "Romance",
+        "Drama",
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/fNYUEhXilEBouvcPnnVxkJgTxlF.jpg",
+      "pais": [
+        "JP"
+      ],
+      "idiomas": [
+        "ja"
+      ],
+      "duracao": 109,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1654940-yu-ming-yi-nian-nan-okau/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt39400541/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=One%20Year%20to%20Live%2C%20Buy%20a%20Man",
+        "metacritic": "https://www.metacritic.com/search/One%20Year%20to%20Live%2C%20Buy%20a%20Man/"
       }
     },
     {
@@ -2474,137 +2653,6 @@
       }
     },
     {
-      "tmdb_id": 1654940,
-      "imdb_id": "tt39400541",
-      "titulo_original": "余命一年、男をかう",
-      "titulo_ingles": "One Year to Live, Buy a Man",
-      "ano": 2026,
-      "data_lancamento": "2026-11-05",
-      "data_qualificacao": "",
-      "sinopse_pt": "A cautelosa Yui Katakura, de 40 anos, recebe um diagnóstico de câncer com um ano de vida, transformando sua perspectiva. Ela conhece Sena, um anfitrião falido de cabelos rosados, paga 720.000 ienes por sua companhia, e seu vínculo incomum se transforma em um amor inesperado.",
-      "elenco": [
-        "柴咲コウ",
-        "赤楚衛二",
-        "筒井道隆",
-        "西田尚美",
-        "鳴海唯",
-        "宮世琉弥",
-        "近藤公園",
-        "濱田マリ"
-      ],
-      "diretor": "Hiroki Kazama",
-      "generos": [
-        "Romance",
-        "Drama",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/fNYUEhXilEBouvcPnnVxkJgTxlF.jpg",
-      "pais": [
-        "JP"
-      ],
-      "idiomas": [
-        "ja"
-      ],
-      "duracao": 109,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1654940-yu-ming-yi-nian-nan-okau/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt39400541/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=One%20Year%20to%20Live%2C%20Buy%20a%20Man",
-        "metacritic": "https://www.metacritic.com/search/One%20Year%20to%20Live%2C%20Buy%20a%20Man/"
-      }
-    },
-    {
-      "tmdb_id": 1402181,
-      "imdb_id": "tt38192494",
-      "titulo_original": "சீன்",
-      "titulo_ingles": "Scene",
-      "ano": 2026,
-      "data_lancamento": "2026-11-05",
-      "data_qualificacao": "",
-      "sinopse_pt": "O policial aposentado Inbaraj é forçado a voltar à ativa quando um novo caso espelha uma investigação que ele encerrou anos atrás. Ao lado de uma equipe caótica e problemática, ele precisa superar os atritos internos e encarar as reviravoltas do crime em uma jornada imprevisível.",
-      "elenco": [
-        "Suriya",
-        "നസ്രിയ നസീം",
-        "Naslen",
-        "Anandaraj",
-        "Suresh Mathiyalagan",
-        "Lal",
-        "Raj Priyan",
-        "Thilagavathi"
-      ],
-      "diretor": "Jithu Madhavan",
-      "generos": [
-        "Comédia",
-        "Romance",
-        "Crime",
-        "Ação"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
-      "pais": [
-        "IN"
-      ],
-      "idiomas": [
-        "ta"
-      ],
-      "duracao": 149,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1402181-cin/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt38192494/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Scene",
-        "metacritic": "https://www.metacritic.com/search/Scene/"
-      }
-    },
-    {
       "tmdb_id": 1562642,
       "imdb_id": "tt38686316",
       "titulo_original": "Ghost Soldier",
@@ -2654,57 +2702,6 @@
         "imdb": "https://www.imdb.com/title/tt38686316/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Ghost%20Soldier",
         "metacritic": "https://www.metacritic.com/search/Ghost%20Soldier/"
-      }
-    },
-    {
-      "tmdb_id": 1003494,
-      "imdb_id": "tt35494574",
-      "titulo_original": "L’Affaire Marie-Claire",
-      "titulo_ingles": "Women on Trial",
-      "ano": 2026,
-      "data_lancamento": "2026-11-04",
-      "data_qualificacao": "",
-      "sinopse_pt": "Novembro de 1972. Um julgamento histórico no tribunal de Bobigny mobiliza a França. Marie-Claire Chevalier, de 16 anos, é acusada de realizar um aborto ilegal. Sua mãe e as mulheres que a ajudaram também vão a julgamento. A advogada, Gisèle Halimi, assume um risco inédito: em vez de declarar suas clientes culpadas, coloca a própria lei no banco dos réus, desafiando o sistema e arriscando tudo.",
-      "elenco": [
-        "Charlotte Gainsbourg",
-        "Cécile de France",
-        "Grégory Gadebois",
-        "Saül Benchetrit",
-        "Sarah Suco",
-        "Florence Loiret Caille",
-        "Xavier Robic",
-        "Quentin Gouverneur"
-      ],
-      "diretor": "Lauriane Escaffre, Yvo Muller",
-      "generos": [
-        "História",
-        "Drama"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/eJyYB3D5YeJp20r3yZFwQW23Rp3.jpg",
-      "pais": [
-        "FR"
-      ],
-      "idiomas": [
-        "fr"
-      ],
-      "duracao": 102,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt35494574/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Women%20on%20Trial",
-        "metacritic": "https://www.metacritic.com/search/Women%20on%20Trial/"
       }
     },
     {
@@ -2827,67 +2824,55 @@
       }
     },
     {
-      "tmdb_id": 1294189,
-      "imdb_id": "tt13611778",
-      "titulo_original": "The Mongoose",
-      "titulo_ingles": "The Mongoose",
+      "tmdb_id": 858035,
+      "imdb_id": "tt14371256",
+      "titulo_original": "Klara and the Sun",
+      "titulo_ingles": "Klara and the Sun",
       "ano": 2026,
-      "data_lancamento": "2026-10-29",
+      "data_lancamento": "2026-10-21",
       "data_qualificacao": "",
-      "sinopse_pt": "Um herói de guerra falsamente acusado, sem nada a perder, lidera a polícia em uma épica perseguição televisiva de carro pelo país, ajudado por membros de seu antigo batalhão das Forças Especiais do Exército e monitorado de perto por um público fascinado que torce por sua fuga segura.",
+      "sinopse_pt": "Klara é uma Amiga Artificial que deseja apenas encontrar o lar perfeito. Quando conhece Josie, ambas imediatamente percebem uma espécie de alma gêmea uma na outra. Josie tem uma relação conturbada com a mãe e ambas sofreram grandes perdas, mas a inocência e a lealdade inabalável de Klara começam a curar a família e a trazer luz ao mundo complicado de Josie.",
       "elenco": [
-        "Liam Neeson",
-        "Marisa Tomei",
-        "Ving Rhames",
-        "Marcus Thomas",
-        "Michael Chiklis",
-        "Maurice Marvel Meredith",
-        "Brett Tucker",
-        "Ryan Morgan"
+        "Jenna Ortega",
+        "Amy Adams",
+        "Mia Tharia",
+        "Aran Murphy",
+        "Steve Buscemi",
+        "Natasha Lyonne",
+        "Rachel House",
+        "Jesse Griffin"
       ],
-      "diretor": "Mark Vanselow",
+      "diretor": "Taika Waititi",
       "generos": [
-        "Ação",
-        "Thriller"
+        "Ficção científica",
+        "Drama"
       ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/3QX08keJGtcIJsCyy4Mdaq28ZGq.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/cO85DOKRaAzkU9WFDfDSF9rt1Dk.jpg",
       "pais": [
-        "AU"
+        "GB",
+        "US"
       ],
       "idiomas": [
         "en"
       ],
-      "duracao": 100,
-      "rt_critica": 35,
+      "duracao": 95,
+      "rt_critica": 25,
       "rt_publico": null,
-      "metacritic": null,
+      "metacritic": 31,
       "imdb_publico": null,
       "criterio_qualificacao": "rt",
       "historico": [],
       "pico_rt": null,
       "pico_metacritic": null,
-      "atual_rt": 35,
-      "atual_metacritic": null,
+      "atual_rt": 25,
+      "atual_metacritic": 31,
       "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Amazon Prime Video",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-          },
-          {
-            "nome": "Amazon Prime Video with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1294189-the-mongoose/watch?locale=BR"
+        "estado": "cinema"
       },
       "links": {
-        "imdb": "https://www.imdb.com/title/tt13611778/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Mongoose",
-        "metacritic": "https://www.metacritic.com/search/The%20Mongoose/"
+        "imdb": "https://www.imdb.com/title/tt14371256/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Klara%20and%20the%20Sun",
+        "metacritic": "https://www.metacritic.com/search/Klara%20and%20the%20Sun/"
       }
     },
     {
@@ -2998,70 +2983,6 @@
       }
     },
     {
-      "tmdb_id": 1616419,
-      "imdb_id": "tt39453578",
-      "titulo_original": "Un bon avocat",
-      "titulo_ingles": "The Good Lawyer",
-      "ano": 2026,
-      "data_lancamento": "2026-09-11",
-      "data_qualificacao": "",
-      "sinopse_pt": "Após sofrer uma overdose no tribunal e fazer a reabilitação, um advogado tem uma semana para salvar a carreira. E preparar a própria defesa com a ajuda de uma estagiária.",
-      "elenco": [
-        "Laurent Lafitte",
-        "Anthony Bajon",
-        "Mélanie Laurent",
-        "Carole Bouquet",
-        "Gédéon Ekay",
-        "Béatrice Facquer",
-        "Aristote Luyindula",
-        "Soraya Garlenq"
-      ],
-      "diretor": "Tristan Séguéla",
-      "generos": [
-        "Thriller",
-        "Drama"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/8u6v5JIm96DYMbZtTvmhUEqdLuw.jpg",
-      "pais": [
-        "FR"
-      ],
-      "idiomas": [
-        "fr"
-      ],
-      "duracao": 121,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1616419-un-bon-avocat/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt39453578/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Good%20Lawyer",
-        "metacritic": "https://www.metacritic.com/search/The%20Good%20Lawyer/"
-      }
-    },
-    {
       "tmdb_id": 1378742,
       "imdb_id": "tt33512134",
       "titulo_original": "Drive Through Fire",
@@ -3134,6 +3055,70 @@
         "imdb": "https://www.imdb.com/title/tt33512134/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Drive%20Through%20Fire",
         "metacritic": "https://www.metacritic.com/search/Drive%20Through%20Fire/"
+      }
+    },
+    {
+      "tmdb_id": 1616419,
+      "imdb_id": "tt39453578",
+      "titulo_original": "Un bon avocat",
+      "titulo_ingles": "The Good Lawyer",
+      "ano": 2026,
+      "data_lancamento": "2026-09-11",
+      "data_qualificacao": "",
+      "sinopse_pt": "Após sofrer uma overdose no tribunal e fazer a reabilitação, um advogado tem uma semana para salvar a carreira. E preparar a própria defesa com a ajuda de uma estagiária.",
+      "elenco": [
+        "Laurent Lafitte",
+        "Anthony Bajon",
+        "Mélanie Laurent",
+        "Carole Bouquet",
+        "Gédéon Ekay",
+        "Béatrice Facquer",
+        "Aristote Luyindula",
+        "Soraya Garlenq"
+      ],
+      "diretor": "Tristan Séguéla",
+      "generos": [
+        "Thriller",
+        "Drama"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/8u6v5JIm96DYMbZtTvmhUEqdLuw.jpg",
+      "pais": [
+        "FR"
+      ],
+      "idiomas": [
+        "fr"
+      ],
+      "duracao": 121,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1616419-un-bon-avocat/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt39453578/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Good%20Lawyer",
+        "metacritic": "https://www.metacritic.com/search/The%20Good%20Lawyer/"
       }
     },
     {
