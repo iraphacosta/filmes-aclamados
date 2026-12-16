@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-16T04:50:33.502Z",
+  "gerado_em": "2026-12-16T19:32:56.220Z",
   "filmes": [
     {
       "tmdb_id": 1003596,
@@ -354,57 +354,6 @@
       }
     },
     {
-      "tmdb_id": 1563891,
-      "imdb_id": "tt42007277",
-      "titulo_original": "Mariage au goût d'orange",
-      "titulo_ingles": "Orange-Flavoured Wedding",
-      "ano": 2026,
-      "data_lancamento": "2026-12-09",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Adèle Exarchopoulos",
-        "Vincent Lacoste",
-        "Paul Kircher",
-        "Alban Lenoir",
-        "Nadia Tereszkiewicz",
-        "Malou Khebizi",
-        "Myriem Akheddiou",
-        "Noée Abita"
-      ],
-      "diretor": "Christophe Honoré",
-      "generos": [
-        "Drama",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/zxXlaXcxhDRaKzHEtUIO9rku1j3.jpg",
-      "pais": [
-        "FR"
-      ],
-      "idiomas": [
-        "fr"
-      ],
-      "duracao": 115,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt42007277/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Orange-Flavoured%20Wedding",
-        "metacritic": "https://www.metacritic.com/search/Orange-Flavoured%20Wedding/"
-      }
-    },
-    {
       "tmdb_id": 1421967,
       "imdb_id": "tt29122074",
       "titulo_original": "Changer l'Eau des Fleurs",
@@ -454,6 +403,57 @@
         "imdb": "https://www.imdb.com/title/tt29122074/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Violette",
         "metacritic": "https://www.metacritic.com/search/Violette/"
+      }
+    },
+    {
+      "tmdb_id": 1563891,
+      "imdb_id": "tt42007277",
+      "titulo_original": "Mariage au goût d'orange",
+      "titulo_ingles": "Orange-Flavoured Wedding",
+      "ano": 2026,
+      "data_lancamento": "2026-12-09",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Adèle Exarchopoulos",
+        "Vincent Lacoste",
+        "Paul Kircher",
+        "Alban Lenoir",
+        "Nadia Tereszkiewicz",
+        "Malou Khebizi",
+        "Myriem Akheddiou",
+        "Noée Abita"
+      ],
+      "diretor": "Christophe Honoré",
+      "generos": [
+        "Drama",
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/zxXlaXcxhDRaKzHEtUIO9rku1j3.jpg",
+      "pais": [
+        "FR"
+      ],
+      "idiomas": [
+        "fr"
+      ],
+      "duracao": 115,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt42007277/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Orange-Flavoured%20Wedding",
+        "metacritic": "https://www.metacritic.com/search/Orange-Flavoured%20Wedding/"
       }
     },
     {
@@ -704,68 +704,55 @@
       }
     },
     {
-      "tmdb_id": 1588626,
-      "imdb_id": "tt34691287",
-      "titulo_original": "In a Holidaze",
-      "titulo_ingles": "In a Holidaze",
+      "tmdb_id": 1078446,
+      "imdb_id": "tt32432428",
+      "titulo_original": "Violent Night 2",
+      "titulo_ingles": "Violent Night 2",
       "ano": 2026,
       "data_lancamento": "2026-12-02",
       "data_qualificacao": "",
-      "sinopse_pt": "Presa em um loop temporal natalino, Mae precisa reviver as férias em família e se declarar para o crush de longa data se quiser conquistar o futuro que realmente deseja.",
+      "sinopse_pt": "O Papai Noel se encontra preso em um shopping, em Nova Jersey, e isolado do Polo Norte. Ele precisa fazer justiça à sua maneira contra um implacável Senhor do Crime e seus capangas, que invadem o estabelecimento.",
       "elenco": [
-        "Maddie Ziegler",
-        "Graham Phillips",
-        "Rob Lowe",
-        "Elias Kacavas",
-        "Patton Oswalt",
-        "Jackie Sandler",
-        "Gil Bellows",
-        "Andrea Anders"
+        "David Harbour",
+        "Jared Harris",
+        "Daniela Melchior",
+        "Kristen Bell",
+        "Joe Pantoliano",
+        "Maxwell Jacob Friedman",
+        "Andrew Bachelor",
+        "Maggie Robertson"
       ],
-      "diretor": "Tiffany Paulsen",
+      "diretor": "Tommy Wirkola",
       "generos": [
-        "Romance",
-        "Comédia",
-        "Fantasia"
+        "Ação",
+        "Comédia"
       ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/9hK62ch7L3nP2wlfSKV1b35QEJt.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/e2olETeXHDasOr30feVU7JCxFJN.jpg",
       "pais": [
         "US"
       ],
       "idiomas": [
-        "en"
+        "en",
+        "de"
       ],
-      "duracao": 107,
-      "rt_critica": null,
+      "duracao": 110,
+      "rt_critica": 43,
       "rt_publico": null,
-      "metacritic": null,
+      "metacritic": 48,
       "imdb_publico": null,
       "criterio_qualificacao": "rt",
       "historico": [],
       "pico_rt": null,
       "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
+      "atual_rt": 43,
+      "atual_metacritic": 48,
       "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1588626-in-a-holidaze/watch?locale=BR"
+        "estado": "cinema"
       },
       "links": {
-        "imdb": "https://www.imdb.com/title/tt34691287/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=In%20a%20Holidaze",
-        "metacritic": "https://www.metacritic.com/search/In%20a%20Holidaze/"
+        "imdb": "https://www.imdb.com/title/tt32432428/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Violent%20Night%202",
+        "metacritic": "https://www.metacritic.com/search/Violent%20Night%202/"
       }
     },
     {
@@ -835,55 +822,68 @@
       }
     },
     {
-      "tmdb_id": 1078446,
-      "imdb_id": "tt32432428",
-      "titulo_original": "Violent Night 2",
-      "titulo_ingles": "Violent Night 2",
+      "tmdb_id": 1588626,
+      "imdb_id": "tt34691287",
+      "titulo_original": "In a Holidaze",
+      "titulo_ingles": "In a Holidaze",
       "ano": 2026,
       "data_lancamento": "2026-12-02",
       "data_qualificacao": "",
-      "sinopse_pt": "O Papai Noel se encontra preso em um shopping, em Nova Jersey, e isolado do Polo Norte. Ele precisa fazer justiça à sua maneira contra um implacável Senhor do Crime e seus capangas, que invadem o estabelecimento.",
+      "sinopse_pt": "Presa em um loop temporal natalino, Mae precisa reviver as férias em família e se declarar para o crush de longa data se quiser conquistar o futuro que realmente deseja.",
       "elenco": [
-        "David Harbour",
-        "Jared Harris",
-        "Daniela Melchior",
-        "Kristen Bell",
-        "Joe Pantoliano",
-        "Maxwell Jacob Friedman",
-        "Andrew Bachelor",
-        "Maggie Robertson"
+        "Maddie Ziegler",
+        "Graham Phillips",
+        "Rob Lowe",
+        "Elias Kacavas",
+        "Patton Oswalt",
+        "Jackie Sandler",
+        "Gil Bellows",
+        "Andrea Anders"
       ],
-      "diretor": "Tommy Wirkola",
+      "diretor": "Tiffany Paulsen",
       "generos": [
-        "Ação",
-        "Comédia"
+        "Romance",
+        "Comédia",
+        "Fantasia"
       ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/e2olETeXHDasOr30feVU7JCxFJN.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/9hK62ch7L3nP2wlfSKV1b35QEJt.jpg",
       "pais": [
         "US"
       ],
       "idiomas": [
-        "en",
-        "de"
+        "en"
       ],
-      "duracao": 110,
-      "rt_critica": 43,
+      "duracao": 107,
+      "rt_critica": null,
       "rt_publico": null,
-      "metacritic": 48,
+      "metacritic": null,
       "imdb_publico": null,
       "criterio_qualificacao": "rt",
       "historico": [],
       "pico_rt": null,
       "pico_metacritic": null,
-      "atual_rt": 43,
-      "atual_metacritic": 48,
+      "atual_rt": null,
+      "atual_metacritic": null,
       "disponibilidade_br": {
-        "estado": "cinema"
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1588626-in-a-holidaze/watch?locale=BR"
       },
       "links": {
-        "imdb": "https://www.imdb.com/title/tt32432428/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Violent%20Night%202",
-        "metacritic": "https://www.metacritic.com/search/Violent%20Night%202/"
+        "imdb": "https://www.imdb.com/title/tt34691287/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=In%20a%20Holidaze",
+        "metacritic": "https://www.metacritic.com/search/In%20a%20Holidaze/"
       }
     },
     {
@@ -1074,56 +1074,6 @@
       }
     },
     {
-      "tmdb_id": 1708090,
-      "imdb_id": "tt43339389",
-      "titulo_original": "La notte delle fragole",
-      "titulo_ingles": "La notte delle fragole",
-      "ano": 2026,
-      "data_lancamento": "2026-11-26",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Salvatore Ficarra",
-        "Valentino Picone",
-        "Vittoria Puccini",
-        "Anna Foglietta",
-        "Giulia Fiume",
-        "Enzo Casertano",
-        "Pif",
-        "Rocco Loschiavo"
-      ],
-      "diretor": "Alessandro Genovesi",
-      "generos": [
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/zW9saC1YPpD4VPVCyDbhsGdzjxu.jpg",
-      "pais": [
-        "IT"
-      ],
-      "idiomas": [
-        "it"
-      ],
-      "duracao": 91,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt43339389/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=La%20notte%20delle%20fragole",
-        "metacritic": "https://www.metacritic.com/search/La%20notte%20delle%20fragole/"
-      }
-    },
-    {
       "tmdb_id": 1715686,
       "imdb_id": "tt43589736",
       "titulo_original": "Mickey's Home Alone",
@@ -1182,6 +1132,56 @@
         "imdb": "https://www.imdb.com/title/tt43589736/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Mickey's%20Home%20Alone",
         "metacritic": "https://www.metacritic.com/search/Mickey's%20Home%20Alone/"
+      }
+    },
+    {
+      "tmdb_id": 1708090,
+      "imdb_id": "tt43339389",
+      "titulo_original": "La notte delle fragole",
+      "titulo_ingles": "La notte delle fragole",
+      "ano": 2026,
+      "data_lancamento": "2026-11-26",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Salvatore Ficarra",
+        "Valentino Picone",
+        "Vittoria Puccini",
+        "Anna Foglietta",
+        "Giulia Fiume",
+        "Enzo Casertano",
+        "Pif",
+        "Rocco Loschiavo"
+      ],
+      "diretor": "Alessandro Genovesi",
+      "generos": [
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/zW9saC1YPpD4VPVCyDbhsGdzjxu.jpg",
+      "pais": [
+        "IT"
+      ],
+      "idiomas": [
+        "it"
+      ],
+      "duracao": 91,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt43339389/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=La%20notte%20delle%20fragole",
+        "metacritic": "https://www.metacritic.com/search/La%20notte%20delle%20fragole/"
       }
     },
     {
@@ -1547,6 +1547,135 @@
       }
     },
     {
+      "tmdb_id": 1551025,
+      "imdb_id": "tt6611324",
+      "titulo_original": "Guarding Stars",
+      "titulo_ingles": "Guarding Stars",
+      "ano": 2026,
+      "data_lancamento": "2026-11-18",
+      "data_qualificacao": "",
+      "sinopse_pt": "Uma guarda-costas pragmática tem que proteger um ator de Hollywood durante as festas de fim de ano, mas o clima esquenta, segredos vêm à tona e o Natal fica bem mais complicado.",
+      "elenco": [
+        "Leighton Meester",
+        "Jared Padalecki",
+        "Andie MacDowell",
+        "Noah LaLonde",
+        "Shaun Johnston",
+        "Toby Sandeman",
+        "Rachael Ancheril",
+        "Phil Brooks"
+      ],
+      "diretor": "Elizabeth Allen Rosenbaum",
+      "generos": [
+        "Romance",
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/lcjabMgrRfWGs81vq9vGK0tERDo.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en",
+        "ur"
+      ],
+      "duracao": 109,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1551025-guarding-stars/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt6611324/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Guarding%20Stars",
+        "metacritic": "https://www.metacritic.com/search/Guarding%20Stars/"
+      }
+    },
+    {
+      "tmdb_id": 1131943,
+      "imdb_id": "tt24818230",
+      "titulo_original": "Madden",
+      "titulo_ingles": "Madden",
+      "ano": 2026,
+      "data_lancamento": "2026-11-18",
+      "data_qualificacao": "",
+      "sinopse_pt": "Inspirado na vida de um querido ícone americano, este filme narra a incrível jornada de John Madden ao lado de seu melhor amigo e autêntico Al Davis. A trama acompanha desde a parceria campeã do Super Bowl com a equipe do Raiders, até ele se tornar a voz mais reconhecível do futebol americano e construir a franquia mundial de videogame Madden NFL. É a celebração de uma mente brilhante, cujo espírito e personalidade únicos, a parceria com sua ousada esposa Virginia, as amizades duradouras e o amor contagiante pelas pessoas e pelo esporte transcenderam o mundo do futebol americano.",
+      "elenco": [
+        "Nicolas Cage",
+        "Christian Bale",
+        "Kathryn Hahn",
+        "Sienna Miller",
+        "John Mulaney",
+        "Snoop Dogg",
+        "Shane Gillis",
+        "Marshawn Lynch"
+      ],
+      "diretor": "David O. Russell",
+      "generos": [
+        "Drama",
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/hCJ93wcAb0zGFK3G4MgkWJKx6Lm.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 112,
+      "rt_critica": 17,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": 17,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Amazon Prime Video",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "nome": "Amazon Prime Video with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1131943-madden/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt24818230/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Madden",
+        "metacritic": "https://www.metacritic.com/search/Madden/"
+      }
+    },
+    {
       "tmdb_id": 1613021,
       "imdb_id": "tt39314834",
       "titulo_original": "Camembert",
@@ -1645,135 +1774,6 @@
         "imdb": "https://www.imdb.com/title/tt37424290/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Jupiter",
         "metacritic": "https://www.metacritic.com/search/Jupiter/"
-      }
-    },
-    {
-      "tmdb_id": 1131943,
-      "imdb_id": "tt24818230",
-      "titulo_original": "Madden",
-      "titulo_ingles": "Madden",
-      "ano": 2026,
-      "data_lancamento": "2026-11-18",
-      "data_qualificacao": "",
-      "sinopse_pt": "Inspirado na vida de um querido ícone americano, este filme narra a incrível jornada de John Madden ao lado de seu melhor amigo e autêntico Al Davis. A trama acompanha desde a parceria campeã do Super Bowl com a equipe do Raiders, até ele se tornar a voz mais reconhecível do futebol americano e construir a franquia mundial de videogame Madden NFL. É a celebração de uma mente brilhante, cujo espírito e personalidade únicos, a parceria com sua ousada esposa Virginia, as amizades duradouras e o amor contagiante pelas pessoas e pelo esporte transcenderam o mundo do futebol americano.",
-      "elenco": [
-        "Nicolas Cage",
-        "Christian Bale",
-        "Kathryn Hahn",
-        "Sienna Miller",
-        "John Mulaney",
-        "Snoop Dogg",
-        "Shane Gillis",
-        "Marshawn Lynch"
-      ],
-      "diretor": "David O. Russell",
-      "generos": [
-        "Drama",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/hCJ93wcAb0zGFK3G4MgkWJKx6Lm.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 112,
-      "rt_critica": 17,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": 17,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Amazon Prime Video",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-          },
-          {
-            "nome": "Amazon Prime Video with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/tpwTT1FpWqLLhxUfAuDavIXDDfI.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1131943-madden/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt24818230/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Madden",
-        "metacritic": "https://www.metacritic.com/search/Madden/"
-      }
-    },
-    {
-      "tmdb_id": 1551025,
-      "imdb_id": "tt6611324",
-      "titulo_original": "Guarding Stars",
-      "titulo_ingles": "Guarding Stars",
-      "ano": 2026,
-      "data_lancamento": "2026-11-18",
-      "data_qualificacao": "",
-      "sinopse_pt": "Uma guarda-costas pragmática tem que proteger um ator de Hollywood durante as festas de fim de ano, mas o clima esquenta, segredos vêm à tona e o Natal fica bem mais complicado.",
-      "elenco": [
-        "Leighton Meester",
-        "Jared Padalecki",
-        "Andie MacDowell",
-        "Noah LaLonde",
-        "Shaun Johnston",
-        "Toby Sandeman",
-        "Rachael Ancheril",
-        "Phil Brooks"
-      ],
-      "diretor": "Elizabeth Allen Rosenbaum",
-      "generos": [
-        "Romance",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/lcjabMgrRfWGs81vq9vGK0tERDo.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en",
-        "ur"
-      ],
-      "duracao": 109,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1551025-guarding-stars/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt6611324/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Guarding%20Stars",
-        "metacritic": "https://www.metacritic.com/search/Guarding%20Stars/"
       }
     },
     {
@@ -2087,6 +2087,172 @@
       }
     },
     {
+      "tmdb_id": 1544126,
+      "imdb_id": "tt38281377",
+      "titulo_original": "Il rumore delle cose nuove",
+      "titulo_ingles": "The Noise of New Things",
+      "ano": 2026,
+      "data_lancamento": "2026-11-12",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Edoardo Pesce",
+        "Stefano Accorsi",
+        "Emanuela Fanelli",
+        "Lino Musella",
+        "Claudia Pandolfi",
+        "Claudio Santamaria",
+        "Vittoria Puccini",
+        "Rolando Ravello"
+      ],
+      "diretor": "Paolo Genovese",
+      "generos": [
+        "Drama"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/2Wq59OquoiAmgs1A86FfJcnzxfs.jpg",
+      "pais": [
+        "IT"
+      ],
+      "idiomas": [
+        "it"
+      ],
+      "duracao": 113,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt38281377/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Noise%20of%20New%20Things",
+        "metacritic": "https://www.metacritic.com/search/The%20Noise%20of%20New%20Things/"
+      }
+    },
+    {
+      "tmdb_id": 1615596,
+      "imdb_id": "tt38258118",
+      "titulo_original": "Best Pancakes in the County",
+      "titulo_ingles": "Best Pancakes in the County",
+      "ano": 2026,
+      "data_lancamento": "2026-11-12",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Nicolas Cage",
+        "Justin Long",
+        "Shelley Hennig",
+        "Ravi Patel",
+        "Brandon Mychal Smith",
+        "Kelly Greyson",
+        "Jaylen Moore",
+        "Michael Sirow"
+      ],
+      "diretor": "Ken Sanzel",
+      "generos": [
+        "Ação",
+        "Thriller",
+        "Crime"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/qHBwf1eAY5CJVywGHKQbE5Lpmit.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 91,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt38258118/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Best%20Pancakes%20in%20the%20County",
+        "metacritic": "https://www.metacritic.com/search/Best%20Pancakes%20in%20the%20County/"
+      }
+    },
+    {
+      "tmdb_id": 1757174,
+      "imdb_id": "tt39313557",
+      "titulo_original": "Bara till jul",
+      "titulo_ingles": "The Christmas Switch",
+      "ano": 2026,
+      "data_lancamento": "2026-11-12",
+      "data_qualificacao": "",
+      "sinopse_pt": "Freddie é uma garota estressada da cidade grande. Mathilda curte a rotina e adora ficar em casa. Até que elas resolvem trocar de lugar bem antes do Natal, e tudo vira um caos.",
+      "elenco": [
+        "Felice Jankell",
+        "Happy Jankell",
+        "Christian Fandango Sundgren",
+        "Celie Sparre",
+        "Anastasios Soulis",
+        "Maria Kulle",
+        "Dag Malmberg",
+        "Bengt Braskered"
+      ],
+      "diretor": "Adam Pålsson",
+      "generos": [
+        "Romance",
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/cwbRuD96GobB3YSRMnKVw3LVRLx.jpg",
+      "pais": [
+        "SE"
+      ],
+      "idiomas": [
+        "sv"
+      ],
+      "duracao": 103,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1757174-bara-till-jul/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt39313557/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Christmas%20Switch",
+        "metacritic": "https://www.metacritic.com/search/The%20Christmas%20Switch/"
+      }
+    },
+    {
       "tmdb_id": 1780407,
       "imdb_id": "tt47791876",
       "titulo_original": "Snoopy Presents: 12 Days of Snoopy",
@@ -2152,108 +2318,6 @@
       }
     },
     {
-      "tmdb_id": 1615596,
-      "imdb_id": "tt38258118",
-      "titulo_original": "Best Pancakes in the County",
-      "titulo_ingles": "Best Pancakes in the County",
-      "ano": 2026,
-      "data_lancamento": "2026-11-12",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Nicolas Cage",
-        "Justin Long",
-        "Shelley Hennig",
-        "Ravi Patel",
-        "Brandon Mychal Smith",
-        "Kelly Greyson",
-        "Jaylen Moore",
-        "Michael Sirow"
-      ],
-      "diretor": "Ken Sanzel",
-      "generos": [
-        "Ação",
-        "Thriller",
-        "Crime"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/qHBwf1eAY5CJVywGHKQbE5Lpmit.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 91,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt38258118/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Best%20Pancakes%20in%20the%20County",
-        "metacritic": "https://www.metacritic.com/search/Best%20Pancakes%20in%20the%20County/"
-      }
-    },
-    {
-      "tmdb_id": 1544126,
-      "imdb_id": "tt38281377",
-      "titulo_original": "Il rumore delle cose nuove",
-      "titulo_ingles": "The Noise of New Things",
-      "ano": 2026,
-      "data_lancamento": "2026-11-12",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Edoardo Pesce",
-        "Stefano Accorsi",
-        "Emanuela Fanelli",
-        "Lino Musella",
-        "Claudia Pandolfi",
-        "Claudio Santamaria",
-        "Vittoria Puccini",
-        "Rolando Ravello"
-      ],
-      "diretor": "Paolo Genovese",
-      "generos": [
-        "Drama"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/2Wq59OquoiAmgs1A86FfJcnzxfs.jpg",
-      "pais": [
-        "IT"
-      ],
-      "idiomas": [
-        "it"
-      ],
-      "duracao": 113,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt38281377/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Noise%20of%20New%20Things",
-        "metacritic": "https://www.metacritic.com/search/The%20Noise%20of%20New%20Things/"
-      }
-    },
-    {
       "tmdb_id": 1518204,
       "imdb_id": "tt37675123",
       "titulo_original": "Allen",
@@ -2316,70 +2380,6 @@
         "imdb": "https://www.imdb.com/title/tt37675123/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Allen",
         "metacritic": "https://www.metacritic.com/search/Allen/"
-      }
-    },
-    {
-      "tmdb_id": 1757174,
-      "imdb_id": "tt39313557",
-      "titulo_original": "Bara till jul",
-      "titulo_ingles": "The Christmas Switch",
-      "ano": 2026,
-      "data_lancamento": "2026-11-12",
-      "data_qualificacao": "",
-      "sinopse_pt": "Freddie é uma garota estressada da cidade grande. Mathilda curte a rotina e adora ficar em casa. Até que elas resolvem trocar de lugar bem antes do Natal, e tudo vira um caos.",
-      "elenco": [
-        "Felice Jankell",
-        "Happy Jankell",
-        "Christian Fandango Sundgren",
-        "Celie Sparre",
-        "Anastasios Soulis",
-        "Maria Kulle",
-        "Dag Malmberg",
-        "Bengt Braskered"
-      ],
-      "diretor": "Adam Pålsson",
-      "generos": [
-        "Romance",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/cwbRuD96GobB3YSRMnKVw3LVRLx.jpg",
-      "pais": [
-        "SE"
-      ],
-      "idiomas": [
-        "sv"
-      ],
-      "duracao": 103,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1757174-bara-till-jul/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt39313557/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Christmas%20Switch",
-        "metacritic": "https://www.metacritic.com/search/The%20Christmas%20Switch/"
       }
     },
     {
