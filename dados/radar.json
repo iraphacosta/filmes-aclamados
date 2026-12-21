@@ -1,7 +1,123 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-20T15:21:57.998Z",
+  "gerado_em": "2026-12-21T19:16:50.407Z",
   "filmes": [
+    {
+      "tmdb_id": 1619544,
+      "imdb_id": "tt39379537",
+      "titulo_original": "Felicidades",
+      "titulo_ingles": "Crappy Birthday to You",
+      "ano": 2026,
+      "data_lancamento": "2026-12-18",
+      "data_qualificacao": "",
+      "sinopse_pt": "Nesta comédia de humor ácido de Álex de la Iglesia, oito pessoas lutam para proteger as próprias vidas e seus segredos ao longo de uma noite macabra.",
+      "elenco": [
+        "Adrián Suar",
+        "Griselda Siciliani",
+        "Benjamín Vicuña",
+        "Violeta Urtizberea",
+        "Mike Amigorena",
+        "Martín Garabal",
+        "Mónica Raiola",
+        "Diego Capusotto"
+      ],
+      "diretor": "Álex de la Iglesia",
+      "generos": [
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/4WReHRwd4BaBUwEpNUSaNL4Qm4a.jpg",
+      "pais": [
+        "AR",
+        "ES"
+      ],
+      "idiomas": [
+        "es"
+      ],
+      "duracao": 86,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1619544-felicidades/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt39379537/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Crappy%20Birthday%20to%20You",
+        "metacritic": "https://www.metacritic.com/search/Crappy%20Birthday%20to%20You/"
+      }
+    },
+    {
+      "tmdb_id": 1003596,
+      "imdb_id": "tt21357150",
+      "titulo_original": "Avengers: Doomsday",
+      "titulo_ingles": "Avengers: Doomsday",
+      "ano": 2026,
+      "data_lancamento": "2026-12-16",
+      "data_qualificacao": "",
+      "sinopse_pt": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
+      "elenco": [
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal",
+        "Paul Rudd",
+        "Anthony Mackie",
+        "Florence Pugh",
+        "Vanessa Kirby"
+      ],
+      "diretor": "Joe Russo, Anthony Russo",
+      "generos": [
+        "Ficção científica",
+        "Ação",
+        "Aventura"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 149,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": 38,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": 38,
+      "disponibilidade_br": {
+        "estado": "cinema"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt21357150/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Avengers%3A%20Doomsday",
+        "metacritic": "https://www.metacritic.com/search/Avengers%3A%20Doomsday/"
+      }
+    },
     {
       "tmdb_id": 1559982,
       "imdb_id": "tt38884617",
@@ -183,60 +299,6 @@
       }
     },
     {
-      "tmdb_id": 1003596,
-      "imdb_id": "tt21357150",
-      "titulo_original": "Avengers: Doomsday",
-      "titulo_ingles": "Avengers: Doomsday",
-      "ano": 2026,
-      "data_lancamento": "2026-12-15",
-      "data_qualificacao": "",
-      "sinopse_pt": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
-      "elenco": [
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Chris Hemsworth",
-        "Pedro Pascal",
-        "Paul Rudd",
-        "Anthony Mackie",
-        "Florence Pugh",
-        "Vanessa Kirby"
-      ],
-      "diretor": "Joe Russo, Anthony Russo",
-      "generos": [
-        "Ficção científica",
-        "Ação",
-        "Aventura"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en",
-        "es",
-        "sq"
-      ],
-      "duracao": 149,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": 38,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": 38,
-      "disponibilidade_br": {
-        "estado": "cinema"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt21357150/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Avengers%3A%20Doomsday",
-        "metacritic": "https://www.metacritic.com/search/Avengers%3A%20Doomsday/"
-      }
-    },
-    {
       "tmdb_id": 1841136,
       "imdb_id": "tt42694116",
       "titulo_original": "the eternal sunshine tour",
@@ -284,6 +346,56 @@
         "imdb": "https://www.imdb.com/title/tt42694116/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=the%20eternal%20sunshine%20tour",
         "metacritic": "https://www.metacritic.com/search/the%20eternal%20sunshine%20tour/"
+      }
+    },
+    {
+      "tmdb_id": 1584720,
+      "imdb_id": "tt49892305",
+      "titulo_original": "Recep İvedik 8 - Bölüm 1: Veresiye",
+      "titulo_ingles": "Recep Ivedik 8 - Part 1: On Tab",
+      "ano": 2026,
+      "data_lancamento": "2026-12-11",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Şahan Gökbakar",
+        "Nurullah Çelebi",
+        "İrfan Kangı",
+        "Kerem Poyraz Kayaalp",
+        "Eray Türk",
+        "Bülent Özgen",
+        "Fatma Tezcan",
+        "Sonat Tokuç"
+      ],
+      "diretor": "Togan Gökbakar",
+      "generos": [
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/tQEHVqpeAW0n5pkCnFkfBgHQ2kZ.jpg",
+      "pais": [
+        "TR"
+      ],
+      "idiomas": [
+        "tr"
+      ],
+      "duracao": 88,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt49892305/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Recep%20Ivedik%208%20-%20Part%201%3A%20On%20Tab",
+        "metacritic": "https://www.metacritic.com/search/Recep%20Ivedik%208%20-%20Part%201%3A%20On%20Tab/"
       }
     },
     {
@@ -353,56 +465,6 @@
       }
     },
     {
-      "tmdb_id": 1584720,
-      "imdb_id": "tt49892305",
-      "titulo_original": "Recep İvedik 8 - Bölüm 1: Veresiye",
-      "titulo_ingles": "Recep Ivedik 8 - Part 1: On Tab",
-      "ano": 2026,
-      "data_lancamento": "2026-12-11",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Şahan Gökbakar",
-        "Nurullah Çelebi",
-        "İrfan Kangı",
-        "Kerem Poyraz Kayaalp",
-        "Eray Türk",
-        "Bülent Özgen",
-        "Fatma Tezcan",
-        "Sonat Tokuç"
-      ],
-      "diretor": "Togan Gökbakar",
-      "generos": [
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/tQEHVqpeAW0n5pkCnFkfBgHQ2kZ.jpg",
-      "pais": [
-        "TR"
-      ],
-      "idiomas": [
-        "tr"
-      ],
-      "duracao": 88,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt49892305/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Recep%20Ivedik%208%20-%20Part%201%3A%20On%20Tab",
-        "metacritic": "https://www.metacritic.com/search/Recep%20Ivedik%208%20-%20Part%201%3A%20On%20Tab/"
-      }
-    },
-    {
       "tmdb_id": 1515392,
       "imdb_id": "tt37593192",
       "titulo_original": "Bad Day",
@@ -430,7 +492,8 @@
         "US"
       ],
       "idiomas": [
-        "en"
+        "en",
+        "uk"
       ],
       "duracao": 103,
       "rt_critica": null,
@@ -527,6 +590,71 @@
         "imdb": "https://www.imdb.com/title/tt39396318/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Permafrost",
         "metacritic": "https://www.metacritic.com/search/Permafrost/"
+      }
+    },
+    {
+      "tmdb_id": 1866031,
+      "imdb_id": "tt53142050",
+      "titulo_original": "Sing: Holiday Dance-Off",
+      "titulo_ingles": "Sing: Holiday Dance-Off",
+      "ano": 2026,
+      "data_lancamento": "2026-12-09",
+      "data_qualificacao": "",
+      "sinopse_pt": "Nesta prequela de férias de Sing, o adolescente Buster Moon dirige um show espetacular de férias no ensino médio e depois trabalha incansavelmente para levar a garota dos seus sonhos e a estrela de seu show a um baile exclusivo. Mas uma noite que ele imaginou como um primeiro encontro perfeito se transforma em uma dolorosa humilhação pública. Seus sonhos são cruelmente frustrados e parece que toda esperança e alegria estão perdidas, mas a noite é uma criança... e algo, ou melhor, alguém, está prestes a mudar a vida de Buster.",
+      "elenco": [
+        "Matthew McConaughey",
+        "Dawnn Lewis",
+        "JP Karliak",
+        "Ross Marquand",
+        "Tara Strong",
+        "Bill Farmer",
+        "Fisher Stevens",
+        "Caspar Jennings"
+      ],
+      "diretor": "Garth Jennings",
+      "generos": [
+        "Romance",
+        "Animação",
+        "Família"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 15,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1866031-sing-holiday-dance-off/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt53142050/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Sing%3A%20Holiday%20Dance-Off",
+        "metacritic": "https://www.metacritic.com/search/Sing%3A%20Holiday%20Dance-Off/"
       }
     },
     {
@@ -630,71 +758,6 @@
         "imdb": "https://www.imdb.com/title/tt29122074/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Violette",
         "metacritic": "https://www.metacritic.com/search/Violette/"
-      }
-    },
-    {
-      "tmdb_id": 1866031,
-      "imdb_id": "tt53142050",
-      "titulo_original": "Sing: Holiday Dance-Off",
-      "titulo_ingles": "Sing: Holiday Dance-Off",
-      "ano": 2026,
-      "data_lancamento": "2026-12-09",
-      "data_qualificacao": "",
-      "sinopse_pt": "Nesta prequela de férias de Sing, o adolescente Buster Moon dirige um show espetacular de férias no ensino médio e depois trabalha incansavelmente para levar a garota dos seus sonhos e a estrela de seu show a um baile exclusivo. Mas uma noite que ele imaginou como um primeiro encontro perfeito se transforma em uma dolorosa humilhação pública. Seus sonhos são cruelmente frustrados e parece que toda esperança e alegria estão perdidas, mas a noite é uma criança... e algo, ou melhor, alguém, está prestes a mudar a vida de Buster.",
-      "elenco": [
-        "Matthew McConaughey",
-        "Dawnn Lewis",
-        "JP Karliak",
-        "Ross Marquand",
-        "Tara Strong",
-        "Bill Farmer",
-        "Fisher Stevens",
-        "Caspar Jennings"
-      ],
-      "diretor": "Garth Jennings",
-      "generos": [
-        "Romance",
-        "Animação",
-        "Família"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 15,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1866031-sing-holiday-dance-off/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt53142050/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Sing%3A%20Holiday%20Dance-Off",
-        "metacritic": "https://www.metacritic.com/search/Sing%3A%20Holiday%20Dance-Off/"
       }
     },
     {
@@ -825,6 +888,114 @@
       }
     },
     {
+      "tmdb_id": 1408207,
+      "imdb_id": "tt34491649",
+      "titulo_original": "Zero A.D.: The Birth of Christ",
+      "titulo_ingles": "Zero A.D.: The Birth of Christ",
+      "ano": 2026,
+      "data_lancamento": "2026-12-03",
+      "data_qualificacao": "",
+      "sinopse_pt": "Um rei consumido pelo medo recebe uma profecia sobre o nascimento de uma criança que ameaça seu reinado. Determinado a impedir o cumprimento dessa promessa divina, ele ordena a morte do menino. Mas uma mãe, guiada pela fé, protege seu filho e aceita o plano de Deus. Em meio à perseguição, uma batalha espiritual se desenrola pela salvação da humanidade. Esta é a origem de uma fé que mudará o mundo para sempre.",
+      "elenco": [
+        "Deva Cassel",
+        "Jamie Ward",
+        "Jim Caviezel",
+        "Sam Worthington",
+        "Ben Mendelsohn",
+        "Gael García Bernal",
+        "James Oliver Wheatley",
+        "Yahya Mahayni"
+      ],
+      "diretor": "Alejandro Monteverde",
+      "generos": [
+        "Drama",
+        "Thriller"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/t7HF9jEVTOIG3DdCtPwWcQp7Vyd.jpg",
+      "pais": [
+        "US",
+        "MA"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 115,
+      "rt_critica": 43,
+      "rt_publico": null,
+      "metacritic": 30,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": 43,
+      "atual_metacritic": 30,
+      "disponibilidade_br": {
+        "estado": "cinema"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt34491649/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Zero%20A.D.%3A%20The%20Birth%20of%20Christ",
+        "metacritic": "https://www.metacritic.com/search/Zero%20A.D.%3A%20The%20Birth%20of%20Christ/"
+      }
+    },
+    {
+      "tmdb_id": 1499546,
+      "imdb_id": "tt37341481",
+      "titulo_original": "Succederà questa notte",
+      "titulo_ingles": "It Will Happen Tonight",
+      "ano": 2026,
+      "data_lancamento": "2026-12-03",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Louis Garrel",
+        "Jasmine Trinca",
+        "Angela Finocchiaro",
+        "Elena Lietti",
+        "Antonio De Matteo",
+        "Andrea Lattanzi",
+        "Hippolyte Girardot",
+        "Elisabetta Traversa"
+      ],
+      "diretor": "Nanni Moretti",
+      "generos": [
+        "Drama",
+        "Romance",
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
+      "pais": [
+        "IT",
+        "ES",
+        "FR"
+      ],
+      "idiomas": [
+        "it",
+        "en",
+        "fr"
+      ],
+      "duracao": 103,
+      "rt_critica": 40,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": 40,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt37341481/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=It%20Will%20Happen%20Tonight",
+        "metacritic": "https://www.metacritic.com/search/It%20Will%20Happen%20Tonight/"
+      }
+    },
+    {
       "tmdb_id": 1591961,
       "imdb_id": "tt39107065",
       "titulo_original": "僕の狂ったフェミ彼女",
@@ -889,62 +1060,6 @@
       }
     },
     {
-      "tmdb_id": 1499546,
-      "imdb_id": "tt37341481",
-      "titulo_original": "Succederà questa notte",
-      "titulo_ingles": "It Will Happen Tonight",
-      "ano": 2026,
-      "data_lancamento": "2026-12-03",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Louis Garrel",
-        "Jasmine Trinca",
-        "Angela Finocchiaro",
-        "Elena Lietti",
-        "Antonio De Matteo",
-        "Andrea Lattanzi",
-        "Hippolyte Girardot",
-        "Elisabetta Traversa"
-      ],
-      "diretor": "Nanni Moretti",
-      "generos": [
-        "Drama",
-        "Romance",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
-      "pais": [
-        "IT",
-        "ES",
-        "FR"
-      ],
-      "idiomas": [
-        "it",
-        "en",
-        "fr"
-      ],
-      "duracao": 103,
-      "rt_critica": 40,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": 40,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt37341481/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=It%20Will%20Happen%20Tonight",
-        "metacritic": "https://www.metacritic.com/search/It%20Will%20Happen%20Tonight/"
-      }
-    },
-    {
       "tmdb_id": 1078446,
       "imdb_id": "tt32432428",
       "titulo_original": "Violent Night 2",
@@ -994,71 +1109,6 @@
         "imdb": "https://www.imdb.com/title/tt32432428/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Violent%20Night%202",
         "metacritic": "https://www.metacritic.com/search/Violent%20Night%202/"
-      }
-    },
-    {
-      "tmdb_id": 1588626,
-      "imdb_id": "tt34691287",
-      "titulo_original": "In a Holidaze",
-      "titulo_ingles": "In a Holidaze",
-      "ano": 2026,
-      "data_lancamento": "2026-12-02",
-      "data_qualificacao": "",
-      "sinopse_pt": "Presa em um loop temporal natalino, Mae precisa reviver as férias em família e se declarar para o crush de longa data se quiser conquistar o futuro que realmente deseja.",
-      "elenco": [
-        "Maddie Ziegler",
-        "Graham Phillips",
-        "Rob Lowe",
-        "Elias Kacavas",
-        "Patton Oswalt",
-        "Jackie Sandler",
-        "Gil Bellows",
-        "Andrea Anders"
-      ],
-      "diretor": "Tiffany Paulsen",
-      "generos": [
-        "Romance",
-        "Comédia",
-        "Fantasia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/9hK62ch7L3nP2wlfSKV1b35QEJt.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 107,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1588626-in-a-holidaze/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt34691287/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=In%20a%20Holidaze",
-        "metacritic": "https://www.metacritic.com/search/In%20a%20Holidaze/"
       }
     },
     {
@@ -1178,6 +1228,71 @@
         "imdb": "https://www.imdb.com/title/tt35495082/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Flesh%20%26%20Fuel",
         "metacritic": "https://www.metacritic.com/search/Flesh%20%26%20Fuel/"
+      }
+    },
+    {
+      "tmdb_id": 1588626,
+      "imdb_id": "tt34691287",
+      "titulo_original": "In a Holidaze",
+      "titulo_ingles": "In a Holidaze",
+      "ano": 2026,
+      "data_lancamento": "2026-12-02",
+      "data_qualificacao": "",
+      "sinopse_pt": "Presa em um loop temporal natalino, Mae precisa reviver as férias em família e se declarar para o crush de longa data se quiser conquistar o futuro que realmente deseja.",
+      "elenco": [
+        "Maddie Ziegler",
+        "Graham Phillips",
+        "Rob Lowe",
+        "Elias Kacavas",
+        "Patton Oswalt",
+        "Jackie Sandler",
+        "Gil Bellows",
+        "Andrea Anders"
+      ],
+      "diretor": "Tiffany Paulsen",
+      "generos": [
+        "Romance",
+        "Comédia",
+        "Fantasia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/9hK62ch7L3nP2wlfSKV1b35QEJt.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 107,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1588626-in-a-holidaze/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt34691287/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=In%20a%20Holidaze",
+        "metacritic": "https://www.metacritic.com/search/In%20a%20Holidaze/"
       }
     },
     {
@@ -1368,51 +1483,6 @@
       }
     },
     {
-      "tmdb_id": 1767284,
-      "imdb_id": "tt33473834",
-      "titulo_original": "Scorpion",
-      "titulo_ingles": "Scorpion",
-      "ano": 2026,
-      "data_lancamento": "2026-11-26",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Aaron Eckhart",
-        "Kaitlyn Kemp",
-        "Timothy V. Murphy",
-        "Laurie Love",
-        "May Badr"
-      ],
-      "diretor": "Brian Skiba",
-      "generos": [
-        "Thriller"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/dOO8M71ROj5V8gsC2O2gRt52YDV.jpg",
-      "pais": [],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 90,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt33473834/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Scorpion",
-        "metacritic": "https://www.metacritic.com/search/Scorpion/"
-      }
-    },
-    {
       "tmdb_id": 1708090,
       "imdb_id": "tt43339389",
       "titulo_original": "La notte delle fragole",
@@ -1495,7 +1565,7 @@
       "idiomas": [
         "en"
       ],
-      "duracao": 27,
+      "duracao": 31,
       "rt_critica": null,
       "rt_publico": null,
       "metacritic": null,
@@ -1521,6 +1591,51 @@
         "imdb": "https://www.imdb.com/title/tt43589736/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Mickey's%20Home%20Alone",
         "metacritic": "https://www.metacritic.com/search/Mickey's%20Home%20Alone/"
+      }
+    },
+    {
+      "tmdb_id": 1767284,
+      "imdb_id": "tt33473834",
+      "titulo_original": "Scorpion",
+      "titulo_ingles": "Scorpion",
+      "ano": 2026,
+      "data_lancamento": "2026-11-26",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Aaron Eckhart",
+        "Kaitlyn Kemp",
+        "Timothy V. Murphy",
+        "Laurie Love",
+        "May Badr"
+      ],
+      "diretor": "Brian Skiba",
+      "generos": [
+        "Thriller"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/dOO8M71ROj5V8gsC2O2gRt52YDV.jpg",
+      "pais": [],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 90,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt33473834/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Scorpion",
+        "metacritic": "https://www.metacritic.com/search/Scorpion/"
       }
     },
     {
@@ -1822,6 +1937,72 @@
       }
     },
     {
+      "tmdb_id": 1384528,
+      "imdb_id": "tt34515768",
+      "titulo_original": "ஓ.ம்: ஆபரேஷன் மோல்",
+      "titulo_ingles": "O.M: Operation Mole",
+      "ano": 2026,
+      "data_lancamento": "2026-11-19",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Dhanush",
+        "Mammootty",
+        "Sai Pallavi",
+        "Sreeleela",
+        "Indrans",
+        "Naseeruddin Shah",
+        "Renu Desai",
+        "Sanjay Swaroop"
+      ],
+      "diretor": "Rajkumar Periasamy",
+      "generos": [
+        "Crime",
+        "Ação",
+        "Thriller"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
+      "pais": [
+        "IN"
+      ],
+      "idiomas": [
+        "ta",
+        "te"
+      ],
+      "duracao": 178,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1384528-o-m-apresn-mol/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt34515768/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=O.M%3A%20Operation%20Mole",
+        "metacritic": "https://www.metacritic.com/search/O.M%3A%20Operation%20Mole/"
+      }
+    },
+    {
       "tmdb_id": 1561834,
       "imdb_id": "tt50016818",
       "titulo_original": "Son Yemek",
@@ -1951,56 +2132,6 @@
       }
     },
     {
-      "tmdb_id": 1613021,
-      "imdb_id": "tt39314834",
-      "titulo_original": "Camembert",
-      "titulo_ingles": "Camembert",
-      "ano": 2026,
-      "data_lancamento": "2026-11-18",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Kristin Scott Thomas",
-        "Alex Lutz",
-        "Pascale Arbillot",
-        "Bernard Le Coq",
-        "Guillermo Guiz",
-        "Bertrand Goncalves",
-        "Anaïde Rozam",
-        "Sacha Vanbockestal"
-      ],
-      "diretor": "Matthieu Rumani, Nicolas Slomka",
-      "generos": [
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/6SXZREznWh5vAQCcndzRuu2Q3Se.jpg",
-      "pais": [
-        "FR"
-      ],
-      "idiomas": [
-        "fr"
-      ],
-      "duracao": 91,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt39314834/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Camembert",
-        "metacritic": "https://www.metacritic.com/search/Camembert/"
-      }
-    },
-    {
       "tmdb_id": 1131943,
       "imdb_id": "tt24818230",
       "titulo_original": "Madden",
@@ -2062,6 +2193,56 @@
         "imdb": "https://www.imdb.com/title/tt24818230/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Madden",
         "metacritic": "https://www.metacritic.com/search/Madden/"
+      }
+    },
+    {
+      "tmdb_id": 1613021,
+      "imdb_id": "tt39314834",
+      "titulo_original": "Camembert",
+      "titulo_ingles": "Camembert",
+      "ano": 2026,
+      "data_lancamento": "2026-11-18",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Kristin Scott Thomas",
+        "Alex Lutz",
+        "Pascale Arbillot",
+        "Bernard Le Coq",
+        "Guillermo Guiz",
+        "Bertrand Goncalves",
+        "Anaïde Rozam",
+        "Sacha Vanbockestal"
+      ],
+      "diretor": "Matthieu Rumani, Nicolas Slomka",
+      "generos": [
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/6SXZREznWh5vAQCcndzRuu2Q3Se.jpg",
+      "pais": [
+        "FR"
+      ],
+      "idiomas": [
+        "fr"
+      ],
+      "duracao": 91,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt39314834/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Camembert",
+        "metacritic": "https://www.metacritic.com/search/Camembert/"
       }
     },
     {
@@ -2297,70 +2478,6 @@
       }
     },
     {
-      "tmdb_id": 1543469,
-      "imdb_id": "tt38213251",
-      "titulo_original": "Heartland",
-      "titulo_ingles": "Heartland",
-      "ano": 2026,
-      "data_lancamento": "2026-11-13",
-      "data_qualificacao": "",
-      "sinopse_pt": "Misty Jones (Jessica Chastain), uma ex-estrela da música country, sai do isolamento para investigar o desaparecimento de sua sobrinha — também uma cantora country em ascensão — e precisa enfrentar seu próprio passado e o submundo sórdido de Nashville. Sua busca revela um lado obscuro da cidade, onde ninguém, nem mesmo Misty, é quem aparenta ser.",
-      "elenco": [
-        "Jessica Chastain",
-        "Carter Faith",
-        "Ross Lynch",
-        "John Hawkes",
-        "Garrett Hedlund",
-        "Norbert Leo Butz",
-        "Hill Harper",
-        "Ben Dickey"
-      ],
-      "diretor": "Shana Feste",
-      "generos": [
-        "Thriller",
-        "Mistério"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/rhtPUCWTsZX9aWYeOpQDgtgCqCQ.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 113,
-      "rt_critica": 55,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": 55,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1543469-heartland/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt38213251/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Heartland",
-        "metacritic": "https://www.metacritic.com/search/Heartland/"
-      }
-    },
-    {
       "tmdb_id": 1823907,
       "imdb_id": "tt50969289",
       "titulo_original": "Russell Brand: Open Secret",
@@ -2426,6 +2543,70 @@
       }
     },
     {
+      "tmdb_id": 1543469,
+      "imdb_id": "tt38213251",
+      "titulo_original": "Heartland",
+      "titulo_ingles": "Heartland",
+      "ano": 2026,
+      "data_lancamento": "2026-11-13",
+      "data_qualificacao": "",
+      "sinopse_pt": "Misty Jones (Jessica Chastain), uma ex-estrela da música country, sai do isolamento para investigar o desaparecimento de sua sobrinha — também uma cantora country em ascensão — e precisa enfrentar seu próprio passado e o submundo sórdido de Nashville. Sua busca revela um lado obscuro da cidade, onde ninguém, nem mesmo Misty, é quem aparenta ser.",
+      "elenco": [
+        "Jessica Chastain",
+        "Carter Faith",
+        "Ross Lynch",
+        "John Hawkes",
+        "Garrett Hedlund",
+        "Norbert Leo Butz",
+        "Hill Harper",
+        "Ben Dickey"
+      ],
+      "diretor": "Shana Feste",
+      "generos": [
+        "Thriller",
+        "Mistério"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/rhtPUCWTsZX9aWYeOpQDgtgCqCQ.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 113,
+      "rt_critica": 55,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": 55,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1543469-heartland/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt38213251/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Heartland",
+        "metacritic": "https://www.metacritic.com/search/Heartland/"
+      }
+    },
+    {
       "tmdb_id": 1780407,
       "imdb_id": "tt47791876",
       "titulo_original": "Snoopy Presents: 12 Days of Snoopy",
@@ -2488,58 +2669,6 @@
         "imdb": "https://www.imdb.com/title/tt47791876/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Snoopy%20Presents%3A%2012%20Days%20of%20Snoopy",
         "metacritic": "https://www.metacritic.com/search/Snoopy%20Presents%3A%2012%20Days%20of%20Snoopy/"
-      }
-    },
-    {
-      "tmdb_id": 1615596,
-      "imdb_id": "tt38258118",
-      "titulo_original": "Best Pancakes in the County",
-      "titulo_ingles": "Best Pancakes in the County",
-      "ano": 2026,
-      "data_lancamento": "2026-11-12",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Nicolas Cage",
-        "Justin Long",
-        "Shelley Hennig",
-        "Ravi Patel",
-        "Brandon Mychal Smith",
-        "Kelly Greyson",
-        "Jaylen Moore",
-        "Michael Sirow"
-      ],
-      "diretor": "Ken Sanzel",
-      "generos": [
-        "Ação",
-        "Thriller",
-        "Crime"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/qHBwf1eAY5CJVywGHKQbE5Lpmit.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 91,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt38258118/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Best%20Pancakes%20in%20the%20County",
-        "metacritic": "https://www.metacritic.com/search/Best%20Pancakes%20in%20the%20County/"
       }
     },
     {
@@ -2669,56 +2798,6 @@
         "imdb": "https://www.imdb.com/title/tt39313557/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Christmas%20Switch",
         "metacritic": "https://www.metacritic.com/search/The%20Christmas%20Switch/"
-      }
-    },
-    {
-      "tmdb_id": 1544126,
-      "imdb_id": "tt38281377",
-      "titulo_original": "Il rumore delle cose nuove",
-      "titulo_ingles": "The Noise of New Things",
-      "ano": 2026,
-      "data_lancamento": "2026-11-12",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Edoardo Pesce",
-        "Stefano Accorsi",
-        "Emanuela Fanelli",
-        "Lino Musella",
-        "Claudia Pandolfi",
-        "Claudio Santamaria",
-        "Vittoria Puccini",
-        "Rolando Ravello"
-      ],
-      "diretor": "Paolo Genovese",
-      "generos": [
-        "Drama"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/2Wq59OquoiAmgs1A86FfJcnzxfs.jpg",
-      "pais": [
-        "IT"
-      ],
-      "idiomas": [
-        "it"
-      ],
-      "duracao": 113,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt38281377/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Noise%20of%20New%20Things",
-        "metacritic": "https://www.metacritic.com/search/The%20Noise%20of%20New%20Things/"
       }
     },
     {
@@ -3209,58 +3288,6 @@
         "imdb": "https://www.imdb.com/title/tt33512134/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Drive%20Through%20Fire",
         "metacritic": "https://www.metacritic.com/search/Drive%20Through%20Fire/"
-      }
-    },
-    {
-      "tmdb_id": 1074074,
-      "imdb_id": "tt33451014",
-      "titulo_original": "El ser querido",
-      "titulo_ingles": "The Beloved",
-      "ano": 2026,
-      "data_lancamento": "2026-05-16",
-      "data_qualificacao": "",
-      "sinopse_pt": "Um aclamado diretor espanhol se reúne com sua filha afastada, uma atriz sem sucesso, para filmar. Os dois precisam lidar com seu relacionamento tenso e problemas do passado que nenhum quer abordar diretamente.",
-      "elenco": [
-        "Javier Bardem",
-        "Victoria Luengo",
-        "Melina Matthews",
-        "Malena Villa",
-        "Mourad Ouani",
-        "Pepa Gracia",
-        "Raúl Prieto",
-        "Pablo Gómez-Pando"
-      ],
-      "diretor": "Rodrigo Sorogoyen",
-      "generos": [
-        "Drama"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/np85eyqM67U80U4mIlnB6X4dSnL.jpg",
-      "pais": [
-        "ES",
-        "FR"
-      ],
-      "idiomas": [
-        "es",
-        "en"
-      ],
-      "duracao": 135,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "cinema"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt33451014/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Beloved",
-        "metacritic": "https://www.metacritic.com/search/The%20Beloved/"
       }
     },
     {
