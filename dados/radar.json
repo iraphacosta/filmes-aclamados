@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-24T16:40:44.753Z",
+  "gerado_em": "2026-12-25T16:43:51.236Z",
   "filmes": [
     {
       "tmdb_id": 1619544,
@@ -463,72 +463,6 @@
       }
     },
     {
-      "tmdb_id": 1623160,
-      "imdb_id": "tt38973703",
-      "titulo_original": "En nombre de otro",
-      "titulo_ingles": "Proxies",
-      "ano": 2026,
-      "data_lancamento": "2026-12-11",
-      "data_qualificacao": "",
-      "sinopse_pt": "Um homem entra em uma delegacia com uma confissão, mas logo revela um plano muito mais complexo que dá início a um jogo perverso ligado a um assassinato impossível.",
-      "elenco": [
-        "Eduard Fernández",
-        "Mario Casas",
-        "Blanca Suárez",
-        "Nicolás Francella",
-        "Alexandra Jiménez",
-        "Blanca Parés",
-        "Javier Beltrán",
-        "Ana Wagener"
-      ],
-      "diretor": "Oriol Paulo",
-      "generos": [
-        "Mistério",
-        "Thriller",
-        "Crime"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/8GvhqilazqYzMXhpOGKIbYOb0xt.jpg",
-      "pais": [
-        "ES"
-      ],
-      "idiomas": [
-        "es",
-        "bg"
-      ],
-      "duracao": 126,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1623160-en-nombre-de-otro/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt38973703/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Proxies",
-        "metacritic": "https://www.metacritic.com/search/Proxies/"
-      }
-    },
-    {
       "tmdb_id": 1515392,
       "imdb_id": "tt37593192",
       "titulo_original": "Bad Day",
@@ -643,6 +577,123 @@
       }
     },
     {
+      "tmdb_id": 1623160,
+      "imdb_id": "tt38973703",
+      "titulo_original": "En nombre de otro",
+      "titulo_ingles": "Proxies",
+      "ano": 2026,
+      "data_lancamento": "2026-12-11",
+      "data_qualificacao": "",
+      "sinopse_pt": "Um homem entra em uma delegacia com uma confissão, mas logo revela um plano muito mais complexo que dá início a um jogo perverso ligado a um assassinato impossível.",
+      "elenco": [
+        "Eduard Fernández",
+        "Mario Casas",
+        "Blanca Suárez",
+        "Nicolás Francella",
+        "Alexandra Jiménez",
+        "Blanca Parés",
+        "Javier Beltrán",
+        "Ana Wagener"
+      ],
+      "diretor": "Oriol Paulo",
+      "generos": [
+        "Mistério",
+        "Thriller",
+        "Crime"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/8GvhqilazqYzMXhpOGKIbYOb0xt.jpg",
+      "pais": [
+        "ES"
+      ],
+      "idiomas": [
+        "es",
+        "bg"
+      ],
+      "duracao": 126,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1623160-en-nombre-de-otro/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt38973703/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Proxies",
+        "metacritic": "https://www.metacritic.com/search/Proxies/"
+      }
+    },
+    {
+      "tmdb_id": 1213643,
+      "imdb_id": "tt30057115",
+      "titulo_original": "Killing Castro",
+      "titulo_ingles": "Killing Castro",
+      "ano": 2026,
+      "data_lancamento": "2026-12-11",
+      "data_qualificacao": "",
+      "sinopse_pt": "Em 1960, Fidel Castro chegou aos Estados Unidos para falar na ONU. Malcolm X convida você a ficar no Harlem, no famoso Theresa Hotel. Inseguros de suas intenções, o FBI, a CIA e a máfia tentam eliminá-lo por todos os meios.",
+      "elenco": [
+        "Diego Boneta",
+        "Xolo Maridueña",
+        "KiKi Layne",
+        "Al Pacino",
+        "Alexander Ludwig",
+        "Kendrick Sampson",
+        "Logan Marshall-Green",
+        "Ron Livingston"
+      ],
+      "diretor": "Eif Rivera",
+      "generos": [
+        "Drama",
+        "História"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 102,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt30057115/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Killing%20Castro",
+        "metacritic": "https://www.metacritic.com/search/Killing%20Castro/"
+      }
+    },
+    {
       "tmdb_id": 1625106,
       "imdb_id": "tt39396318",
       "titulo_original": "Permafrost",
@@ -704,6 +755,109 @@
         "imdb": "https://www.imdb.com/title/tt39396318/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Permafrost",
         "metacritic": "https://www.metacritic.com/search/Permafrost/"
+      }
+    },
+    {
+      "tmdb_id": 1421967,
+      "imdb_id": "tt29122074",
+      "titulo_original": "Changer l'Eau des Fleurs",
+      "titulo_ingles": "Violette",
+      "ano": 2026,
+      "data_lancamento": "2026-12-09",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Leïla Bekhti",
+        "Matthias Schoenaerts",
+        "Melvil Poupaud",
+        "Anouk Grinberg",
+        "Sergio Castellitto",
+        "Alban Lenoir",
+        "Philippe Uchan",
+        "Natacha Lindinger"
+      ],
+      "diretor": "Jean-Pierre Jeunet",
+      "generos": [
+        "Drama"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/nXCS8xCMx4VRIZV1LAqHqWDdu7E.jpg",
+      "pais": [
+        "FR",
+        "IT",
+        "BE"
+      ],
+      "idiomas": [
+        "fr"
+      ],
+      "duracao": 132,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt29122074/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Violette",
+        "metacritic": "https://www.metacritic.com/search/Violette/"
+      }
+    },
+    {
+      "tmdb_id": 1563891,
+      "imdb_id": "tt42007277",
+      "titulo_original": "Mariage au goût d'orange",
+      "titulo_ingles": "Orange-Flavoured Wedding",
+      "ano": 2026,
+      "data_lancamento": "2026-12-09",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Adèle Exarchopoulos",
+        "Vincent Lacoste",
+        "Paul Kircher",
+        "Alban Lenoir",
+        "Nadia Tereszkiewicz",
+        "Malou Khebizi",
+        "Myriem Akheddiou",
+        "Noée Abita"
+      ],
+      "diretor": "Christophe Honoré",
+      "generos": [
+        "Drama",
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/zxXlaXcxhDRaKzHEtUIO9rku1j3.jpg",
+      "pais": [
+        "FR"
+      ],
+      "idiomas": [
+        "fr"
+      ],
+      "duracao": 115,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt42007277/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Orange-Flavoured%20Wedding",
+        "metacritic": "https://www.metacritic.com/search/Orange-Flavoured%20Wedding/"
       }
     },
     {
@@ -772,171 +926,6 @@
       }
     },
     {
-      "tmdb_id": 1563891,
-      "imdb_id": "tt42007277",
-      "titulo_original": "Mariage au goût d'orange",
-      "titulo_ingles": "Orange-Flavoured Wedding",
-      "ano": 2026,
-      "data_lancamento": "2026-12-09",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Adèle Exarchopoulos",
-        "Vincent Lacoste",
-        "Paul Kircher",
-        "Alban Lenoir",
-        "Nadia Tereszkiewicz",
-        "Malou Khebizi",
-        "Myriem Akheddiou",
-        "Noée Abita"
-      ],
-      "diretor": "Christophe Honoré",
-      "generos": [
-        "Drama",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/zxXlaXcxhDRaKzHEtUIO9rku1j3.jpg",
-      "pais": [
-        "FR"
-      ],
-      "idiomas": [
-        "fr"
-      ],
-      "duracao": 115,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt42007277/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Orange-Flavoured%20Wedding",
-        "metacritic": "https://www.metacritic.com/search/Orange-Flavoured%20Wedding/"
-      }
-    },
-    {
-      "tmdb_id": 1421967,
-      "imdb_id": "tt29122074",
-      "titulo_original": "Changer l'Eau des Fleurs",
-      "titulo_ingles": "Violette",
-      "ano": 2026,
-      "data_lancamento": "2026-12-09",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Leïla Bekhti",
-        "Matthias Schoenaerts",
-        "Melvil Poupaud",
-        "Anouk Grinberg",
-        "Sergio Castellitto",
-        "Alban Lenoir",
-        "Philippe Uchan",
-        "Natacha Lindinger"
-      ],
-      "diretor": "Jean-Pierre Jeunet",
-      "generos": [
-        "Drama"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/nXCS8xCMx4VRIZV1LAqHqWDdu7E.jpg",
-      "pais": [
-        "FR",
-        "IT",
-        "BE"
-      ],
-      "idiomas": [
-        "fr"
-      ],
-      "duracao": 132,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt29122074/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Violette",
-        "metacritic": "https://www.metacritic.com/search/Violette/"
-      }
-    },
-    {
-      "tmdb_id": 1519780,
-      "imdb_id": "tt48503221",
-      "titulo_original": "Diary of a Wimpy Kid Christmas: The Getaway",
-      "titulo_ingles": "Diary of a Wimpy Kid Christmas: The Getaway",
-      "ano": 2026,
-      "data_lancamento": "2026-12-04",
-      "data_qualificacao": "",
-      "sinopse_pt": "Com o estresse das festas de fim de ano chegando, a família Heffley, a contragosto de Greg, resolve ir para um resort all-inclusive numa ilha paradisíaca para ter um merecido descanso e relaxar. Os Heffleys acabam se metendo em confusões hilárias e logo descobrem que esse paraíso pode não ser tudo o que prometeram. Será que a viagem ainda tem salvação, ou as férias na ilha vão terminar em desastre?",
-      "elenco": [
-        "Jacob Isaac Peterson",
-        "Chris Diamantopoulos",
-        "Erica Cerra",
-        "Hunter Dillon",
-        "Gracen Newton",
-        "Jude Zarzaur",
-        "Fred Armisen",
-        "Beau Bridges"
-      ],
-      "diretor": "Matt Danner, Gino Nichele",
-      "generos": [
-        "Animação",
-        "Comédia",
-        "Família"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/zM8pysNWkKeVi2ePEjYxApLRCJA.jpg",
-      "pais": [
-        "US",
-        "CA"
-      ],
-      "idiomas": [
-        "en",
-        "es"
-      ],
-      "duracao": 74,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Disney Plus",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1519780-diary-of-a-wimpy-kid-christmas-the-getaway/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt48503221/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Diary%20of%20a%20Wimpy%20Kid%20Christmas%3A%20The%20Getaway",
-        "metacritic": "https://www.metacritic.com/search/Diary%20of%20a%20Wimpy%20Kid%20Christmas%3A%20The%20Getaway/"
-      }
-    },
-    {
       "tmdb_id": 1379537,
       "imdb_id": "tt34382912",
       "titulo_original": "The Gallerist",
@@ -1002,6 +991,120 @@
       }
     },
     {
+      "tmdb_id": 1519780,
+      "imdb_id": "tt48503221",
+      "titulo_original": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "titulo_ingles": "Diary of a Wimpy Kid Christmas: The Getaway",
+      "ano": 2026,
+      "data_lancamento": "2026-12-04",
+      "data_qualificacao": "",
+      "sinopse_pt": "Com o estresse das festas de fim de ano chegando, a família Heffley, a contragosto de Greg, resolve ir para um resort all-inclusive numa ilha paradisíaca para ter um merecido descanso e relaxar. Os Heffleys acabam se metendo em confusões hilárias e logo descobrem que esse paraíso pode não ser tudo o que prometeram. Será que a viagem ainda tem salvação, ou as férias na ilha vão terminar em desastre?",
+      "elenco": [
+        "Jacob Isaac Peterson",
+        "Chris Diamantopoulos",
+        "Erica Cerra",
+        "Hunter Dillon",
+        "Gracen Newton",
+        "Jude Zarzaur",
+        "Fred Armisen",
+        "Beau Bridges"
+      ],
+      "diretor": "Matt Danner, Gino Nichele",
+      "generos": [
+        "Animação",
+        "Comédia",
+        "Família"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/zM8pysNWkKeVi2ePEjYxApLRCJA.jpg",
+      "pais": [
+        "US",
+        "CA"
+      ],
+      "idiomas": [
+        "en",
+        "es"
+      ],
+      "duracao": 74,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Disney Plus",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/5eZ872CghnHFLB1j8grszbrx0dx.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1519780-diary-of-a-wimpy-kid-christmas-the-getaway/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt48503221/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Diary%20of%20a%20Wimpy%20Kid%20Christmas%3A%20The%20Getaway",
+        "metacritic": "https://www.metacritic.com/search/Diary%20of%20a%20Wimpy%20Kid%20Christmas%3A%20The%20Getaway/"
+      }
+    },
+    {
+      "tmdb_id": 1408207,
+      "imdb_id": "tt34491649",
+      "titulo_original": "Zero A.D.: The Birth of Christ",
+      "titulo_ingles": "Zero A.D.: The Birth of Christ",
+      "ano": 2026,
+      "data_lancamento": "2026-12-03",
+      "data_qualificacao": "",
+      "sinopse_pt": "Um rei consumido pelo medo recebe uma profecia sobre o nascimento de uma criança que ameaça seu reinado. Determinado a impedir o cumprimento dessa promessa divina, ele ordena a morte do menino. Mas uma mãe, guiada pela fé, protege seu filho e aceita o plano de Deus. Em meio à perseguição, uma batalha espiritual se desenrola pela salvação da humanidade. Esta é a origem de uma fé que mudará o mundo para sempre.",
+      "elenco": [
+        "Deva Cassel",
+        "Jamie Ward",
+        "Jim Caviezel",
+        "Sam Worthington",
+        "Ben Mendelsohn",
+        "Gael García Bernal",
+        "James Oliver Wheatley",
+        "Yahya Mahayni"
+      ],
+      "diretor": "Alejandro Monteverde",
+      "generos": [
+        "Drama",
+        "Thriller"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/t7HF9jEVTOIG3DdCtPwWcQp7Vyd.jpg",
+      "pais": [
+        "US",
+        "MA"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 115,
+      "rt_critica": 43,
+      "rt_publico": null,
+      "metacritic": 30,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": 43,
+      "atual_metacritic": 30,
+      "disponibilidade_br": {
+        "estado": "cinema"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt34491649/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Zero%20A.D.%3A%20The%20Birth%20of%20Christ",
+        "metacritic": "https://www.metacritic.com/search/Zero%20A.D.%3A%20The%20Birth%20of%20Christ/"
+      }
+    },
+    {
       "tmdb_id": 1499546,
       "imdb_id": "tt37341481",
       "titulo_original": "Succederà questa notte",
@@ -1055,6 +1158,58 @@
         "imdb": "https://www.imdb.com/title/tt37341481/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=It%20Will%20Happen%20Tonight",
         "metacritic": "https://www.metacritic.com/search/It%20Will%20Happen%20Tonight/"
+      }
+    },
+    {
+      "tmdb_id": 1629109,
+      "imdb_id": "tt39386269",
+      "titulo_original": "Unholy Night",
+      "titulo_ingles": "Unholy Night",
+      "ano": 2026,
+      "data_lancamento": "2026-12-03",
+      "data_qualificacao": "",
+      "sinopse_pt": "O filme acompanha Gino, cuja tradicional celebração de véspera de Natal em família italiana mergulha no caos quando sua falecida avó retorna dos mortos e dá início a uma onda de assassinatos. À medida que mais parentes mortos começam a surgir pela vizinhança, Gino precisa encontrar uma maneira de eliminar os mortos-vivos natalinos e sobreviver à reunião de família.",
+      "elenco": [
+        "Marc Bendavid",
+        "Shailene Garnett",
+        "Jacqueline Robbins",
+        "Ron Lea",
+        "Toni Ellwand",
+        "Cristina Rosato",
+        "Olivier Renaud",
+        "Celia Owen"
+      ],
+      "diretor": "Michael Gabriele",
+      "generos": [
+        "Terror",
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/1DROYMk5RCQBHGPDmbMRSDinlEW.jpg",
+      "pais": [
+        "CA"
+      ],
+      "idiomas": [
+        "en",
+        "it"
+      ],
+      "duracao": 91,
+      "rt_critica": 62,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": 62,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt39386269/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Unholy%20Night",
+        "metacritic": "https://www.metacritic.com/search/Unholy%20Night/"
       }
     },
     {
@@ -1122,110 +1277,6 @@
       }
     },
     {
-      "tmdb_id": 1629109,
-      "imdb_id": "tt39386269",
-      "titulo_original": "Unholy Night",
-      "titulo_ingles": "Unholy Night",
-      "ano": 2026,
-      "data_lancamento": "2026-12-03",
-      "data_qualificacao": "",
-      "sinopse_pt": "O filme acompanha Gino, cuja tradicional celebração de véspera de Natal em família italiana mergulha no caos quando sua falecida avó retorna dos mortos e dá início a uma onda de assassinatos. À medida que mais parentes mortos começam a surgir pela vizinhança, Gino precisa encontrar uma maneira de eliminar os mortos-vivos natalinos e sobreviver à reunião de família.",
-      "elenco": [
-        "Marc Bendavid",
-        "Shailene Garnett",
-        "Jacqueline Robbins",
-        "Ron Lea",
-        "Toni Ellwand",
-        "Cristina Rosato",
-        "Olivier Renaud",
-        "Celia Owen"
-      ],
-      "diretor": "Michael Gabriele",
-      "generos": [
-        "Terror",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/1DROYMk5RCQBHGPDmbMRSDinlEW.jpg",
-      "pais": [
-        "CA"
-      ],
-      "idiomas": [
-        "en",
-        "it"
-      ],
-      "duracao": 91,
-      "rt_critica": 62,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": 62,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt39386269/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Unholy%20Night",
-        "metacritic": "https://www.metacritic.com/search/Unholy%20Night/"
-      }
-    },
-    {
-      "tmdb_id": 1408207,
-      "imdb_id": "tt34491649",
-      "titulo_original": "Zero A.D.: The Birth of Christ",
-      "titulo_ingles": "Zero A.D.: The Birth of Christ",
-      "ano": 2026,
-      "data_lancamento": "2026-12-03",
-      "data_qualificacao": "",
-      "sinopse_pt": "Um rei consumido pelo medo recebe uma profecia sobre o nascimento de uma criança que ameaça seu reinado. Determinado a impedir o cumprimento dessa promessa divina, ele ordena a morte do menino. Mas uma mãe, guiada pela fé, protege seu filho e aceita o plano de Deus. Em meio à perseguição, uma batalha espiritual se desenrola pela salvação da humanidade. Esta é a origem de uma fé que mudará o mundo para sempre.",
-      "elenco": [
-        "Deva Cassel",
-        "Jamie Ward",
-        "Jim Caviezel",
-        "Sam Worthington",
-        "Ben Mendelsohn",
-        "Gael García Bernal",
-        "James Oliver Wheatley",
-        "Yahya Mahayni"
-      ],
-      "diretor": "Alejandro Monteverde",
-      "generos": [
-        "Drama",
-        "Thriller"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/t7HF9jEVTOIG3DdCtPwWcQp7Vyd.jpg",
-      "pais": [
-        "US",
-        "MA"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 115,
-      "rt_critica": 43,
-      "rt_publico": null,
-      "metacritic": 30,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": 43,
-      "atual_metacritic": 30,
-      "disponibilidade_br": {
-        "estado": "cinema"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt34491649/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Zero%20A.D.%3A%20The%20Birth%20of%20Christ",
-        "metacritic": "https://www.metacritic.com/search/Zero%20A.D.%3A%20The%20Birth%20of%20Christ/"
-      }
-    },
-    {
       "tmdb_id": 1078446,
       "imdb_id": "tt32432428",
       "titulo_original": "Violent Night 2",
@@ -1275,59 +1326,6 @@
         "imdb": "https://www.imdb.com/title/tt32432428/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Violent%20Night%202",
         "metacritic": "https://www.metacritic.com/search/Violent%20Night%202/"
-      }
-    },
-    {
-      "tmdb_id": 1084814,
-      "imdb_id": "tt35495082",
-      "titulo_original": "Du fioul dans les artères",
-      "titulo_ingles": "Flesh & Fuel",
-      "ano": 2026,
-      "data_lancamento": "2026-12-02",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Alexis Manenti",
-        "Julian Świeżewski",
-        "Armindo Alves de Sa",
-        "Julie Duclos",
-        "Bernard Debreyne",
-        "Mohamed Makhtoumi",
-        "Stéphanie Chamot",
-        "Ridvan Mjaku"
-      ],
-      "diretor": "Pierre le Gall",
-      "generos": [
-        "Drama"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/f2MApfmXnpDnWhLEA0k6bZo8kOl.jpg",
-      "pais": [
-        "FR",
-        "PL"
-      ],
-      "idiomas": [
-        "en",
-        "fr",
-        "pl"
-      ],
-      "duracao": 91,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt35495082/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Flesh%20%26%20Fuel",
-        "metacritic": "https://www.metacritic.com/search/Flesh%20%26%20Fuel/"
       }
     },
     {
@@ -1394,6 +1392,59 @@
         "imdb": "https://www.imdb.com/title/tt16995302/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Man%20with%20the%20Bag",
         "metacritic": "https://www.metacritic.com/search/The%20Man%20with%20the%20Bag/"
+      }
+    },
+    {
+      "tmdb_id": 1084814,
+      "imdb_id": "tt35495082",
+      "titulo_original": "Du fioul dans les artères",
+      "titulo_ingles": "Flesh & Fuel",
+      "ano": 2026,
+      "data_lancamento": "2026-12-02",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Alexis Manenti",
+        "Julian Świeżewski",
+        "Armindo Alves de Sa",
+        "Julie Duclos",
+        "Bernard Debreyne",
+        "Mohamed Makhtoumi",
+        "Stéphanie Chamot",
+        "Ridvan Mjaku"
+      ],
+      "diretor": "Pierre le Gall",
+      "generos": [
+        "Drama"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/f2MApfmXnpDnWhLEA0k6bZo8kOl.jpg",
+      "pais": [
+        "FR",
+        "PL"
+      ],
+      "idiomas": [
+        "en",
+        "fr",
+        "pl"
+      ],
+      "duracao": 91,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt35495082/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Flesh%20%26%20Fuel",
+        "metacritic": "https://www.metacritic.com/search/Flesh%20%26%20Fuel/"
       }
     },
     {
@@ -1710,56 +1761,6 @@
       }
     },
     {
-      "tmdb_id": 1708090,
-      "imdb_id": "tt43339389",
-      "titulo_original": "La notte delle fragole",
-      "titulo_ingles": "La notte delle fragole",
-      "ano": 2026,
-      "data_lancamento": "2026-11-26",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Salvatore Ficarra",
-        "Valentino Picone",
-        "Vittoria Puccini",
-        "Anna Foglietta",
-        "Giulia Fiume",
-        "Enzo Casertano",
-        "Pif",
-        "Rocco Loschiavo"
-      ],
-      "diretor": "Alessandro Genovesi",
-      "generos": [
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/zW9saC1YPpD4VPVCyDbhsGdzjxu.jpg",
-      "pais": [
-        "IT"
-      ],
-      "idiomas": [
-        "it"
-      ],
-      "duracao": 91,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt43339389/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=La%20notte%20delle%20fragole",
-        "metacritic": "https://www.metacritic.com/search/La%20notte%20delle%20fragole/"
-      }
-    },
-    {
       "tmdb_id": 1767284,
       "imdb_id": "tt33473834",
       "titulo_original": "Scorpion",
@@ -1767,7 +1768,7 @@
       "ano": 2026,
       "data_lancamento": "2026-11-26",
       "data_qualificacao": "",
-      "sinopse_pt": "O erro de uma adolescente revela que o seu pai é o \"Escorpião\" — um assassino reformado da CIA —, obrigando-os a fugir do seu antigo mentor e dos agentes letais de \"O Zoo\".",
+      "sinopse_pt": "Um assassino da CIA se esconde após assumir a culpa de uma missão fracassada. Para proteger a filha, ele deve derrubar o chefe da agência que o armou.",
       "elenco": [
         "Aaron Eckhart",
         "Kaitlyn Kemp",
@@ -1828,6 +1829,56 @@
       }
     },
     {
+      "tmdb_id": 1708090,
+      "imdb_id": "tt43339389",
+      "titulo_original": "La notte delle fragole",
+      "titulo_ingles": "La notte delle fragole",
+      "ano": 2026,
+      "data_lancamento": "2026-11-26",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Salvatore Ficarra",
+        "Valentino Picone",
+        "Vittoria Puccini",
+        "Anna Foglietta",
+        "Giulia Fiume",
+        "Enzo Casertano",
+        "Pif",
+        "Rocco Loschiavo"
+      ],
+      "diretor": "Alessandro Genovesi",
+      "generos": [
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/zW9saC1YPpD4VPVCyDbhsGdzjxu.jpg",
+      "pais": [
+        "IT"
+      ],
+      "idiomas": [
+        "it"
+      ],
+      "duracao": 91,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt43339389/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=La%20notte%20delle%20fragole",
+        "metacritic": "https://www.metacritic.com/search/La%20notte%20delle%20fragole/"
+      }
+    },
+    {
       "tmdb_id": 1720486,
       "imdb_id": "tt43621069",
       "titulo_original": "Lilo & Scratch",
@@ -1879,6 +1930,68 @@
         "imdb": "https://www.imdb.com/title/tt43621069/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Lilo%20%26%20Scratch",
         "metacritic": "https://www.metacritic.com/search/Lilo%20%26%20Scratch/"
+      }
+    },
+    {
+      "tmdb_id": 1802703,
+      "imdb_id": "tt47597255",
+      "titulo_original": "Rob Lowe: The Outsider",
+      "titulo_ingles": "Rob Lowe: The Outsider",
+      "ano": 2026,
+      "data_lancamento": "2026-11-24",
+      "data_qualificacao": "",
+      "sinopse_pt": "Rob Lowe relembra décadas de fama, contratempos e segundas chances neste documentário revelador sobre como se tornou um dos astros de carreira mais longa em Hollywood.",
+      "elenco": [
+        "Rob Lowe",
+        "Demi Moore",
+        "Mike Myers",
+        "C. Thomas Howell",
+        "Chad Lowe",
+        "Gwyneth Paltrow",
+        "Sheryl Berkoff"
+      ],
+      "diretor": "Chris Smith",
+      "generos": [
+        "Documentário"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/eYt957P2OdwMgXdKWMcrg3F9Pln.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 93,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1802703-rob-lowe-the-outsider/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt47597255/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Rob%20Lowe%3A%20The%20Outsider",
+        "metacritic": "https://www.metacritic.com/search/Rob%20Lowe%3A%20The%20Outsider/"
       }
     },
     {
@@ -1945,11 +2058,11 @@
         "Chris Pratt",
         "Jude Hill",
         "Linda Cardellini",
-        "Jocko Willink",
         "Ava Torres",
         "Levi McConaughey",
         "Darien Sills-Evans",
-        "Carl McDowell"
+        "Carl McDowell",
+        "Parker Young"
       ],
       "diretor": "McG",
       "generos": [
@@ -1993,68 +2106,6 @@
         "imdb": "https://www.imdb.com/title/tt32213169/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Way%20of%20the%20Warrior%20Kid",
         "metacritic": "https://www.metacritic.com/search/Way%20of%20the%20Warrior%20Kid/"
-      }
-    },
-    {
-      "tmdb_id": 1802703,
-      "imdb_id": "tt47597255",
-      "titulo_original": "Rob Lowe: The Outsider",
-      "titulo_ingles": "Rob Lowe: The Outsider",
-      "ano": 2026,
-      "data_lancamento": "2026-11-24",
-      "data_qualificacao": "",
-      "sinopse_pt": "Rob Lowe relembra décadas de fama, contratempos e segundas chances neste documentário revelador sobre como se tornou um dos astros de carreira mais longa em Hollywood.",
-      "elenco": [
-        "Rob Lowe",
-        "Demi Moore",
-        "Mike Myers",
-        "C. Thomas Howell",
-        "Chad Lowe",
-        "Gwyneth Paltrow",
-        "Sheryl Berkoff"
-      ],
-      "diretor": "Chris Smith",
-      "generos": [
-        "Documentário"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/eYt957P2OdwMgXdKWMcrg3F9Pln.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 93,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1802703-rob-lowe-the-outsider/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt47597255/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Rob%20Lowe%3A%20The%20Outsider",
-        "metacritic": "https://www.metacritic.com/search/Rob%20Lowe%3A%20The%20Outsider/"
       }
     },
     {
@@ -2165,6 +2216,60 @@
       }
     },
     {
+      "tmdb_id": 1287520,
+      "imdb_id": "tt9219630",
+      "titulo_original": "November 1963",
+      "titulo_ingles": "November 1963",
+      "ano": 2026,
+      "data_lancamento": "2026-11-20",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "John Travolta",
+        "Dermot Mulroney",
+        "Mandy Patinkin",
+        "Jefferson White",
+        "Robert Carlyle",
+        "Riley Davis",
+        "Neil Jackson",
+        "David MacInnis"
+      ],
+      "diretor": "Roland Joffé",
+      "generos": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/aJdGySccVwjH0F4QMbNziOnIukZ.jpg",
+      "pais": [
+        "US",
+        "CA",
+        "DE"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 107,
+      "rt_critica": 32,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": 32,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt9219630/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=November%201963",
+        "metacritic": "https://www.metacritic.com/search/November%201963/"
+      }
+    },
+    {
       "tmdb_id": 1568060,
       "imdb_id": "tt18351090",
       "titulo_original": "Perfectos mentirosos",
@@ -2228,60 +2333,6 @@
         "imdb": "https://www.imdb.com/title/tt18351090/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Perfect%20Liars",
         "metacritic": "https://www.metacritic.com/search/Perfect%20Liars/"
-      }
-    },
-    {
-      "tmdb_id": 1287520,
-      "imdb_id": "tt9219630",
-      "titulo_original": "November 1963",
-      "titulo_ingles": "November 1963",
-      "ano": 2026,
-      "data_lancamento": "2026-11-20",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "John Travolta",
-        "Dermot Mulroney",
-        "Mandy Patinkin",
-        "Jefferson White",
-        "Robert Carlyle",
-        "Riley Davis",
-        "Neil Jackson",
-        "David MacInnis"
-      ],
-      "diretor": "Roland Joffé",
-      "generos": [
-        "Crime",
-        "Thriller",
-        "Drama"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/aJdGySccVwjH0F4QMbNziOnIukZ.jpg",
-      "pais": [
-        "US",
-        "CA",
-        "DE"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 107,
-      "rt_critica": 32,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": 32,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt9219630/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=November%201963",
-        "metacritic": "https://www.metacritic.com/search/November%201963/"
       }
     },
     {
@@ -2415,6 +2466,57 @@
       }
     },
     {
+      "tmdb_id": 1502759,
+      "imdb_id": "tt37424290",
+      "titulo_original": "Jupiter",
+      "titulo_ingles": "Jupiter",
+      "ano": 2026,
+      "data_lancamento": "2026-11-18",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Denis Ménochet",
+        "Ella Rumpf",
+        "Céline Sallette",
+        "Dominique Blanc",
+        "Reda Kateb",
+        "André Dussollier",
+        "Frédéric Pierrot",
+        "Cédric Kahn"
+      ],
+      "diretor": "Alexandre Smia",
+      "generos": [
+        "Drama",
+        "Thriller"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/cl7wDxqCkEy0IEuvVq47SrH6dn3.jpg",
+      "pais": [
+        "FR"
+      ],
+      "idiomas": [
+        "fr"
+      ],
+      "duracao": 87,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt37424290/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Jupiter",
+        "metacritic": "https://www.metacritic.com/search/Jupiter/"
+      }
+    },
+    {
       "tmdb_id": 1551025,
       "imdb_id": "tt6611324",
       "titulo_original": "Guarding Stars",
@@ -2477,6 +2579,56 @@
         "imdb": "https://www.imdb.com/title/tt6611324/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Guarding%20Stars",
         "metacritic": "https://www.metacritic.com/search/Guarding%20Stars/"
+      }
+    },
+    {
+      "tmdb_id": 1613021,
+      "imdb_id": "tt39314834",
+      "titulo_original": "Camembert",
+      "titulo_ingles": "Camembert",
+      "ano": 2026,
+      "data_lancamento": "2026-11-18",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Kristin Scott Thomas",
+        "Alex Lutz",
+        "Pascale Arbillot",
+        "Bernard Le Coq",
+        "Guillermo Guiz",
+        "Bertrand Goncalves",
+        "Anaïde Rozam",
+        "Sacha Vanbockestal"
+      ],
+      "diretor": "Matthieu Rumani, Nicolas Slomka",
+      "generos": [
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/6SXZREznWh5vAQCcndzRuu2Q3Se.jpg",
+      "pais": [
+        "FR"
+      ],
+      "idiomas": [
+        "fr"
+      ],
+      "duracao": 91,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt39314834/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Camembert",
+        "metacritic": "https://www.metacritic.com/search/Camembert/"
       }
     },
     {
@@ -2544,107 +2696,6 @@
       }
     },
     {
-      "tmdb_id": 1613021,
-      "imdb_id": "tt39314834",
-      "titulo_original": "Camembert",
-      "titulo_ingles": "Camembert",
-      "ano": 2026,
-      "data_lancamento": "2026-11-18",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Kristin Scott Thomas",
-        "Alex Lutz",
-        "Pascale Arbillot",
-        "Bernard Le Coq",
-        "Guillermo Guiz",
-        "Bertrand Goncalves",
-        "Anaïde Rozam",
-        "Sacha Vanbockestal"
-      ],
-      "diretor": "Matthieu Rumani, Nicolas Slomka",
-      "generos": [
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/6SXZREznWh5vAQCcndzRuu2Q3Se.jpg",
-      "pais": [
-        "FR"
-      ],
-      "idiomas": [
-        "fr"
-      ],
-      "duracao": 91,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt39314834/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Camembert",
-        "metacritic": "https://www.metacritic.com/search/Camembert/"
-      }
-    },
-    {
-      "tmdb_id": 1502759,
-      "imdb_id": "tt37424290",
-      "titulo_original": "Jupiter",
-      "titulo_ingles": "Jupiter",
-      "ano": 2026,
-      "data_lancamento": "2026-11-18",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Denis Ménochet",
-        "Ella Rumpf",
-        "Céline Sallette",
-        "Dominique Blanc",
-        "Reda Kateb",
-        "André Dussollier",
-        "Frédéric Pierrot",
-        "Cédric Kahn"
-      ],
-      "diretor": "Alexandre Smia",
-      "generos": [
-        "Drama",
-        "Thriller"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/cl7wDxqCkEy0IEuvVq47SrH6dn3.jpg",
-      "pais": [
-        "FR"
-      ],
-      "idiomas": [
-        "fr"
-      ],
-      "duracao": 87,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt37424290/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Jupiter",
-        "metacritic": "https://www.metacritic.com/search/Jupiter/"
-      }
-    },
-    {
       "tmdb_id": 1791730,
       "imdb_id": "tt48434154",
       "titulo_original": "Primetime Preacher$",
@@ -2707,63 +2758,6 @@
       }
     },
     {
-      "tmdb_id": 1773345,
-      "imdb_id": "tt46076002",
-      "titulo_original": "The Nights Before Christmas",
-      "titulo_ingles": "The Nights Before Christmas",
-      "ano": 2026,
-      "data_lancamento": "2026-11-14",
-      "data_qualificacao": "",
-      "sinopse_pt": "Quando um desejo mágico o aprisiona em uma véspera de Natal sem fim, um homem aproveita ao máximo seu tempo extra enquanto tenta conquistar o coração de uma mulher que o esquece todas as manhãs.",
-      "elenco": [
-        "Tyler Hynes",
-        "Laci J. Mailey",
-        "Marlee Walchuk",
-        "Rick Dobran",
-        "Oscar Chark",
-        "Deborah Finkel",
-        "Michael Ryan",
-        "Jessie Liang"
-      ],
-      "diretor": "Lucie Guest",
-      "generos": [
-        "Romance",
-        "Comédia",
-        "Cinema TV",
-        "Fantasia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/313RVYAdotWQQRuUSrZj9CIoEdk.jpg",
-      "pais": [
-        "US",
-        "CA"
-      ],
-      "idiomas": [
-        "en",
-        "es",
-        "fr",
-        "sk"
-      ],
-      "duracao": 84,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt46076002/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Nights%20Before%20Christmas",
-        "metacritic": "https://www.metacritic.com/search/The%20Nights%20Before%20Christmas/"
-      }
-    },
-    {
       "tmdb_id": 1716604,
       "imdb_id": "tt43596156",
       "titulo_original": "A Proud Family Wizmas",
@@ -2822,6 +2816,63 @@
         "imdb": "https://www.imdb.com/title/tt43596156/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=A%20Proud%20Family%20Wizmas",
         "metacritic": "https://www.metacritic.com/search/A%20Proud%20Family%20Wizmas/"
+      }
+    },
+    {
+      "tmdb_id": 1773345,
+      "imdb_id": "tt46076002",
+      "titulo_original": "The Nights Before Christmas",
+      "titulo_ingles": "The Nights Before Christmas",
+      "ano": 2026,
+      "data_lancamento": "2026-11-14",
+      "data_qualificacao": "",
+      "sinopse_pt": "Quando um desejo mágico o aprisiona em uma véspera de Natal sem fim, um homem aproveita ao máximo seu tempo extra enquanto tenta conquistar o coração de uma mulher que o esquece todas as manhãs.",
+      "elenco": [
+        "Tyler Hynes",
+        "Laci J. Mailey",
+        "Marlee Walchuk",
+        "Rick Dobran",
+        "Oscar Chark",
+        "Deborah Finkel",
+        "Michael Ryan",
+        "Jessie Liang"
+      ],
+      "diretor": "Lucie Guest",
+      "generos": [
+        "Romance",
+        "Comédia",
+        "Cinema TV",
+        "Fantasia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/313RVYAdotWQQRuUSrZj9CIoEdk.jpg",
+      "pais": [
+        "US",
+        "CA"
+      ],
+      "idiomas": [
+        "en",
+        "es",
+        "fr",
+        "sk"
+      ],
+      "duracao": 84,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt46076002/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Nights%20Before%20Christmas",
+        "metacritic": "https://www.metacritic.com/search/The%20Nights%20Before%20Christmas/"
       }
     },
     {
@@ -3259,71 +3310,6 @@
         "imdb": "https://www.imdb.com/title/tt33512134/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Drive%20Through%20Fire",
         "metacritic": "https://www.metacritic.com/search/Drive%20Through%20Fire/"
-      }
-    },
-    {
-      "tmdb_id": 1418709,
-      "imdb_id": "tt34724686",
-      "titulo_original": "Bagarre",
-      "titulo_ingles": "Brawlers",
-      "ano": 2026,
-      "data_lancamento": "2026-04-15",
-      "data_qualificacao": "",
-      "sinopse_pt": "Precisando de dinheiro para cuidar de sua cachorrinha, Naïm começa a trabalhar para um serviço clandestino de Marselha que resolve os problemas dos clientes na porrada.",
-      "elenco": [
-        "Nassim Lyes",
-        "Anaïde Rozam",
-        "Ramzy Bedia",
-        "Hedi Bouchenafa",
-        "Arriles Amrani",
-        "Matthieu Longatte",
-        "Marina Foïs",
-        "Hatik"
-      ],
-      "diretor": "Julien Royal",
-      "generos": [
-        "Ação",
-        "Aventura",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/6pX3N0psxFMfcYEyJH7Tv8ocl66.jpg",
-      "pais": [
-        "FR"
-      ],
-      "idiomas": [
-        "fr"
-      ],
-      "duracao": 99,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/eGUwOOIxcazwEBxqJpSN5sWEu6V.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1418709-bagarre/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt34724686/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Brawlers",
-        "metacritic": "https://www.metacritic.com/search/Brawlers/"
       }
     },
     {
