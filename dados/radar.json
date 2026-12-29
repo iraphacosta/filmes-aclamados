@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-28T20:13:16.148Z",
+  "gerado_em": "2026-12-29T17:27:15.015Z",
   "filmes": [
     {
       "tmdb_id": 1493004,
@@ -125,6 +125,66 @@
       }
     },
     {
+      "tmdb_id": 1620334,
+      "imdb_id": "tt39384188",
+      "titulo_original": "Zemsta",
+      "titulo_ingles": "Revenge",
+      "ano": 2026,
+      "data_lancamento": "2026-12-23",
+      "data_qualificacao": "",
+      "sinopse_pt": "Uma esposa forma uma aliança com a ex-amante do marido, transformando a vingança de ambas em uma jornada caótica e comovente rumo à amizade e à autoaceitação.",
+      "elenco": [
+        "Vanessa Aleksander",
+        "Izabela Kuna",
+        "Michał Żebrowski",
+        "Stanisław Linowski",
+        "Zuzanna Lit",
+        "Dawid Ptak",
+        "Zbigniew Zamachowski",
+        "Filip Gurłacz"
+      ],
+      "diretor": "Kalina Alabrudzińska",
+      "generos": [
+        "Comédia",
+        "Thriller",
+        "Crime"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/7RnXB04o8NfDJZ2ShyWuncGIpvQ.jpg",
+      "pais": [
+        "PL"
+      ],
+      "idiomas": [
+        "pl"
+      ],
+      "duracao": 97,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1620334-zemsta/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt39384188/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Revenge",
+        "metacritic": "https://www.metacritic.com/search/Revenge/"
+      }
+    },
+    {
       "tmdb_id": 1145110,
       "imdb_id": "tt28228084",
       "titulo_original": "किंग",
@@ -175,70 +235,6 @@
         "imdb": "https://www.imdb.com/title/tt28228084/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=King",
         "metacritic": "https://www.metacritic.com/search/King/"
-      }
-    },
-    {
-      "tmdb_id": 1092934,
-      "imdb_id": "tt37543981",
-      "titulo_original": "Il ministero dell’amore",
-      "titulo_ingles": "Ministry of Love",
-      "ano": 2026,
-      "data_lancamento": "2026-12-18",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Pif",
-        "Alessandra Mastronardi",
-        "Corrado Guzzanti",
-        "Pietro Sermonti",
-        "Angela Finocchiaro",
-        "Carlo Luca De Ruggieri",
-        "Massimo De Lorenzo",
-        "Dharma Mangia Woods"
-      ],
-      "diretor": "Luca Vendruscolo, Giacomo Ciarrapico",
-      "generos": [
-        "Comédia",
-        "Romance"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
-      "pais": [
-        "IT"
-      ],
-      "idiomas": [
-        "it"
-      ],
-      "duracao": 106,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Amazon Prime Video",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
-          },
-          {
-            "nome": "Amazon Prime Video with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1092934-il-ministero-dell-amore/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt37543981/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Ministry%20of%20Love",
-        "metacritic": "https://www.metacritic.com/search/Ministry%20of%20Love/"
       }
     },
     {
@@ -306,6 +302,70 @@
       }
     },
     {
+      "tmdb_id": 1092934,
+      "imdb_id": "tt37543981",
+      "titulo_original": "Il ministero dell’amore",
+      "titulo_ingles": "Ministry of Love",
+      "ano": 2026,
+      "data_lancamento": "2026-12-18",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Pif",
+        "Alessandra Mastronardi",
+        "Corrado Guzzanti",
+        "Pietro Sermonti",
+        "Angela Finocchiaro",
+        "Carlo Luca De Ruggieri",
+        "Massimo De Lorenzo",
+        "Dharma Mangia Woods"
+      ],
+      "diretor": "Luca Vendruscolo, Giacomo Ciarrapico",
+      "generos": [
+        "Comédia",
+        "Romance"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
+      "pais": [
+        "IT"
+      ],
+      "idiomas": [
+        "it"
+      ],
+      "duracao": 106,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Amazon Prime Video",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          },
+          {
+            "nome": "Amazon Prime Video with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1092934-il-ministero-dell-amore/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt37543981/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Ministry%20of%20Love",
+        "metacritic": "https://www.metacritic.com/search/Ministry%20of%20Love/"
+      }
+    },
+    {
       "tmdb_id": 1632174,
       "imdb_id": "tt39787583",
       "titulo_original": "Nella gioia e nel dolore",
@@ -353,185 +413,6 @@
         "imdb": "https://www.imdb.com/title/tt39787583/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=For%20Better%20And%20For%20Worse",
         "metacritic": "https://www.metacritic.com/search/For%20Better%20And%20For%20Worse/"
-      }
-    },
-    {
-      "tmdb_id": 1417487,
-      "imdb_id": "tt38354266",
-      "titulo_original": "चोर निकल के भागा २",
-      "titulo_ingles": "Chor Nikal Ke Bhaga 2",
-      "ano": 2026,
-      "data_lancamento": "2026-12-16",
-      "data_qualificacao": "",
-      "sinopse_pt": "Um cruzeiro de luxo, uma coroa inestimável e piratas à espreita. Envolvida em mais um assalto perigoso, Neha Grover precisa enganar rivais implacáveis para sobreviver à viagem.",
-      "elenco": [
-        "Yami Gautam Dhar",
-        "Sunny Kaushal",
-        "Shreya Chaudhary",
-        "Sharad Kelkar",
-        "Indraneil Sengupta",
-        "Shruti Pandey",
-        "Mark Bennington",
-        "Dhanisha Bhavsar"
-      ],
-      "diretor": "Ajay Singh",
-      "generos": [
-        "Ação",
-        "Drama"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/11zuOARMlyXJahBbRFSX93rPdMz.jpg",
-      "pais": [
-        "IN"
-      ],
-      "idiomas": [
-        "hi"
-      ],
-      "duracao": 113,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1417487-cor-nikl-ke-bhaga/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt38354266/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Chor%20Nikal%20Ke%20Bhaga%202",
-        "metacritic": "https://www.metacritic.com/search/Chor%20Nikal%20Ke%20Bhaga%202/"
-      }
-    },
-    {
-      "tmdb_id": 1831555,
-      "imdb_id": "tt51547873",
-      "titulo_original": "A Deadly Affair: The Pamela Smart Story",
-      "titulo_ingles": "A Deadly Affair: The Pamela Smart Story",
-      "ano": 2026,
-      "data_lancamento": "2026-12-16",
-      "data_qualificacao": "",
-      "sinopse_pt": "O assassinato do marido de Pamela Smart coloca em foco a relação dela com um estudante adolescente. Este documentário analisa o caso que chocou os Estados Unidos.",
-      "elenco": [
-        "Pamela Smart",
-        "Gregg Smart",
-        "William \"Billy\" Flynn",
-        "Dan Pelletier",
-        "Bill Spencer",
-        "Cecelia Pierce",
-        "Paul Maggiotto",
-        "Mark Sisti"
-      ],
-      "diretor": "Lyttanya Shannon",
-      "generos": [
-        "Documentário"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/j2i6v0njGD5pEo05pBWy23Ketlm.jpg",
-      "pais": [
-        "GB"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 86,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1831555-a-deadly-affair-the-pamela-smart-story/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt51547873/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=A%20Deadly%20Affair%3A%20The%20Pamela%20Smart%20Story",
-        "metacritic": "https://www.metacritic.com/search/A%20Deadly%20Affair%3A%20The%20Pamela%20Smart%20Story/"
-      }
-    },
-    {
-      "tmdb_id": 1003596,
-      "imdb_id": "tt21357150",
-      "titulo_original": "Avengers: Doomsday",
-      "titulo_ingles": "Avengers: Doomsday",
-      "ano": 2026,
-      "data_lancamento": "2026-12-16",
-      "data_qualificacao": "",
-      "sinopse_pt": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
-      "elenco": [
-        "Robert Downey Jr.",
-        "Chris Evans",
-        "Chris Hemsworth",
-        "Pedro Pascal",
-        "Paul Rudd",
-        "Anthony Mackie",
-        "Florence Pugh",
-        "Vanessa Kirby"
-      ],
-      "diretor": "Joe Russo, Anthony Russo",
-      "generos": [
-        "Ficção científica",
-        "Ação",
-        "Aventura"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 149,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": 38,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": 38,
-      "disponibilidade_br": {
-        "estado": "cinema"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt21357150/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Avengers%3A%20Doomsday",
-        "metacritic": "https://www.metacritic.com/search/Avengers%3A%20Doomsday/"
       }
     },
     {
@@ -599,6 +480,237 @@
       }
     },
     {
+      "tmdb_id": 1831555,
+      "imdb_id": "tt51547873",
+      "titulo_original": "A Deadly Affair: The Pamela Smart Story",
+      "titulo_ingles": "A Deadly Affair: The Pamela Smart Story",
+      "ano": 2026,
+      "data_lancamento": "2026-12-16",
+      "data_qualificacao": "",
+      "sinopse_pt": "O assassinato do marido de Pamela Smart coloca em foco a relação dela com um estudante adolescente. Este documentário analisa o caso que chocou os Estados Unidos.",
+      "elenco": [
+        "Pamela Smart",
+        "Gregg Smart",
+        "William \"Billy\" Flynn",
+        "Dan Pelletier",
+        "Bill Spencer",
+        "Cecelia Pierce",
+        "Paul Maggiotto",
+        "Mark Sisti"
+      ],
+      "diretor": "Lyttanya Shannon",
+      "generos": [
+        "Documentário"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/j2i6v0njGD5pEo05pBWy23Ketlm.jpg",
+      "pais": [
+        "GB"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 86,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1831555-a-deadly-affair-the-pamela-smart-story/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt51547873/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=A%20Deadly%20Affair%3A%20The%20Pamela%20Smart%20Story",
+        "metacritic": "https://www.metacritic.com/search/A%20Deadly%20Affair%3A%20The%20Pamela%20Smart%20Story/"
+      }
+    },
+    {
+      "tmdb_id": 1417487,
+      "imdb_id": "tt38354266",
+      "titulo_original": "चोर निकल के भागा २",
+      "titulo_ingles": "Chor Nikal Ke Bhaga 2",
+      "ano": 2026,
+      "data_lancamento": "2026-12-16",
+      "data_qualificacao": "",
+      "sinopse_pt": "Um cruzeiro de luxo, uma coroa inestimável e piratas à espreita. Envolvida em mais um assalto perigoso, Neha Grover precisa enganar rivais implacáveis para sobreviver à viagem.",
+      "elenco": [
+        "Yami Gautam Dhar",
+        "Sunny Kaushal",
+        "Shreya Chaudhary",
+        "Sharad Kelkar",
+        "Indraneil Sengupta",
+        "Shruti Pandey",
+        "Mark Bennington",
+        "Dhanisha Bhavsar"
+      ],
+      "diretor": "Ajay Singh",
+      "generos": [
+        "Ação",
+        "Drama"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/11zuOARMlyXJahBbRFSX93rPdMz.jpg",
+      "pais": [
+        "IN"
+      ],
+      "idiomas": [
+        "hi"
+      ],
+      "duracao": 113,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1417487-cor-nikl-ke-bhaga/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt38354266/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Chor%20Nikal%20Ke%20Bhaga%202",
+        "metacritic": "https://www.metacritic.com/search/Chor%20Nikal%20Ke%20Bhaga%202/"
+      }
+    },
+    {
+      "tmdb_id": 1003596,
+      "imdb_id": "tt21357150",
+      "titulo_original": "Avengers: Doomsday",
+      "titulo_ingles": "Avengers: Doomsday",
+      "ano": 2026,
+      "data_lancamento": "2026-12-16",
+      "data_qualificacao": "",
+      "sinopse_pt": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
+      "elenco": [
+        "Robert Downey Jr.",
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Pedro Pascal",
+        "Paul Rudd",
+        "Anthony Mackie",
+        "Florence Pugh",
+        "Vanessa Kirby"
+      ],
+      "diretor": "Joe Russo, Anthony Russo",
+      "generos": [
+        "Ficção científica",
+        "Ação",
+        "Aventura"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/aSzeVbyyU65420A1646YfHcf6Zt.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 149,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": 38,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": 38,
+      "disponibilidade_br": {
+        "estado": "cinema"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt21357150/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Avengers%3A%20Doomsday",
+        "metacritic": "https://www.metacritic.com/search/Avengers%3A%20Doomsday/"
+      }
+    },
+    {
+      "tmdb_id": 1389765,
+      "imdb_id": "tt38807532",
+      "titulo_original": "Batman: Knightfall Part 2: Knightquest",
+      "titulo_ingles": "Batman: Knightfall Part 2: Knightquest",
+      "ano": 2026,
+      "data_lancamento": "2026-12-15",
+      "data_qualificacao": "",
+      "sinopse_pt": "O Asilo Arkham foi destruído e seus internos estão soltos em Gotham. Batman corre para capturar seus maiores inimigos, mas é levado ao limite físico e mental em um confronto final contra uma nova ameaça: Bane.",
+      "elenco": [
+        "Anson Mount",
+        "Michael Mando",
+        "Pablo Schreiber",
+        "Bruce Boxleitner",
+        "Jessica Camacho",
+        "Darin De Paul",
+        "Alex Désert",
+        "Jason Flemyng"
+      ],
+      "diretor": "Jeff Wamester",
+      "generos": [
+        "Animação",
+        "Ação",
+        "Aventura"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/bGE3BR8CHs2B0OKQqC9JYC1beXf.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 76,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt38807532/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Batman%3A%20Knightfall%20Part%202%3A%20Knightquest",
+        "metacritic": "https://www.metacritic.com/search/Batman%3A%20Knightfall%20Part%202%3A%20Knightquest/"
+      }
+    },
+    {
       "tmdb_id": 1620662,
       "imdb_id": "tt39385923",
       "titulo_original": "Campioni",
@@ -660,58 +772,6 @@
         "imdb": "https://www.imdb.com/title/tt39385923/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Champs",
         "metacritic": "https://www.metacritic.com/search/The%20Champs/"
-      }
-    },
-    {
-      "tmdb_id": 1389765,
-      "imdb_id": "tt38807532",
-      "titulo_original": "Batman: Knightfall Part 2: Knightquest",
-      "titulo_ingles": "Batman: Knightfall Part 2: Knightquest",
-      "ano": 2026,
-      "data_lancamento": "2026-12-15",
-      "data_qualificacao": "",
-      "sinopse_pt": "O Asilo Arkham foi destruído e seus internos estão soltos em Gotham. Batman corre para capturar seus maiores inimigos, mas é levado ao limite físico e mental em um confronto final contra uma nova ameaça: Bane.",
-      "elenco": [
-        "Anson Mount",
-        "Michael Mando",
-        "Pablo Schreiber",
-        "Bruce Boxleitner",
-        "Jessica Camacho",
-        "Darin De Paul",
-        "Alex Désert",
-        "Jason Flemyng"
-      ],
-      "diretor": "Jeff Wamester",
-      "generos": [
-        "Animação",
-        "Ação",
-        "Aventura"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/XMh9LF4wouL01MKF1LMgqLAkwG.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 76,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt38807532/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Batman%3A%20Knightfall%20Part%202%3A%20Knightquest",
-        "metacritic": "https://www.metacritic.com/search/Batman%3A%20Knightfall%20Part%202%3A%20Knightquest/"
       }
     },
     {
@@ -816,6 +876,120 @@
       }
     },
     {
+      "tmdb_id": 1515392,
+      "imdb_id": "tt37593192",
+      "titulo_original": "Bad Day",
+      "titulo_ingles": "Bad Day",
+      "ano": 2026,
+      "data_lancamento": "2026-12-11",
+      "data_qualificacao": "",
+      "sinopse_pt": "Nesta comédia estrelada por Cameron Diaz, a mãe solo Joy faz de tudo para cumprir uma promessa que fez à filha ao longo de um dia horrível e totalmente caótico.",
+      "elenco": [
+        "Cameron Diaz",
+        "Rhenzy Feliz",
+        "Danielle Brooks",
+        "Jessica Belkin",
+        "Ed O'Neill",
+        "John Higgins",
+        "Emma Pearson",
+        "Ben Schwartz"
+      ],
+      "diretor": "Jake Szymanski",
+      "generos": [
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/9o5Mqm63VXfqZBoBzMwaFO9sNPl.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en",
+        "uk"
+      ],
+      "duracao": 103,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1515392-bad-day/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt37593192/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Bad%20Day",
+        "metacritic": "https://www.metacritic.com/search/Bad%20Day/"
+      }
+    },
+    {
+      "tmdb_id": 1584720,
+      "imdb_id": "tt49892305",
+      "titulo_original": "Recep İvedik 8 - Bölüm 1: Veresiye",
+      "titulo_ingles": "Recep Ivedik 8 | Part 1: On Tab",
+      "ano": 2026,
+      "data_lancamento": "2026-12-11",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Şahan Gökbakar",
+        "Nurullah Çelebi",
+        "İrfan Kangı",
+        "Kerem Poyraz Kayaalp",
+        "Eray Türk",
+        "Bülent Özgen",
+        "Fatma Tezcan",
+        "Sonat Tokuç"
+      ],
+      "diretor": "Togan Gökbakar",
+      "generos": [
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/tQEHVqpeAW0n5pkCnFkfBgHQ2kZ.jpg",
+      "pais": [
+        "TR"
+      ],
+      "idiomas": [
+        "tr"
+      ],
+      "duracao": 88,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt49892305/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Recep%20Ivedik%208%20%7C%20Part%201%3A%20On%20Tab",
+        "metacritic": "https://www.metacritic.com/search/Recep%20Ivedik%208%20%7C%20Part%201%3A%20On%20Tab/"
+      }
+    },
+    {
       "tmdb_id": 1623160,
       "imdb_id": "tt38973703",
       "titulo_original": "En nombre de otro",
@@ -879,120 +1053,6 @@
         "imdb": "https://www.imdb.com/title/tt38973703/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Proxies",
         "metacritic": "https://www.metacritic.com/search/Proxies/"
-      }
-    },
-    {
-      "tmdb_id": 1584720,
-      "imdb_id": "tt49892305",
-      "titulo_original": "Recep İvedik 8 - Bölüm 1: Veresiye",
-      "titulo_ingles": "Recep Ivedik 8 | Part 1: On Tab",
-      "ano": 2026,
-      "data_lancamento": "2026-12-11",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Şahan Gökbakar",
-        "Nurullah Çelebi",
-        "İrfan Kangı",
-        "Kerem Poyraz Kayaalp",
-        "Eray Türk",
-        "Bülent Özgen",
-        "Fatma Tezcan",
-        "Sonat Tokuç"
-      ],
-      "diretor": "Togan Gökbakar",
-      "generos": [
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/tQEHVqpeAW0n5pkCnFkfBgHQ2kZ.jpg",
-      "pais": [
-        "TR"
-      ],
-      "idiomas": [
-        "tr"
-      ],
-      "duracao": 88,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt49892305/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Recep%20Ivedik%208%20%7C%20Part%201%3A%20On%20Tab",
-        "metacritic": "https://www.metacritic.com/search/Recep%20Ivedik%208%20%7C%20Part%201%3A%20On%20Tab/"
-      }
-    },
-    {
-      "tmdb_id": 1515392,
-      "imdb_id": "tt37593192",
-      "titulo_original": "Bad Day",
-      "titulo_ingles": "Bad Day",
-      "ano": 2026,
-      "data_lancamento": "2026-12-11",
-      "data_qualificacao": "",
-      "sinopse_pt": "Nesta comédia estrelada por Cameron Diaz, a mãe solo Joy faz de tudo para cumprir uma promessa que fez à filha ao longo de um dia horrível e totalmente caótico.",
-      "elenco": [
-        "Cameron Diaz",
-        "Rhenzy Feliz",
-        "Danielle Brooks",
-        "Jessica Belkin",
-        "Ed O'Neill",
-        "John Higgins",
-        "Emma Pearson",
-        "Ben Schwartz"
-      ],
-      "diretor": "Jake Szymanski",
-      "generos": [
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/9o5Mqm63VXfqZBoBzMwaFO9sNPl.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en",
-        "uk"
-      ],
-      "duracao": 103,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1515392-bad-day/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt37593192/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Bad%20Day",
-        "metacritic": "https://www.metacritic.com/search/Bad%20Day/"
       }
     },
     {
@@ -1060,37 +1120,38 @@
       }
     },
     {
-      "tmdb_id": 1563891,
-      "imdb_id": "tt42007277",
-      "titulo_original": "Mariage au goût d'orange",
-      "titulo_ingles": "Orange-Flavoured Wedding",
+      "tmdb_id": 1421967,
+      "imdb_id": "tt29122074",
+      "titulo_original": "Changer l'Eau des Fleurs",
+      "titulo_ingles": "Violette",
       "ano": 2026,
       "data_lancamento": "2026-12-09",
       "data_qualificacao": "",
       "sinopse_pt": "",
       "elenco": [
-        "Adèle Exarchopoulos",
-        "Vincent Lacoste",
-        "Paul Kircher",
+        "Leïla Bekhti",
+        "Matthias Schoenaerts",
+        "Melvil Poupaud",
+        "Anouk Grinberg",
+        "Sergio Castellitto",
         "Alban Lenoir",
-        "Nadia Tereszkiewicz",
-        "Malou Khebizi",
-        "Myriem Akheddiou",
-        "Noée Abita"
+        "Philippe Uchan",
+        "Natacha Lindinger"
       ],
-      "diretor": "Christophe Honoré",
+      "diretor": "Jean-Pierre Jeunet",
       "generos": [
-        "Drama",
-        "Comédia"
+        "Drama"
       ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/zxXlaXcxhDRaKzHEtUIO9rku1j3.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/nXCS8xCMx4VRIZV1LAqHqWDdu7E.jpg",
       "pais": [
-        "FR"
+        "FR",
+        "IT",
+        "BE"
       ],
       "idiomas": [
         "fr"
       ],
-      "duracao": 115,
+      "duracao": 132,
       "rt_critica": null,
       "rt_publico": null,
       "metacritic": null,
@@ -1105,9 +1166,9 @@
         "estado": "nao_lancado"
       },
       "links": {
-        "imdb": "https://www.imdb.com/title/tt42007277/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Orange-Flavoured%20Wedding",
-        "metacritic": "https://www.metacritic.com/search/Orange-Flavoured%20Wedding/"
+        "imdb": "https://www.imdb.com/title/tt29122074/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Violette",
+        "metacritic": "https://www.metacritic.com/search/Violette/"
       }
     },
     {
@@ -1176,38 +1237,37 @@
       }
     },
     {
-      "tmdb_id": 1421967,
-      "imdb_id": "tt29122074",
-      "titulo_original": "Changer l'Eau des Fleurs",
-      "titulo_ingles": "Violette",
+      "tmdb_id": 1563891,
+      "imdb_id": "tt42007277",
+      "titulo_original": "Mariage au goût d'orange",
+      "titulo_ingles": "Orange-Flavoured Wedding",
       "ano": 2026,
       "data_lancamento": "2026-12-09",
       "data_qualificacao": "",
       "sinopse_pt": "",
       "elenco": [
-        "Leïla Bekhti",
-        "Matthias Schoenaerts",
-        "Melvil Poupaud",
-        "Anouk Grinberg",
-        "Sergio Castellitto",
+        "Adèle Exarchopoulos",
+        "Vincent Lacoste",
+        "Paul Kircher",
         "Alban Lenoir",
-        "Philippe Uchan",
-        "Natacha Lindinger"
+        "Nadia Tereszkiewicz",
+        "Malou Khebizi",
+        "Myriem Akheddiou",
+        "Noée Abita"
       ],
-      "diretor": "Jean-Pierre Jeunet",
+      "diretor": "Christophe Honoré",
       "generos": [
-        "Drama"
+        "Drama",
+        "Comédia"
       ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/nXCS8xCMx4VRIZV1LAqHqWDdu7E.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/zxXlaXcxhDRaKzHEtUIO9rku1j3.jpg",
       "pais": [
-        "FR",
-        "IT",
-        "BE"
+        "FR"
       ],
       "idiomas": [
         "fr"
       ],
-      "duracao": 132,
+      "duracao": 115,
       "rt_critica": null,
       "rt_publico": null,
       "metacritic": null,
@@ -1222,9 +1282,9 @@
         "estado": "nao_lancado"
       },
       "links": {
-        "imdb": "https://www.imdb.com/title/tt29122074/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Violette",
-        "metacritic": "https://www.metacritic.com/search/Violette/"
+        "imdb": "https://www.imdb.com/title/tt42007277/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Orange-Flavoured%20Wedding",
+        "metacritic": "https://www.metacritic.com/search/Orange-Flavoured%20Wedding/"
       }
     },
     {
@@ -1355,58 +1415,6 @@
       }
     },
     {
-      "tmdb_id": 1408207,
-      "imdb_id": "tt34491649",
-      "titulo_original": "Zero A.D.: The Birth of Christ",
-      "titulo_ingles": "Zero A.D.: The Birth of Christ",
-      "ano": 2026,
-      "data_lancamento": "2026-12-03",
-      "data_qualificacao": "",
-      "sinopse_pt": "Um rei consumido pelo medo recebe uma profecia sobre o nascimento de uma criança que ameaça seu reinado. Determinado a impedir o cumprimento dessa promessa divina, ele ordena a morte do menino. Mas uma mãe, guiada pela fé, protege seu filho e aceita o plano de Deus. Em meio à perseguição, uma batalha espiritual se desenrola pela salvação da humanidade. Esta é a origem de uma fé que mudará o mundo para sempre.",
-      "elenco": [
-        "Deva Cassel",
-        "Jamie Ward",
-        "Jim Caviezel",
-        "Sam Worthington",
-        "Ben Mendelsohn",
-        "Gael García Bernal",
-        "James Oliver Wheatley",
-        "Yahya Mahayni"
-      ],
-      "diretor": "Alejandro Monteverde",
-      "generos": [
-        "Drama",
-        "Thriller"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/t7HF9jEVTOIG3DdCtPwWcQp7Vyd.jpg",
-      "pais": [
-        "US",
-        "MA"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 115,
-      "rt_critica": 43,
-      "rt_publico": null,
-      "metacritic": 30,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": 43,
-      "atual_metacritic": 30,
-      "disponibilidade_br": {
-        "estado": "cinema"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt34491649/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Zero%20A.D.%3A%20The%20Birth%20of%20Christ",
-        "metacritic": "https://www.metacritic.com/search/Zero%20A.D.%3A%20The%20Birth%20of%20Christ/"
-      }
-    },
-    {
       "tmdb_id": 1591961,
       "imdb_id": "tt39107065",
       "titulo_original": "僕の狂ったフェミ彼女",
@@ -1468,6 +1476,58 @@
         "imdb": "https://www.imdb.com/title/tt39107065/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=My%20Crazy%20Feminist%20Girlfriend",
         "metacritic": "https://www.metacritic.com/search/My%20Crazy%20Feminist%20Girlfriend/"
+      }
+    },
+    {
+      "tmdb_id": 1408207,
+      "imdb_id": "tt34491649",
+      "titulo_original": "Zero A.D.: The Birth of Christ",
+      "titulo_ingles": "Zero A.D.: The Birth of Christ",
+      "ano": 2026,
+      "data_lancamento": "2026-12-03",
+      "data_qualificacao": "",
+      "sinopse_pt": "Um rei consumido pelo medo recebe uma profecia sobre o nascimento de uma criança que ameaça seu reinado. Determinado a impedir o cumprimento dessa promessa divina, ele ordena a morte do menino. Mas uma mãe, guiada pela fé, protege seu filho e aceita o plano de Deus. Em meio à perseguição, uma batalha espiritual se desenrola pela salvação da humanidade. Esta é a origem de uma fé que mudará o mundo para sempre.",
+      "elenco": [
+        "Deva Cassel",
+        "Jamie Ward",
+        "Jim Caviezel",
+        "Sam Worthington",
+        "Ben Mendelsohn",
+        "Gael García Bernal",
+        "James Oliver Wheatley",
+        "Yahya Mahayni"
+      ],
+      "diretor": "Alejandro Monteverde",
+      "generos": [
+        "Drama",
+        "Thriller"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/t7HF9jEVTOIG3DdCtPwWcQp7Vyd.jpg",
+      "pais": [
+        "US",
+        "MA"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 115,
+      "rt_critica": 43,
+      "rt_publico": null,
+      "metacritic": 30,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": 43,
+      "atual_metacritic": 30,
+      "disponibilidade_br": {
+        "estado": "cinema"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt34491649/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Zero%20A.D.%3A%20The%20Birth%20of%20Christ",
+        "metacritic": "https://www.metacritic.com/search/Zero%20A.D.%3A%20The%20Birth%20of%20Christ/"
       }
     },
     {
@@ -1579,6 +1639,72 @@
       }
     },
     {
+      "tmdb_id": 1137888,
+      "imdb_id": "tt16995302",
+      "titulo_original": "The Man with the Bag",
+      "titulo_ingles": "The Man with the Bag",
+      "ano": 2026,
+      "data_lancamento": "2026-12-02",
+      "data_qualificacao": "",
+      "sinopse_pt": "Quando o icônico saco vermelho do Papai Noel é roubado por uma elfa rebelde e rancorosa, o Natal corre perigo. Com a maior noite do ano batendo à porta, o Papai Noel pede a ajuda de um ladrão que ele encontra na sua \"Lista de Malcriados\" e que rapidamente reúne uma equipe de bandidos habilidosos para realizar o assalto mais inusitado de suas vidas, com uma ajudinha dos elfos e renas, é claro.",
+      "elenco": [
+        "Alan Michael Ritchson",
+        "Arnold Schwarzenegger",
+        "Awkwafina",
+        "Michael Cyril Creighton",
+        "Liza Koshy",
+        "Kyle Mooney",
+        "Berkeley James",
+        "Jesmille Darbouze"
+      ],
+      "diretor": "Adam Shankman",
+      "generos": [
+        "Família",
+        "Comédia",
+        "Ação",
+        "Fantasia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/qOpCG3suOQrqPFPjdKvJnG9N6La.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 114,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": 44,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": 44,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Amazon Prime Video",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          },
+          {
+            "nome": "Amazon Prime Video with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1137888-the-man-with-the-bag/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt16995302/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Man%20with%20the%20Bag",
+        "metacritic": "https://www.metacritic.com/search/The%20Man%20with%20the%20Bag/"
+      }
+    },
+    {
       "tmdb_id": 1568223,
       "imdb_id": "tt39328361",
       "titulo_original": "Claude",
@@ -1627,6 +1753,59 @@
         "imdb": "https://www.imdb.com/title/tt39328361/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Claude",
         "metacritic": "https://www.metacritic.com/search/Claude/"
+      }
+    },
+    {
+      "tmdb_id": 1084814,
+      "imdb_id": "tt35495082",
+      "titulo_original": "Du fioul dans les artères",
+      "titulo_ingles": "Flesh & Fuel",
+      "ano": 2026,
+      "data_lancamento": "2026-12-02",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Alexis Manenti",
+        "Julian Świeżewski",
+        "Armindo Alves de Sa",
+        "Julie Duclos",
+        "Bernard Debreyne",
+        "Mohamed Makhtoumi",
+        "Stéphanie Chamot",
+        "Ridvan Mjaku"
+      ],
+      "diretor": "Pierre le Gall",
+      "generos": [
+        "Drama"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/f2MApfmXnpDnWhLEA0k6bZo8kOl.jpg",
+      "pais": [
+        "FR",
+        "PL"
+      ],
+      "idiomas": [
+        "en",
+        "fr",
+        "pl"
+      ],
+      "duracao": 91,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt35495082/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Flesh%20%26%20Fuel",
+        "metacritic": "https://www.metacritic.com/search/Flesh%20%26%20Fuel/"
       }
     },
     {
@@ -1744,125 +1923,6 @@
         "imdb": "https://www.imdb.com/title/tt32432428/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Violent%20Night%202",
         "metacritic": "https://www.metacritic.com/search/Violent%20Night%202/"
-      }
-    },
-    {
-      "tmdb_id": 1084814,
-      "imdb_id": "tt35495082",
-      "titulo_original": "Du fioul dans les artères",
-      "titulo_ingles": "Flesh & Fuel",
-      "ano": 2026,
-      "data_lancamento": "2026-12-02",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Alexis Manenti",
-        "Julian Świeżewski",
-        "Armindo Alves de Sa",
-        "Julie Duclos",
-        "Bernard Debreyne",
-        "Mohamed Makhtoumi",
-        "Stéphanie Chamot",
-        "Ridvan Mjaku"
-      ],
-      "diretor": "Pierre le Gall",
-      "generos": [
-        "Drama"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/f2MApfmXnpDnWhLEA0k6bZo8kOl.jpg",
-      "pais": [
-        "FR",
-        "PL"
-      ],
-      "idiomas": [
-        "en",
-        "fr",
-        "pl"
-      ],
-      "duracao": 91,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt35495082/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Flesh%20%26%20Fuel",
-        "metacritic": "https://www.metacritic.com/search/Flesh%20%26%20Fuel/"
-      }
-    },
-    {
-      "tmdb_id": 1137888,
-      "imdb_id": "tt16995302",
-      "titulo_original": "The Man with the Bag",
-      "titulo_ingles": "The Man with the Bag",
-      "ano": 2026,
-      "data_lancamento": "2026-12-02",
-      "data_qualificacao": "",
-      "sinopse_pt": "Quando o icônico saco vermelho do Papai Noel é roubado por uma elfa rebelde e rancorosa, o Natal corre perigo. Com a maior noite do ano batendo à porta, o Papai Noel pede a ajuda de um ladrão que ele encontra na sua \"Lista de Malcriados\" e que rapidamente reúne uma equipe de bandidos habilidosos para realizar o assalto mais inusitado de suas vidas, com uma ajudinha dos elfos e renas, é claro.",
-      "elenco": [
-        "Alan Michael Ritchson",
-        "Arnold Schwarzenegger",
-        "Awkwafina",
-        "Michael Cyril Creighton",
-        "Liza Koshy",
-        "Kyle Mooney",
-        "Berkeley James",
-        "Jesmille Darbouze"
-      ],
-      "diretor": "Adam Shankman",
-      "generos": [
-        "Família",
-        "Comédia",
-        "Ação",
-        "Fantasia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/qOpCG3suOQrqPFPjdKvJnG9N6La.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 114,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": 44,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": 44,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Amazon Prime Video",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
-          },
-          {
-            "nome": "Amazon Prime Video with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1137888-the-man-with-the-bag/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt16995302/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Man%20with%20the%20Bag",
-        "metacritic": "https://www.metacritic.com/search/The%20Man%20with%20the%20Bag/"
       }
     },
     {
@@ -2053,6 +2113,74 @@
       }
     },
     {
+      "tmdb_id": 1767284,
+      "imdb_id": "tt33473834",
+      "titulo_original": "Scorpion",
+      "titulo_ingles": "Scorpion",
+      "ano": 2026,
+      "data_lancamento": "2026-11-26",
+      "data_qualificacao": "",
+      "sinopse_pt": "Um assassino da CIA se esconde após assumir a culpa de uma missão fracassada. Para proteger a filha, ele deve derrubar o chefe da agência que o armou.",
+      "elenco": [
+        "Aaron Eckhart",
+        "Kaitlyn Kemp",
+        "Timothy V. Murphy",
+        "Laurie Love",
+        "May Badr"
+      ],
+      "diretor": "Brian Skiba",
+      "generos": [
+        "Thriller"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/wLc9BSdBqf2wz0tLRlWPg7x9gmZ.jpg",
+      "pais": [],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 90,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Apple TV Store",
+            "tipo": "aluguel",
+            "logo_url": "https://image.tmdb.org/t/p/w92/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
+          },
+          {
+            "nome": "Amazon Video",
+            "tipo": "aluguel",
+            "logo_url": "https://image.tmdb.org/t/p/w92/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
+          },
+          {
+            "nome": "Apple TV Store",
+            "tipo": "compra",
+            "logo_url": "https://image.tmdb.org/t/p/w92/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
+          },
+          {
+            "nome": "Amazon Video",
+            "tipo": "compra",
+            "logo_url": "https://image.tmdb.org/t/p/w92/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1767284-scorpion/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt33473834/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Scorpion",
+        "metacritic": "https://www.metacritic.com/search/Scorpion/"
+      }
+    },
+    {
       "tmdb_id": 1708090,
       "imdb_id": "tt43339389",
       "titulo_original": "La notte delle fragole",
@@ -2164,74 +2292,6 @@
       }
     },
     {
-      "tmdb_id": 1767284,
-      "imdb_id": "tt33473834",
-      "titulo_original": "Scorpion",
-      "titulo_ingles": "Scorpion",
-      "ano": 2026,
-      "data_lancamento": "2026-11-26",
-      "data_qualificacao": "",
-      "sinopse_pt": "Um assassino da CIA se esconde após assumir a culpa de uma missão fracassada. Para proteger a filha, ele deve derrubar o chefe da agência que o armou.",
-      "elenco": [
-        "Aaron Eckhart",
-        "Kaitlyn Kemp",
-        "Timothy V. Murphy",
-        "Laurie Love",
-        "May Badr"
-      ],
-      "diretor": "Brian Skiba",
-      "generos": [
-        "Thriller"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/wLc9BSdBqf2wz0tLRlWPg7x9gmZ.jpg",
-      "pais": [],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 90,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Apple TV Store",
-            "tipo": "aluguel",
-            "logo_url": "https://image.tmdb.org/t/p/w92/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
-          },
-          {
-            "nome": "Amazon Video",
-            "tipo": "aluguel",
-            "logo_url": "https://image.tmdb.org/t/p/w92/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
-          },
-          {
-            "nome": "Apple TV Store",
-            "tipo": "compra",
-            "logo_url": "https://image.tmdb.org/t/p/w92/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
-          },
-          {
-            "nome": "Amazon Video",
-            "tipo": "compra",
-            "logo_url": "https://image.tmdb.org/t/p/w92/yWBzCH5EICpJ10dOl5iyg6uEthy.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1767284-scorpion/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt33473834/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Scorpion",
-        "metacritic": "https://www.metacritic.com/search/Scorpion/"
-      }
-    },
-    {
       "tmdb_id": 1720486,
       "imdb_id": "tt43621069",
       "titulo_original": "Lilo & Scratch",
@@ -2283,6 +2343,69 @@
         "imdb": "https://www.imdb.com/title/tt43621069/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Lilo%20%26%20Scratch",
         "metacritic": "https://www.metacritic.com/search/Lilo%20%26%20Scratch/"
+      }
+    },
+    {
+      "tmdb_id": 1280115,
+      "imdb_id": "tt32213169",
+      "titulo_original": "Way of the Warrior Kid",
+      "titulo_ingles": "Way of the Warrior Kid",
+      "ano": 2026,
+      "data_lancamento": "2026-11-24",
+      "data_qualificacao": "",
+      "sinopse_pt": "Jake é um fuzileiro naval ferido que se torna mentor de seu tímido e angustiado sobrinho, Marc. Usando os princípios de seu treinamento militar, Jake ensina Marc a ser um pequeno guerreiro ao entrar no ensino médio.",
+      "elenco": [
+        "Chris Pratt",
+        "Jude Hill",
+        "Linda Cardellini",
+        "Ava Torres",
+        "Levi McConaughey",
+        "Darien Sills-Evans",
+        "Carl McDowell",
+        "Parker Young"
+      ],
+      "diretor": "McG",
+      "generos": [
+        "Drama"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/79VKzdDYRCvfZWNAEYBoPxeEHm6.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 107,
+      "rt_critica": 27,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": 27,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Apple TV",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/aeDW7YrusPzEnc2KJIptzfdxR4F.png"
+          },
+          {
+            "nome": "Apple TV Amazon Channel",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/mqeYCtvvZeaF97MIl1GAEpUZIv6.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1280115-way-of-the-warrior-kid/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt32213169/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Way%20of%20the%20Warrior%20Kid",
+        "metacritic": "https://www.metacritic.com/search/Way%20of%20the%20Warrior%20Kid/"
       }
     },
     {
@@ -2399,69 +2522,6 @@
       }
     },
     {
-      "tmdb_id": 1280115,
-      "imdb_id": "tt32213169",
-      "titulo_original": "Way of the Warrior Kid",
-      "titulo_ingles": "Way of the Warrior Kid",
-      "ano": 2026,
-      "data_lancamento": "2026-11-24",
-      "data_qualificacao": "",
-      "sinopse_pt": "Jake é um fuzileiro naval ferido que se torna mentor de seu tímido e angustiado sobrinho, Marc. Usando os princípios de seu treinamento militar, Jake ensina Marc a ser um pequeno guerreiro ao entrar no ensino médio.",
-      "elenco": [
-        "Chris Pratt",
-        "Jude Hill",
-        "Linda Cardellini",
-        "Ava Torres",
-        "Levi McConaughey",
-        "Darien Sills-Evans",
-        "Carl McDowell",
-        "Parker Young"
-      ],
-      "diretor": "McG",
-      "generos": [
-        "Drama"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/79VKzdDYRCvfZWNAEYBoPxeEHm6.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 107,
-      "rt_critica": 27,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": 27,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Apple TV",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/aeDW7YrusPzEnc2KJIptzfdxR4F.png"
-          },
-          {
-            "nome": "Apple TV Amazon Channel",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/mqeYCtvvZeaF97MIl1GAEpUZIv6.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1280115-way-of-the-warrior-kid/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt32213169/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Way%20of%20the%20Warrior%20Kid",
-        "metacritic": "https://www.metacritic.com/search/Way%20of%20the%20Warrior%20Kid/"
-      }
-    },
-    {
       "tmdb_id": 1829270,
       "imdb_id": "tt51547822",
       "titulo_original": "Chiara",
@@ -2551,14 +2611,14 @@
       "duracao": 105,
       "rt_critica": 38,
       "rt_publico": null,
-      "metacritic": null,
+      "metacritic": 39,
       "imdb_publico": null,
       "criterio_qualificacao": "rt",
       "historico": [],
       "pico_rt": null,
       "pico_metacritic": null,
       "atual_rt": 38,
-      "atual_metacritic": null,
+      "atual_metacritic": 39,
       "disponibilidade_br": {
         "estado": "cinema"
       },
@@ -2755,107 +2815,6 @@
       }
     },
     {
-      "tmdb_id": 1613021,
-      "imdb_id": "tt39314834",
-      "titulo_original": "Camembert",
-      "titulo_ingles": "Camembert",
-      "ano": 2026,
-      "data_lancamento": "2026-11-18",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Kristin Scott Thomas",
-        "Alex Lutz",
-        "Pascale Arbillot",
-        "Bernard Le Coq",
-        "Guillermo Guiz",
-        "Bertrand Goncalves",
-        "Anaïde Rozam",
-        "Sacha Vanbockestal"
-      ],
-      "diretor": "Matthieu Rumani, Nicolas Slomka",
-      "generos": [
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/6SXZREznWh5vAQCcndzRuu2Q3Se.jpg",
-      "pais": [
-        "FR"
-      ],
-      "idiomas": [
-        "fr"
-      ],
-      "duracao": 91,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt39314834/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Camembert",
-        "metacritic": "https://www.metacritic.com/search/Camembert/"
-      }
-    },
-    {
-      "tmdb_id": 1502759,
-      "imdb_id": "tt37424290",
-      "titulo_original": "Jupiter",
-      "titulo_ingles": "Jupiter",
-      "ano": 2026,
-      "data_lancamento": "2026-11-18",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Denis Ménochet",
-        "Ella Rumpf",
-        "Céline Sallette",
-        "Dominique Blanc",
-        "Reda Kateb",
-        "André Dussollier",
-        "Frédéric Pierrot",
-        "Cédric Kahn"
-      ],
-      "diretor": "Alexandre Smia",
-      "generos": [
-        "Drama",
-        "Thriller"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/cl7wDxqCkEy0IEuvVq47SrH6dn3.jpg",
-      "pais": [
-        "FR"
-      ],
-      "idiomas": [
-        "fr"
-      ],
-      "duracao": 87,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt37424290/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Jupiter",
-        "metacritic": "https://www.metacritic.com/search/Jupiter/"
-      }
-    },
-    {
       "tmdb_id": 1561834,
       "imdb_id": "tt50016818",
       "titulo_original": "Son Yemek",
@@ -2917,6 +2876,56 @@
         "imdb": "https://www.imdb.com/title/tt50016818/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Last%20Meal",
         "metacritic": "https://www.metacritic.com/search/Last%20Meal/"
+      }
+    },
+    {
+      "tmdb_id": 1613021,
+      "imdb_id": "tt39314834",
+      "titulo_original": "Camembert",
+      "titulo_ingles": "Camembert",
+      "ano": 2026,
+      "data_lancamento": "2026-11-18",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Kristin Scott Thomas",
+        "Alex Lutz",
+        "Pascale Arbillot",
+        "Bernard Le Coq",
+        "Guillermo Guiz",
+        "Bertrand Goncalves",
+        "Anaïde Rozam",
+        "Sacha Vanbockestal"
+      ],
+      "diretor": "Matthieu Rumani, Nicolas Slomka",
+      "generos": [
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/6SXZREznWh5vAQCcndzRuu2Q3Se.jpg",
+      "pais": [
+        "FR"
+      ],
+      "idiomas": [
+        "fr"
+      ],
+      "duracao": 91,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt39314834/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Camembert",
+        "metacritic": "https://www.metacritic.com/search/Camembert/"
       }
     },
     {
