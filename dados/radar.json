@@ -1,71 +1,7 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-30T20:17:38.427Z",
+  "gerado_em": "2026-12-31T17:25:10.124Z",
   "filmes": [
-    {
-      "tmdb_id": 1579433,
-      "imdb_id": "tt38958590",
-      "titulo_original": "크로스 2",
-      "titulo_ingles": "Mission: Cross 2",
-      "ano": 2026,
-      "data_lancamento": "2026-12-25",
-      "data_qualificacao": "",
-      "sinopse_pt": "Bem quando a vida volta ao normal, um ex-agente que virou dono de casa e sua esposa detetive recebem uma missão secreta: recuperar um tesouro perdido da dinastia Joseon.",
-      "elenco": [
-        "황정민",
-        "염정아",
-        "정만식",
-        "윤경호",
-        "임성재",
-        "차인표",
-        "김국희",
-        "차래형"
-      ],
-      "diretor": "이명훈",
-      "generos": [
-        "Ação",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/kT3ntrq5aQib0T8MxSLAgvEHimA.jpg",
-      "pais": [
-        "KR"
-      ],
-      "idiomas": [
-        "ko"
-      ],
-      "duracao": 113,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt38958590/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Mission%3A%20Cross%202",
-        "metacritic": "https://www.metacritic.com/search/Mission%3A%20Cross%202/"
-      }
-    },
     {
       "tmdb_id": 1493004,
       "imdb_id": "tt40073520",
@@ -175,39 +111,102 @@
       }
     },
     {
-      "tmdb_id": 1145110,
-      "imdb_id": "tt28228084",
-      "titulo_original": "किंग",
-      "titulo_ingles": "King",
+      "tmdb_id": 1579433,
+      "imdb_id": "tt38958590",
+      "titulo_original": "크로스 2",
+      "titulo_ingles": "Mission: Cross 2",
       "ano": 2026,
-      "data_lancamento": "2026-12-23",
+      "data_lancamento": "2026-12-25",
+      "data_qualificacao": "",
+      "sinopse_pt": "Bem quando a vida volta ao normal, um ex-agente que virou dono de casa e sua esposa detetive recebem uma missão secreta: recuperar um tesouro perdido da dinastia Joseon.",
+      "elenco": [
+        "황정민",
+        "염정아",
+        "정만식",
+        "윤경호",
+        "임성재",
+        "차인표",
+        "김국희",
+        "차래형"
+      ],
+      "diretor": "이명훈",
+      "generos": [
+        "Ação",
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/kT3ntrq5aQib0T8MxSLAgvEHimA.jpg",
+      "pais": [
+        "KR"
+      ],
+      "idiomas": [
+        "ko"
+      ],
+      "duracao": 113,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1579433-keuloseu-2/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt38958590/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Mission%3A%20Cross%202",
+        "metacritic": "https://www.metacritic.com/search/Mission%3A%20Cross%202/"
+      }
+    },
+    {
+      "tmdb_id": 1318314,
+      "imdb_id": "tt26439541",
+      "titulo_original": "இரண்டு வானம்",
+      "titulo_ingles": "Irandu Vaanam",
+      "ano": 2026,
+      "data_lancamento": "2026-12-24",
       "data_qualificacao": "",
       "sinopse_pt": "",
       "elenco": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Deepika Padukone",
-        "अनिल कपूर",
-        "Jackie Shroff",
-        "अभिषेक बच्चन",
-        "रानी मुखर्जी",
-        "Jaideep Ahlawat"
+        "Vishnu Vishal",
+        "Mamitha Baiju",
+        "Munishkanth",
+        "Vetri",
+        "Yazar Arafath",
+        "Nanjiyamma",
+        "Kaali Venkat",
+        "Haritha Mutharasan"
       ],
-      "diretor": "सिद्धार्थ आनंद",
+      "diretor": "Ram Kumar",
       "generos": [
-        "Ação",
-        "Thriller"
+        "Romance",
+        "Drama",
+        "Fantasia"
       ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/3ltwyyeJIOW5TLSONFis2e7756F.jpg",
       "pais": [
         "IN"
       ],
       "idiomas": [
-        "hi",
-        "en",
-        "ar"
+        "ta"
       ],
-      "duracao": 197,
+      "duracao": 159,
       "rt_critica": null,
       "rt_publico": null,
       "metacritic": null,
@@ -222,9 +221,9 @@
         "estado": "nao_lancado"
       },
       "links": {
-        "imdb": "https://www.imdb.com/title/tt28228084/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=King",
-        "metacritic": "https://www.metacritic.com/search/King/"
+        "imdb": "https://www.imdb.com/title/tt26439541/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Irandu%20Vaanam",
+        "metacritic": "https://www.metacritic.com/search/Irandu%20Vaanam/"
       }
     },
     {
@@ -285,6 +284,59 @@
         "imdb": "https://www.imdb.com/title/tt39384188/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Revenge",
         "metacritic": "https://www.metacritic.com/search/Revenge/"
+      }
+    },
+    {
+      "tmdb_id": 1145110,
+      "imdb_id": "tt28228084",
+      "titulo_original": "किंग",
+      "titulo_ingles": "King",
+      "ano": 2026,
+      "data_lancamento": "2026-12-23",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "अनिल कपूर",
+        "Jackie Shroff",
+        "अभिषेक बच्चन",
+        "रानी मुखर्जी",
+        "Jaideep Ahlawat"
+      ],
+      "diretor": "सिद्धार्थ आनंद",
+      "generos": [
+        "Ação",
+        "Thriller"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "pais": [
+        "IN"
+      ],
+      "idiomas": [
+        "hi",
+        "en",
+        "ar"
+      ],
+      "duracao": 197,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt28228084/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=King",
+        "metacritic": "https://www.metacritic.com/search/King/"
       }
     },
     {
@@ -709,6 +761,70 @@
       }
     },
     {
+      "tmdb_id": 1620662,
+      "imdb_id": "tt39385923",
+      "titulo_original": "Campioni",
+      "titulo_ingles": "The Champs",
+      "ano": 2026,
+      "data_lancamento": "2026-12-15",
+      "data_qualificacao": "",
+      "sinopse_pt": "Um treinador de basquete egocêntrico precisa treinar um time amador de jogadores com deficiência intelectual e acaba aprendendo o verdadeiro significado do sucesso.",
+      "elenco": [
+        "Alessandro Gassmann",
+        "Anna Ferzetti",
+        "Giuseppe Gandini",
+        "Francesco Brandi",
+        "Flaminia Pricolo",
+        "Giordano Capparucci",
+        "Massimiliano Rodolfo",
+        "Carlo di Bartolomeo"
+      ],
+      "diretor": "Jacopo Bonvicini",
+      "generos": [
+        "Comédia",
+        "Drama"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/drP9mZNl71RjIkQC5ga5OQzKEdK.jpg",
+      "pais": [
+        "IT"
+      ],
+      "idiomas": [
+        "it"
+      ],
+      "duracao": 107,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1620662-campioni/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt39385923/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Champs",
+        "metacritic": "https://www.metacritic.com/search/The%20Champs/"
+      }
+    },
+    {
       "tmdb_id": 1389765,
       "imdb_id": "tt38807532",
       "titulo_original": "Batman: Knightfall Part 2: Knightquest",
@@ -771,70 +887,6 @@
         "imdb": "https://www.imdb.com/title/tt38807532/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Batman%3A%20Knightfall%20Part%202%3A%20Knightquest",
         "metacritic": "https://www.metacritic.com/search/Batman%3A%20Knightfall%20Part%202%3A%20Knightquest/"
-      }
-    },
-    {
-      "tmdb_id": 1620662,
-      "imdb_id": "tt39385923",
-      "titulo_original": "Campioni",
-      "titulo_ingles": "The Champs",
-      "ano": 2026,
-      "data_lancamento": "2026-12-15",
-      "data_qualificacao": "",
-      "sinopse_pt": "Um treinador de basquete egocêntrico precisa treinar um time amador de jogadores com deficiência intelectual e acaba aprendendo o verdadeiro significado do sucesso.",
-      "elenco": [
-        "Alessandro Gassmann",
-        "Anna Ferzetti",
-        "Giuseppe Gandini",
-        "Francesco Brandi",
-        "Flaminia Pricolo",
-        "Giordano Capparucci",
-        "Massimiliano Rodolfo",
-        "Carlo di Bartolomeo"
-      ],
-      "diretor": "Jacopo Bonvicini",
-      "generos": [
-        "Comédia",
-        "Drama"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/drP9mZNl71RjIkQC5ga5OQzKEdK.jpg",
-      "pais": [
-        "IT"
-      ],
-      "idiomas": [
-        "it"
-      ],
-      "duracao": 107,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1620662-campioni/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt39385923/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Champs",
-        "metacritic": "https://www.metacritic.com/search/The%20Champs/"
       }
     },
     {
@@ -957,6 +1009,121 @@
       }
     },
     {
+      "tmdb_id": 1213643,
+      "imdb_id": "tt30057115",
+      "titulo_original": "Killing Castro",
+      "titulo_ingles": "Killing Castro",
+      "ano": 2026,
+      "data_lancamento": "2026-12-11",
+      "data_qualificacao": "",
+      "sinopse_pt": "Em 1960, Fidel Castro chegou aos Estados Unidos para falar na ONU. Malcolm X convida você a ficar no Harlem, no famoso Theresa Hotel. Inseguros de suas intenções, o FBI, a CIA e a máfia tentam eliminá-lo por todos os meios.",
+      "elenco": [
+        "Diego Boneta",
+        "Xolo Maridueña",
+        "KiKi Layne",
+        "Al Pacino",
+        "Alexander Ludwig",
+        "Kendrick Sampson",
+        "Logan Marshall-Green",
+        "Ron Livingston"
+      ],
+      "diretor": "Eif Rivera",
+      "generos": [
+        "Drama",
+        "História"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/40GYWwIn1PZEcWhsN1pwQlSR6sr.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 102,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt30057115/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Killing%20Castro",
+        "metacritic": "https://www.metacritic.com/search/Killing%20Castro/"
+      }
+    },
+    {
+      "tmdb_id": 1515392,
+      "imdb_id": "tt37593192",
+      "titulo_original": "Bad Day",
+      "titulo_ingles": "Bad Day",
+      "ano": 2026,
+      "data_lancamento": "2026-12-11",
+      "data_qualificacao": "",
+      "sinopse_pt": "Nesta comédia estrelada por Cameron Diaz, a mãe solo Joy faz de tudo para cumprir uma promessa que fez à filha ao longo de um dia horrível e totalmente caótico.",
+      "elenco": [
+        "Cameron Diaz",
+        "Rhenzy Feliz",
+        "Danielle Brooks",
+        "Jessica Belkin",
+        "Ed O'Neill",
+        "John Higgins",
+        "Emma Pearson",
+        "Ben Schwartz"
+      ],
+      "diretor": "Jake Szymanski",
+      "generos": [
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/9o5Mqm63VXfqZBoBzMwaFO9sNPl.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en",
+        "uk"
+      ],
+      "duracao": 103,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1515392-bad-day/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt37593192/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Bad%20Day",
+        "metacritic": "https://www.metacritic.com/search/Bad%20Day/"
+      }
+    },
+    {
       "tmdb_id": 1623160,
       "imdb_id": "tt38973703",
       "titulo_original": "En nombre de otro",
@@ -1073,121 +1240,6 @@
       }
     },
     {
-      "tmdb_id": 1213643,
-      "imdb_id": "tt30057115",
-      "titulo_original": "Killing Castro",
-      "titulo_ingles": "Killing Castro",
-      "ano": 2026,
-      "data_lancamento": "2026-12-11",
-      "data_qualificacao": "",
-      "sinopse_pt": "Em 1960, Fidel Castro chegou aos Estados Unidos para falar na ONU. Malcolm X convida você a ficar no Harlem, no famoso Theresa Hotel. Inseguros de suas intenções, o FBI, a CIA e a máfia tentam eliminá-lo por todos os meios.",
-      "elenco": [
-        "Diego Boneta",
-        "Xolo Maridueña",
-        "KiKi Layne",
-        "Al Pacino",
-        "Alexander Ludwig",
-        "Kendrick Sampson",
-        "Logan Marshall-Green",
-        "Ron Livingston"
-      ],
-      "diretor": "Eif Rivera",
-      "generos": [
-        "Drama",
-        "História"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 102,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt30057115/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Killing%20Castro",
-        "metacritic": "https://www.metacritic.com/search/Killing%20Castro/"
-      }
-    },
-    {
-      "tmdb_id": 1515392,
-      "imdb_id": "tt37593192",
-      "titulo_original": "Bad Day",
-      "titulo_ingles": "Bad Day",
-      "ano": 2026,
-      "data_lancamento": "2026-12-11",
-      "data_qualificacao": "",
-      "sinopse_pt": "Nesta comédia estrelada por Cameron Diaz, a mãe solo Joy faz de tudo para cumprir uma promessa que fez à filha ao longo de um dia horrível e totalmente caótico.",
-      "elenco": [
-        "Cameron Diaz",
-        "Rhenzy Feliz",
-        "Danielle Brooks",
-        "Jessica Belkin",
-        "Ed O'Neill",
-        "John Higgins",
-        "Emma Pearson",
-        "Ben Schwartz"
-      ],
-      "diretor": "Jake Szymanski",
-      "generos": [
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/9o5Mqm63VXfqZBoBzMwaFO9sNPl.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en",
-        "uk"
-      ],
-      "duracao": 103,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1515392-bad-day/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt37593192/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Bad%20Day",
-        "metacritic": "https://www.metacritic.com/search/Bad%20Day/"
-      }
-    },
-    {
       "tmdb_id": 1625106,
       "imdb_id": "tt39396318",
       "titulo_original": "Permafrost",
@@ -1249,6 +1301,57 @@
         "imdb": "https://www.imdb.com/title/tt39396318/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Permafrost",
         "metacritic": "https://www.metacritic.com/search/Permafrost/"
+      }
+    },
+    {
+      "tmdb_id": 1563891,
+      "imdb_id": "tt42007277",
+      "titulo_original": "Mariage au goût d'orange",
+      "titulo_ingles": "Orange-Flavoured Wedding",
+      "ano": 2026,
+      "data_lancamento": "2026-12-09",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Adèle Exarchopoulos",
+        "Vincent Lacoste",
+        "Paul Kircher",
+        "Alban Lenoir",
+        "Nadia Tereszkiewicz",
+        "Malou Khebizi",
+        "Myriem Akheddiou",
+        "Noée Abita"
+      ],
+      "diretor": "Christophe Honoré",
+      "generos": [
+        "Drama",
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/zxXlaXcxhDRaKzHEtUIO9rku1j3.jpg",
+      "pais": [
+        "FR"
+      ],
+      "idiomas": [
+        "fr"
+      ],
+      "duracao": 115,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt42007277/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Orange-Flavoured%20Wedding",
+        "metacritic": "https://www.metacritic.com/search/Orange-Flavoured%20Wedding/"
       }
     },
     {
@@ -1366,57 +1469,6 @@
         "imdb": "https://www.imdb.com/title/tt29122074/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Violette",
         "metacritic": "https://www.metacritic.com/search/Violette/"
-      }
-    },
-    {
-      "tmdb_id": 1563891,
-      "imdb_id": "tt42007277",
-      "titulo_original": "Mariage au goût d'orange",
-      "titulo_ingles": "Orange-Flavoured Wedding",
-      "ano": 2026,
-      "data_lancamento": "2026-12-09",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Adèle Exarchopoulos",
-        "Vincent Lacoste",
-        "Paul Kircher",
-        "Alban Lenoir",
-        "Nadia Tereszkiewicz",
-        "Malou Khebizi",
-        "Myriem Akheddiou",
-        "Noée Abita"
-      ],
-      "diretor": "Christophe Honoré",
-      "generos": [
-        "Drama",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/zxXlaXcxhDRaKzHEtUIO9rku1j3.jpg",
-      "pais": [
-        "FR"
-      ],
-      "idiomas": [
-        "fr"
-      ],
-      "duracao": 115,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt42007277/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Orange-Flavoured%20Wedding",
-        "metacritic": "https://www.metacritic.com/search/Orange-Flavoured%20Wedding/"
       }
     },
     {
@@ -1547,6 +1599,114 @@
       }
     },
     {
+      "tmdb_id": 1499546,
+      "imdb_id": "tt37341481",
+      "titulo_original": "Succederà questa notte",
+      "titulo_ingles": "It Will Happen Tonight",
+      "ano": 2026,
+      "data_lancamento": "2026-12-03",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Louis Garrel",
+        "Jasmine Trinca",
+        "Angela Finocchiaro",
+        "Elena Lietti",
+        "Antonio De Matteo",
+        "Andrea Lattanzi",
+        "Hippolyte Girardot",
+        "Elisabetta Traversa"
+      ],
+      "diretor": "Nanni Moretti",
+      "generos": [
+        "Drama",
+        "Romance",
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
+      "pais": [
+        "IT",
+        "ES",
+        "FR"
+      ],
+      "idiomas": [
+        "it",
+        "en",
+        "fr"
+      ],
+      "duracao": 103,
+      "rt_critica": 40,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": 40,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt37341481/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=It%20Will%20Happen%20Tonight",
+        "metacritic": "https://www.metacritic.com/search/It%20Will%20Happen%20Tonight/"
+      }
+    },
+    {
+      "tmdb_id": 1408207,
+      "imdb_id": "tt34491649",
+      "titulo_original": "Zero A.D.: The Birth of Christ",
+      "titulo_ingles": "Zero A.D.: The Birth of Christ",
+      "ano": 2026,
+      "data_lancamento": "2026-12-03",
+      "data_qualificacao": "",
+      "sinopse_pt": "Um rei consumido pelo medo recebe uma profecia sobre o nascimento de uma criança que ameaça seu reinado. Determinado a impedir o cumprimento dessa promessa divina, ele ordena a morte do menino. Mas uma mãe, guiada pela fé, protege seu filho e aceita o plano de Deus. Em meio à perseguição, uma batalha espiritual se desenrola pela salvação da humanidade. Esta é a origem de uma fé que mudará o mundo para sempre.",
+      "elenco": [
+        "Deva Cassel",
+        "Jamie Ward",
+        "Jim Caviezel",
+        "Sam Worthington",
+        "Ben Mendelsohn",
+        "Gael García Bernal",
+        "James Oliver Wheatley",
+        "Yahya Mahayni"
+      ],
+      "diretor": "Alejandro Monteverde",
+      "generos": [
+        "Drama",
+        "Thriller"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/t7HF9jEVTOIG3DdCtPwWcQp7Vyd.jpg",
+      "pais": [
+        "US",
+        "MA"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 115,
+      "rt_critica": 43,
+      "rt_publico": null,
+      "metacritic": 30,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": 43,
+      "atual_metacritic": 30,
+      "disponibilidade_br": {
+        "estado": "cinema"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt34491649/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Zero%20A.D.%3A%20The%20Birth%20of%20Christ",
+        "metacritic": "https://www.metacritic.com/search/Zero%20A.D.%3A%20The%20Birth%20of%20Christ/"
+      }
+    },
+    {
       "tmdb_id": 1629109,
       "imdb_id": "tt39386269",
       "titulo_original": "Unholy Night",
@@ -1660,114 +1820,6 @@
         "imdb": "https://www.imdb.com/title/tt39107065/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=My%20Crazy%20Feminist%20Girlfriend",
         "metacritic": "https://www.metacritic.com/search/My%20Crazy%20Feminist%20Girlfriend/"
-      }
-    },
-    {
-      "tmdb_id": 1499546,
-      "imdb_id": "tt37341481",
-      "titulo_original": "Succederà questa notte",
-      "titulo_ingles": "It Will Happen Tonight",
-      "ano": 2026,
-      "data_lancamento": "2026-12-03",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Louis Garrel",
-        "Jasmine Trinca",
-        "Angela Finocchiaro",
-        "Elena Lietti",
-        "Antonio De Matteo",
-        "Andrea Lattanzi",
-        "Hippolyte Girardot",
-        "Elisabetta Traversa"
-      ],
-      "diretor": "Nanni Moretti",
-      "generos": [
-        "Drama",
-        "Romance",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
-      "pais": [
-        "IT",
-        "ES",
-        "FR"
-      ],
-      "idiomas": [
-        "it",
-        "en",
-        "fr"
-      ],
-      "duracao": 103,
-      "rt_critica": 40,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": 40,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt37341481/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=It%20Will%20Happen%20Tonight",
-        "metacritic": "https://www.metacritic.com/search/It%20Will%20Happen%20Tonight/"
-      }
-    },
-    {
-      "tmdb_id": 1408207,
-      "imdb_id": "tt34491649",
-      "titulo_original": "Zero A.D.: The Birth of Christ",
-      "titulo_ingles": "Zero A.D.: The Birth of Christ",
-      "ano": 2026,
-      "data_lancamento": "2026-12-03",
-      "data_qualificacao": "",
-      "sinopse_pt": "Um rei consumido pelo medo recebe uma profecia sobre o nascimento de uma criança que ameaça seu reinado. Determinado a impedir o cumprimento dessa promessa divina, ele ordena a morte do menino. Mas uma mãe, guiada pela fé, protege seu filho e aceita o plano de Deus. Em meio à perseguição, uma batalha espiritual se desenrola pela salvação da humanidade. Esta é a origem de uma fé que mudará o mundo para sempre.",
-      "elenco": [
-        "Deva Cassel",
-        "Jamie Ward",
-        "Jim Caviezel",
-        "Sam Worthington",
-        "Ben Mendelsohn",
-        "Gael García Bernal",
-        "James Oliver Wheatley",
-        "Yahya Mahayni"
-      ],
-      "diretor": "Alejandro Monteverde",
-      "generos": [
-        "Drama",
-        "Thriller"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/t7HF9jEVTOIG3DdCtPwWcQp7Vyd.jpg",
-      "pais": [
-        "US",
-        "MA"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 115,
-      "rt_critica": 43,
-      "rt_publico": null,
-      "metacritic": 30,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": 43,
-      "atual_metacritic": 30,
-      "disponibilidade_br": {
-        "estado": "cinema"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt34491649/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Zero%20A.D.%3A%20The%20Birth%20of%20Christ",
-        "metacritic": "https://www.metacritic.com/search/Zero%20A.D.%3A%20The%20Birth%20of%20Christ/"
       }
     },
     {
@@ -2805,72 +2857,6 @@
       }
     },
     {
-      "tmdb_id": 1568060,
-      "imdb_id": "tt18351090",
-      "titulo_original": "Perfectos mentirosos",
-      "titulo_ingles": "Perfect Liars",
-      "ano": 2026,
-      "data_lancamento": "2026-11-20",
-      "data_qualificacao": "",
-      "sinopse_pt": "Jude Derry chega à exclusiva Universidade de Tagus com uma missão secreta: se infiltrar no círculo dos irmãos Cash e descobrir a verdade sobre a morte do irmão dela. O que começa como vingança vira um perigoso triângulo de sedução, atração proibida e mentiras, que a empurra rumo a uma verdade para a qual talvez ela não esteja preparada. Baseado no romance de Alex Mírez.",
-      "elenco": [
-        "Irene Balmes",
-        "Глеб Абросимов",
-        "Pau Simon",
-        "Pablo Scapigliati",
-        "Asier Etxeandia",
-        "Irene Ferreiro",
-        "Silvia Kal",
-        "Jorge Motos"
-      ],
-      "diretor": "Jesús Colmenar",
-      "generos": [
-        "Drama",
-        "Romance",
-        "Thriller"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/lKgbxuLuupPgIUAw0Ren7ZlOHLg.jpg",
-      "pais": [
-        "ES",
-        "US"
-      ],
-      "idiomas": [
-        "es"
-      ],
-      "duracao": 108,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Amazon Prime Video",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
-          },
-          {
-            "nome": "Amazon Prime Video with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1568060-perfectos-mentirosos/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt18351090/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Perfect%20Liars",
-        "metacritic": "https://www.metacritic.com/search/Perfect%20Liars/"
-      }
-    },
-    {
       "tmdb_id": 1287520,
       "imdb_id": "tt9219630",
       "titulo_original": "November 1963",
@@ -2925,35 +2911,37 @@
       }
     },
     {
-      "tmdb_id": 1791730,
-      "imdb_id": "tt48434154",
-      "titulo_original": "Primetime Preacher$",
-      "titulo_ingles": "Primetime Preacher$",
+      "tmdb_id": 1322273,
+      "imdb_id": "tt33044571",
+      "titulo_original": "ఆకాశం లో ఒక తార",
+      "titulo_ingles": "Aakasamlo Oka Tara",
       "ano": 2026,
-      "data_lancamento": "2026-11-14",
+      "data_lancamento": "2026-11-20",
       "data_qualificacao": "",
-      "sinopse_pt": "Três dos televangelistas mais poderosos dos anos 1980 vendiam a salvação pela TV. Até que ganância, sexo e egos inflados acabaram com tudo.",
+      "sinopse_pt": "",
       "elenco": [
-        "Jim Bakker",
-        "Tammy Faye Bakker",
-        "Jimmy Swaggart",
-        "Jerry Falwell",
-        "Jerry Falwell Jr.",
-        "Jay Bakker",
-        "Ronald Reagan"
+        "Dulquer Salmaan",
+        "Satvika Veeravalli",
+        "Shruti Haasan",
+        "Ruhani Sharma",
+        "Swasika",
+        "మురళీ శర్మ",
+        "Gautham Vasudev Menon",
+        "Nassar"
       ],
-      "diretor": "Joe Berlinger",
+      "diretor": "Pavan Sadineni",
       "generos": [
-        "Documentário"
+        "Drama",
+        "Romance"
       ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/2DhObi3tET5JtvGP1BwvXdbkQv2.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
       "pais": [
-        "US"
+        "IN"
       ],
       "idiomas": [
-        "en"
+        "te"
       ],
-      "duracao": 115,
+      "duracao": 159,
       "rt_critica": null,
       "rt_publico": null,
       "metacritic": null,
@@ -2978,12 +2966,12 @@
             "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
           }
         ],
-        "link_br": "https://www.themoviedb.org/movie/1791730-primetime-preacher/watch?locale=BR"
+        "link_br": "https://www.themoviedb.org/movie/1322273-akasm-lo-ok-tar/watch?locale=BR"
       },
       "links": {
-        "imdb": "https://www.imdb.com/title/tt48434154/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Primetime%20Preacher%24",
-        "metacritic": "https://www.metacritic.com/search/Primetime%20Preacher%24/"
+        "imdb": "https://www.imdb.com/title/tt33044571/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Aakasamlo%20Oka%20Tara",
+        "metacritic": "https://www.metacritic.com/search/Aakasamlo%20Oka%20Tara/"
       }
     },
     {
