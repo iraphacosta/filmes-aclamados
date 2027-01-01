@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-12-31T17:25:10.124Z",
+  "gerado_em": "2027-01-01T17:38:06.231Z",
   "filmes": [
     {
       "tmdb_id": 1493004,
@@ -199,7 +199,7 @@
         "Drama",
         "Fantasia"
       ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/3ltwyyeJIOW5TLSONFis2e7756F.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/yebcpkAmZBU2m9JpFUkPwPatgWe.jpg",
       "pais": [
         "IN"
       ],
@@ -224,6 +224,118 @@
         "imdb": "https://www.imdb.com/title/tt26439541/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Irandu%20Vaanam",
         "metacritic": "https://www.metacritic.com/search/Irandu%20Vaanam/"
+      }
+    },
+    {
+      "tmdb_id": 1300926,
+      "imdb_id": "tt32557122",
+      "titulo_original": "The Angry Birds Movie 3",
+      "titulo_ingles": "The Angry Birds Movie 3",
+      "ano": 2026,
+      "data_lancamento": "2026-12-23",
+      "data_qualificacao": "",
+      "sinopse_pt": "Acompanhe Red em uma aventura inédita que se tornará a mais importante de sua vida. O pássaro mais irritado do mundo terá que lidar com a paternidade ao mesmo tempo em que faz de tudo para salvar o mundo.",
+      "elenco": [
+        "Jason Sudeikis",
+        "Josh Gad",
+        "Rachel Bloom",
+        "Emma Myers",
+        "Walker Scobell",
+        "Danny McBride",
+        "Marcello Hernández",
+        "Tim Robinson"
+      ],
+      "diretor": "John Rice",
+      "generos": [
+        "Animação",
+        "Aventura",
+        "Comédia",
+        "Família",
+        "Ficção científica"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/xiDH4CAZoyQTEjiCXdb5XYtLAGx.jpg",
+      "pais": [
+        "FI",
+        "JP",
+        "US",
+        "IN",
+        "HK",
+        "GB"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 98,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "cinema"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt32557122/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Angry%20Birds%20Movie%203",
+        "metacritic": "https://www.metacritic.com/search/The%20Angry%20Birds%20Movie%203/"
+      }
+    },
+    {
+      "tmdb_id": 1145110,
+      "imdb_id": "tt28228084",
+      "titulo_original": "किंग",
+      "titulo_ingles": "King",
+      "ano": 2026,
+      "data_lancamento": "2026-12-23",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "अनिल कपूर",
+        "Jackie Shroff",
+        "अभिषेक बच्चन",
+        "रानी मुखर्जी",
+        "Jaideep Ahlawat"
+      ],
+      "diretor": "सिद्धार्थ आनंद",
+      "generos": [
+        "Ação",
+        "Thriller"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "pais": [
+        "IN"
+      ],
+      "idiomas": [
+        "hi",
+        "en",
+        "ar"
+      ],
+      "duracao": 197,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt28228084/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=King",
+        "metacritic": "https://www.metacritic.com/search/King/"
       }
     },
     {
@@ -284,123 +396,6 @@
         "imdb": "https://www.imdb.com/title/tt39384188/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Revenge",
         "metacritic": "https://www.metacritic.com/search/Revenge/"
-      }
-    },
-    {
-      "tmdb_id": 1145110,
-      "imdb_id": "tt28228084",
-      "titulo_original": "किंग",
-      "titulo_ingles": "King",
-      "ano": 2026,
-      "data_lancamento": "2026-12-23",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Shah Rukh Khan",
-        "Suhana Khan",
-        "Deepika Padukone",
-        "अनिल कपूर",
-        "Jackie Shroff",
-        "अभिषेक बच्चन",
-        "रानी मुखर्जी",
-        "Jaideep Ahlawat"
-      ],
-      "diretor": "सिद्धार्थ आनंद",
-      "generos": [
-        "Ação",
-        "Thriller"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-      "pais": [
-        "IN"
-      ],
-      "idiomas": [
-        "hi",
-        "en",
-        "ar"
-      ],
-      "duracao": 197,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt28228084/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=King",
-        "metacritic": "https://www.metacritic.com/search/King/"
-      }
-    },
-    {
-      "tmdb_id": 1092934,
-      "imdb_id": "tt37543981",
-      "titulo_original": "Il ministero dell’amore",
-      "titulo_ingles": "Ministry of Love",
-      "ano": 2026,
-      "data_lancamento": "2026-12-18",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Pif",
-        "Alessandra Mastronardi",
-        "Corrado Guzzanti",
-        "Pietro Sermonti",
-        "Angela Finocchiaro",
-        "Carlo Luca De Ruggieri",
-        "Massimo De Lorenzo",
-        "Dharma Mangia Woods"
-      ],
-      "diretor": "Luca Vendruscolo, Giacomo Ciarrapico",
-      "generos": [
-        "Comédia",
-        "Romance"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
-      "pais": [
-        "IT"
-      ],
-      "idiomas": [
-        "it"
-      ],
-      "duracao": 106,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Amazon Prime Video",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
-          },
-          {
-            "nome": "Amazon Prime Video with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1092934-il-ministero-dell-amore/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt37543981/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Ministry%20of%20Love",
-        "metacritic": "https://www.metacritic.com/search/Ministry%20of%20Love/"
       }
     },
     {
@@ -468,6 +463,70 @@
       }
     },
     {
+      "tmdb_id": 1092934,
+      "imdb_id": "tt37543981",
+      "titulo_original": "Il ministero dell’amore",
+      "titulo_ingles": "Ministry of Love",
+      "ano": 2026,
+      "data_lancamento": "2026-12-18",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Pif",
+        "Alessandra Mastronardi",
+        "Corrado Guzzanti",
+        "Pietro Sermonti",
+        "Angela Finocchiaro",
+        "Carlo Luca De Ruggieri",
+        "Massimo De Lorenzo",
+        "Dharma Mangia Woods"
+      ],
+      "diretor": "Luca Vendruscolo, Giacomo Ciarrapico",
+      "generos": [
+        "Comédia",
+        "Romance"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
+      "pais": [
+        "IT"
+      ],
+      "idiomas": [
+        "it"
+      ],
+      "duracao": 106,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Amazon Prime Video",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
+          },
+          {
+            "nome": "Amazon Prime Video with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1092934-il-ministero-dell-amore/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt37543981/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Ministry%20of%20Love",
+        "metacritic": "https://www.metacritic.com/search/Ministry%20of%20Love/"
+      }
+    },
+    {
       "tmdb_id": 1632174,
       "imdb_id": "tt39787583",
       "titulo_original": "Nella gioia e nel dolore",
@@ -518,6 +577,69 @@
       }
     },
     {
+      "tmdb_id": 1831555,
+      "imdb_id": "tt51547873",
+      "titulo_original": "A Deadly Affair: The Pamela Smart Story",
+      "titulo_ingles": "A Deadly Affair: The Pamela Smart Story",
+      "ano": 2026,
+      "data_lancamento": "2026-12-16",
+      "data_qualificacao": "",
+      "sinopse_pt": "O assassinato do marido de Pamela Smart coloca em foco a relação dela com um estudante adolescente. Este documentário analisa o caso que chocou os Estados Unidos.",
+      "elenco": [
+        "Pamela Smart",
+        "Gregg Smart",
+        "William \"Billy\" Flynn",
+        "Dan Pelletier",
+        "Bill Spencer",
+        "Cecelia Pierce",
+        "Paul Maggiotto",
+        "Mark Sisti"
+      ],
+      "diretor": "Lyttanya Shannon",
+      "generos": [
+        "Documentário"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/j2i6v0njGD5pEo05pBWy23Ketlm.jpg",
+      "pais": [
+        "GB"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 86,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1831555-a-deadly-affair-the-pamela-smart-story/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt51547873/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=A%20Deadly%20Affair%3A%20The%20Pamela%20Smart%20Story",
+        "metacritic": "https://www.metacritic.com/search/A%20Deadly%20Affair%3A%20The%20Pamela%20Smart%20Story/"
+      }
+    },
+    {
       "tmdb_id": 1559982,
       "imdb_id": "tt38884617",
       "titulo_original": "Give Me Some Sugah",
@@ -548,7 +670,7 @@
         "en",
         "pt"
       ],
-      "duracao": 99,
+      "duracao": 98,
       "rt_critica": null,
       "rt_publico": null,
       "metacritic": null,
@@ -646,69 +768,6 @@
       }
     },
     {
-      "tmdb_id": 1831555,
-      "imdb_id": "tt51547873",
-      "titulo_original": "A Deadly Affair: The Pamela Smart Story",
-      "titulo_ingles": "A Deadly Affair: The Pamela Smart Story",
-      "ano": 2026,
-      "data_lancamento": "2026-12-16",
-      "data_qualificacao": "",
-      "sinopse_pt": "O assassinato do marido de Pamela Smart coloca em foco a relação dela com um estudante adolescente. Este documentário analisa o caso que chocou os Estados Unidos.",
-      "elenco": [
-        "Pamela Smart",
-        "Gregg Smart",
-        "William \"Billy\" Flynn",
-        "Dan Pelletier",
-        "Bill Spencer",
-        "Cecelia Pierce",
-        "Paul Maggiotto",
-        "Mark Sisti"
-      ],
-      "diretor": "Lyttanya Shannon",
-      "generos": [
-        "Documentário"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/j2i6v0njGD5pEo05pBWy23Ketlm.jpg",
-      "pais": [
-        "GB"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 86,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1831555-a-deadly-affair-the-pamela-smart-story/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt51547873/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=A%20Deadly%20Affair%3A%20The%20Pamela%20Smart%20Story",
-        "metacritic": "https://www.metacritic.com/search/A%20Deadly%20Affair%3A%20The%20Pamela%20Smart%20Story/"
-      }
-    },
-    {
       "tmdb_id": 1003596,
       "imdb_id": "tt21357150",
       "titulo_original": "Avengers: Doomsday",
@@ -758,70 +817,6 @@
         "imdb": "https://www.imdb.com/title/tt21357150/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Avengers%3A%20Doomsday",
         "metacritic": "https://www.metacritic.com/search/Avengers%3A%20Doomsday/"
-      }
-    },
-    {
-      "tmdb_id": 1620662,
-      "imdb_id": "tt39385923",
-      "titulo_original": "Campioni",
-      "titulo_ingles": "The Champs",
-      "ano": 2026,
-      "data_lancamento": "2026-12-15",
-      "data_qualificacao": "",
-      "sinopse_pt": "Um treinador de basquete egocêntrico precisa treinar um time amador de jogadores com deficiência intelectual e acaba aprendendo o verdadeiro significado do sucesso.",
-      "elenco": [
-        "Alessandro Gassmann",
-        "Anna Ferzetti",
-        "Giuseppe Gandini",
-        "Francesco Brandi",
-        "Flaminia Pricolo",
-        "Giordano Capparucci",
-        "Massimiliano Rodolfo",
-        "Carlo di Bartolomeo"
-      ],
-      "diretor": "Jacopo Bonvicini",
-      "generos": [
-        "Comédia",
-        "Drama"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/drP9mZNl71RjIkQC5ga5OQzKEdK.jpg",
-      "pais": [
-        "IT"
-      ],
-      "idiomas": [
-        "it"
-      ],
-      "duracao": 107,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1620662-campioni/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt39385923/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Champs",
-        "metacritic": "https://www.metacritic.com/search/The%20Champs/"
       }
     },
     {
@@ -887,6 +882,70 @@
         "imdb": "https://www.imdb.com/title/tt38807532/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Batman%3A%20Knightfall%20Part%202%3A%20Knightquest",
         "metacritic": "https://www.metacritic.com/search/Batman%3A%20Knightfall%20Part%202%3A%20Knightquest/"
+      }
+    },
+    {
+      "tmdb_id": 1620662,
+      "imdb_id": "tt39385923",
+      "titulo_original": "Campioni",
+      "titulo_ingles": "The Champs",
+      "ano": 2026,
+      "data_lancamento": "2026-12-15",
+      "data_qualificacao": "",
+      "sinopse_pt": "Um treinador de basquete egocêntrico precisa treinar um time amador de jogadores com deficiência intelectual e acaba aprendendo o verdadeiro significado do sucesso.",
+      "elenco": [
+        "Alessandro Gassmann",
+        "Anna Ferzetti",
+        "Giuseppe Gandini",
+        "Francesco Brandi",
+        "Flaminia Pricolo",
+        "Giordano Capparucci",
+        "Massimiliano Rodolfo",
+        "Carlo di Bartolomeo"
+      ],
+      "diretor": "Jacopo Bonvicini",
+      "generos": [
+        "Comédia",
+        "Drama"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/drP9mZNl71RjIkQC5ga5OQzKEdK.jpg",
+      "pais": [
+        "IT"
+      ],
+      "idiomas": [
+        "it"
+      ],
+      "duracao": 107,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1620662-campioni/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt39385923/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=The%20Champs",
+        "metacritic": "https://www.metacritic.com/search/The%20Champs/"
       }
     },
     {
@@ -1009,6 +1068,122 @@
       }
     },
     {
+      "tmdb_id": 1584720,
+      "imdb_id": "tt49892305",
+      "titulo_original": "Recep İvedik 8 - Bölüm 1: Veresiye",
+      "titulo_ingles": "Recep Ivedik 8 | Part 1: On Tab",
+      "ano": 2026,
+      "data_lancamento": "2026-12-11",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Şahan Gökbakar",
+        "Nurullah Çelebi",
+        "İrfan Kangı",
+        "Kerem Poyraz Kayaalp",
+        "Eray Türk",
+        "Bülent Özgen",
+        "Fatma Tezcan",
+        "Sonat Tokuç"
+      ],
+      "diretor": "Togan Gökbakar",
+      "generos": [
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/tQEHVqpeAW0n5pkCnFkfBgHQ2kZ.jpg",
+      "pais": [
+        "TR"
+      ],
+      "idiomas": [
+        "tr"
+      ],
+      "duracao": 88,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt49892305/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Recep%20Ivedik%208%20%7C%20Part%201%3A%20On%20Tab",
+        "metacritic": "https://www.metacritic.com/search/Recep%20Ivedik%208%20%7C%20Part%201%3A%20On%20Tab/"
+      }
+    },
+    {
+      "tmdb_id": 1623160,
+      "imdb_id": "tt38973703",
+      "titulo_original": "En nombre de otro",
+      "titulo_ingles": "Proxies",
+      "ano": 2026,
+      "data_lancamento": "2026-12-11",
+      "data_qualificacao": "",
+      "sinopse_pt": "Um homem entra em uma delegacia com uma confissão, mas logo revela um plano muito mais complexo que dá início a um jogo perverso ligado a um assassinato impossível.",
+      "elenco": [
+        "Eduard Fernández",
+        "Mario Casas",
+        "Blanca Suárez",
+        "Nicolás Francella",
+        "Alexandra Jiménez",
+        "Blanca Parés",
+        "Javier Beltrán",
+        "Ana Wagener"
+      ],
+      "diretor": "Oriol Paulo",
+      "generos": [
+        "Mistério",
+        "Thriller",
+        "Crime"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/8GvhqilazqYzMXhpOGKIbYOb0xt.jpg",
+      "pais": [
+        "ES"
+      ],
+      "idiomas": [
+        "es",
+        "bg"
+      ],
+      "duracao": 126,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1623160-en-nombre-de-otro/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt38973703/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Proxies",
+        "metacritic": "https://www.metacritic.com/search/Proxies/"
+      }
+    },
+    {
       "tmdb_id": 1213643,
       "imdb_id": "tt30057115",
       "titulo_original": "Killing Castro",
@@ -1121,122 +1296,6 @@
         "imdb": "https://www.imdb.com/title/tt37593192/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Bad%20Day",
         "metacritic": "https://www.metacritic.com/search/Bad%20Day/"
-      }
-    },
-    {
-      "tmdb_id": 1623160,
-      "imdb_id": "tt38973703",
-      "titulo_original": "En nombre de otro",
-      "titulo_ingles": "Proxies",
-      "ano": 2026,
-      "data_lancamento": "2026-12-11",
-      "data_qualificacao": "",
-      "sinopse_pt": "Um homem entra em uma delegacia com uma confissão, mas logo revela um plano muito mais complexo que dá início a um jogo perverso ligado a um assassinato impossível.",
-      "elenco": [
-        "Eduard Fernández",
-        "Mario Casas",
-        "Blanca Suárez",
-        "Nicolás Francella",
-        "Alexandra Jiménez",
-        "Blanca Parés",
-        "Javier Beltrán",
-        "Ana Wagener"
-      ],
-      "diretor": "Oriol Paulo",
-      "generos": [
-        "Mistério",
-        "Thriller",
-        "Crime"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/8GvhqilazqYzMXhpOGKIbYOb0xt.jpg",
-      "pais": [
-        "ES"
-      ],
-      "idiomas": [
-        "es",
-        "bg"
-      ],
-      "duracao": 126,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1623160-en-nombre-de-otro/watch?locale=BR"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt38973703/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Proxies",
-        "metacritic": "https://www.metacritic.com/search/Proxies/"
-      }
-    },
-    {
-      "tmdb_id": 1584720,
-      "imdb_id": "tt49892305",
-      "titulo_original": "Recep İvedik 8 - Bölüm 1: Veresiye",
-      "titulo_ingles": "Recep Ivedik 8 | Part 1: On Tab",
-      "ano": 2026,
-      "data_lancamento": "2026-12-11",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Şahan Gökbakar",
-        "Nurullah Çelebi",
-        "İrfan Kangı",
-        "Kerem Poyraz Kayaalp",
-        "Eray Türk",
-        "Bülent Özgen",
-        "Fatma Tezcan",
-        "Sonat Tokuç"
-      ],
-      "diretor": "Togan Gökbakar",
-      "generos": [
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/tQEHVqpeAW0n5pkCnFkfBgHQ2kZ.jpg",
-      "pais": [
-        "TR"
-      ],
-      "idiomas": [
-        "tr"
-      ],
-      "duracao": 88,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt49892305/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Recep%20Ivedik%208%20%7C%20Part%201%3A%20On%20Tab",
-        "metacritic": "https://www.metacritic.com/search/Recep%20Ivedik%208%20%7C%20Part%201%3A%20On%20Tab/"
       }
     },
     {
@@ -1599,62 +1658,6 @@
       }
     },
     {
-      "tmdb_id": 1499546,
-      "imdb_id": "tt37341481",
-      "titulo_original": "Succederà questa notte",
-      "titulo_ingles": "It Will Happen Tonight",
-      "ano": 2026,
-      "data_lancamento": "2026-12-03",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Louis Garrel",
-        "Jasmine Trinca",
-        "Angela Finocchiaro",
-        "Elena Lietti",
-        "Antonio De Matteo",
-        "Andrea Lattanzi",
-        "Hippolyte Girardot",
-        "Elisabetta Traversa"
-      ],
-      "diretor": "Nanni Moretti",
-      "generos": [
-        "Drama",
-        "Romance",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
-      "pais": [
-        "IT",
-        "ES",
-        "FR"
-      ],
-      "idiomas": [
-        "it",
-        "en",
-        "fr"
-      ],
-      "duracao": 103,
-      "rt_critica": 40,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": 40,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt37341481/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=It%20Will%20Happen%20Tonight",
-        "metacritic": "https://www.metacritic.com/search/It%20Will%20Happen%20Tonight/"
-      }
-    },
-    {
       "tmdb_id": 1408207,
       "imdb_id": "tt34491649",
       "titulo_original": "Zero A.D.: The Birth of Christ",
@@ -1704,58 +1707,6 @@
         "imdb": "https://www.imdb.com/title/tt34491649/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Zero%20A.D.%3A%20The%20Birth%20of%20Christ",
         "metacritic": "https://www.metacritic.com/search/Zero%20A.D.%3A%20The%20Birth%20of%20Christ/"
-      }
-    },
-    {
-      "tmdb_id": 1629109,
-      "imdb_id": "tt39386269",
-      "titulo_original": "Unholy Night",
-      "titulo_ingles": "Unholy Night",
-      "ano": 2026,
-      "data_lancamento": "2026-12-03",
-      "data_qualificacao": "",
-      "sinopse_pt": "O filme acompanha Gino, cuja tradicional celebração de véspera de Natal em família italiana mergulha no caos quando sua falecida avó retorna dos mortos e dá início a uma onda de assassinatos. À medida que mais parentes mortos começam a surgir pela vizinhança, Gino precisa encontrar uma maneira de eliminar os mortos-vivos natalinos e sobreviver à reunião de família.",
-      "elenco": [
-        "Marc Bendavid",
-        "Shailene Garnett",
-        "Jacqueline Robbins",
-        "Ron Lea",
-        "Toni Ellwand",
-        "Cristina Rosato",
-        "Olivier Renaud",
-        "Celia Owen"
-      ],
-      "diretor": "Michael Gabriele",
-      "generos": [
-        "Terror",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/1DROYMk5RCQBHGPDmbMRSDinlEW.jpg",
-      "pais": [
-        "CA"
-      ],
-      "idiomas": [
-        "en",
-        "it"
-      ],
-      "duracao": 91,
-      "rt_critica": 62,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": 62,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt39386269/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Unholy%20Night",
-        "metacritic": "https://www.metacritic.com/search/Unholy%20Night/"
       }
     },
     {
@@ -1823,92 +1774,43 @@
       }
     },
     {
-      "tmdb_id": 1078446,
-      "imdb_id": "tt32432428",
-      "titulo_original": "Violent Night 2",
-      "titulo_ingles": "Violent Night 2",
+      "tmdb_id": 1499546,
+      "imdb_id": "tt37341481",
+      "titulo_original": "Succederà questa notte",
+      "titulo_ingles": "It Will Happen Tonight",
       "ano": 2026,
-      "data_lancamento": "2026-12-02",
-      "data_qualificacao": "",
-      "sinopse_pt": "O Papai Noel se encontra preso em um shopping, em Nova Jersey, e isolado do Polo Norte. Ele precisa fazer justiça à sua maneira contra um implacável Senhor do Crime e seus capangas, que invadem o estabelecimento.",
-      "elenco": [
-        "David Harbour",
-        "Jared Harris",
-        "Daniela Melchior",
-        "Kristen Bell",
-        "Joe Pantoliano",
-        "Maxwell Jacob Friedman",
-        "Andrew Bachelor",
-        "Maggie Robertson"
-      ],
-      "diretor": "Tommy Wirkola",
-      "generos": [
-        "Ação",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/e2olETeXHDasOr30feVU7JCxFJN.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en",
-        "de"
-      ],
-      "duracao": 110,
-      "rt_critica": 43,
-      "rt_publico": null,
-      "metacritic": 44,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": 43,
-      "atual_metacritic": 44,
-      "disponibilidade_br": {
-        "estado": "cinema"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt32432428/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Violent%20Night%202",
-        "metacritic": "https://www.metacritic.com/search/Violent%20Night%202/"
-      }
-    },
-    {
-      "tmdb_id": 1084814,
-      "imdb_id": "tt35495082",
-      "titulo_original": "Du fioul dans les artères",
-      "titulo_ingles": "Flesh & Fuel",
-      "ano": 2026,
-      "data_lancamento": "2026-12-02",
+      "data_lancamento": "2026-12-03",
       "data_qualificacao": "",
       "sinopse_pt": "",
       "elenco": [
-        "Alexis Manenti",
-        "Julian Świeżewski",
-        "Armindo Alves de Sa",
-        "Julie Duclos",
-        "Bernard Debreyne",
-        "Mohamed Makhtoumi",
-        "Stéphanie Chamot",
-        "Ridvan Mjaku"
+        "Louis Garrel",
+        "Jasmine Trinca",
+        "Angela Finocchiaro",
+        "Elena Lietti",
+        "Antonio De Matteo",
+        "Andrea Lattanzi",
+        "Hippolyte Girardot",
+        "Elisabetta Traversa"
       ],
-      "diretor": "Pierre le Gall",
+      "diretor": "Nanni Moretti",
       "generos": [
-        "Drama"
+        "Drama",
+        "Romance",
+        "Comédia"
       ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/f2MApfmXnpDnWhLEA0k6bZo8kOl.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/z4WYphWimZ6bjWnaHBRKXeggSp6.jpg",
       "pais": [
-        "FR",
-        "PL"
+        "IT",
+        "ES",
+        "FR"
       ],
       "idiomas": [
+        "it",
         "en",
-        "fr",
-        "pl"
+        "fr"
       ],
-      "duracao": 91,
-      "rt_critica": null,
+      "duracao": 103,
+      "rt_critica": 40,
       "rt_publico": null,
       "metacritic": null,
       "imdb_publico": null,
@@ -1916,51 +1818,51 @@
       "historico": [],
       "pico_rt": null,
       "pico_metacritic": null,
-      "atual_rt": null,
+      "atual_rt": 40,
       "atual_metacritic": null,
       "disponibilidade_br": {
         "estado": "nao_lancado"
       },
       "links": {
-        "imdb": "https://www.imdb.com/title/tt35495082/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Flesh%20%26%20Fuel",
-        "metacritic": "https://www.metacritic.com/search/Flesh%20%26%20Fuel/"
+        "imdb": "https://www.imdb.com/title/tt37341481/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=It%20Will%20Happen%20Tonight",
+        "metacritic": "https://www.metacritic.com/search/It%20Will%20Happen%20Tonight/"
       }
     },
     {
-      "tmdb_id": 1588626,
-      "imdb_id": "tt34691287",
-      "titulo_original": "In a Holidaze",
-      "titulo_ingles": "In a Holidaze",
+      "tmdb_id": 1629109,
+      "imdb_id": "tt39386269",
+      "titulo_original": "Unholy Night",
+      "titulo_ingles": "Unholy Night",
       "ano": 2026,
-      "data_lancamento": "2026-12-02",
+      "data_lancamento": "2026-12-03",
       "data_qualificacao": "",
-      "sinopse_pt": "Presa em um loop temporal natalino, Mae precisa reviver as férias em família e se declarar para o crush de longa data se quiser conquistar o futuro que realmente deseja.",
+      "sinopse_pt": "O filme acompanha Gino, cuja tradicional celebração de véspera de Natal em família italiana mergulha no caos quando sua falecida avó retorna dos mortos e dá início a uma onda de assassinatos. À medida que mais parentes mortos começam a surgir pela vizinhança, Gino precisa encontrar uma maneira de eliminar os mortos-vivos natalinos e sobreviver à reunião de família.",
       "elenco": [
-        "Maddie Ziegler",
-        "Graham Phillips",
-        "Rob Lowe",
-        "Elias Kacavas",
-        "Patton Oswalt",
-        "Jackie Sandler",
-        "Gil Bellows",
-        "Andrea Anders"
+        "Marc Bendavid",
+        "Shailene Garnett",
+        "Jacqueline Robbins",
+        "Ron Lea",
+        "Toni Ellwand",
+        "Cristina Rosato",
+        "Olivier Renaud",
+        "Celia Owen"
       ],
-      "diretor": "Tiffany Paulsen",
+      "diretor": "Michael Gabriele",
       "generos": [
-        "Romance",
-        "Comédia",
-        "Fantasia"
+        "Terror",
+        "Comédia"
       ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/9hK62ch7L3nP2wlfSKV1b35QEJt.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/1DROYMk5RCQBHGPDmbMRSDinlEW.jpg",
       "pais": [
-        "US"
+        "CA"
       ],
       "idiomas": [
-        "en"
+        "en",
+        "it"
       ],
-      "duracao": 107,
-      "rt_critica": null,
+      "duracao": 91,
+      "rt_critica": 62,
       "rt_publico": null,
       "metacritic": null,
       "imdb_publico": null,
@@ -1968,28 +1870,15 @@
       "historico": [],
       "pico_rt": null,
       "pico_metacritic": null,
-      "atual_rt": null,
+      "atual_rt": 62,
       "atual_metacritic": null,
       "disponibilidade_br": {
-        "estado": "streaming",
-        "servicos": [
-          {
-            "nome": "Netflix",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
-          },
-          {
-            "nome": "Netflix Standard with Ads",
-            "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
-          }
-        ],
-        "link_br": "https://www.themoviedb.org/movie/1588626-in-a-holidaze/watch?locale=BR"
+        "estado": "nao_lancado"
       },
       "links": {
-        "imdb": "https://www.imdb.com/title/tt34691287/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=In%20a%20Holidaze",
-        "metacritic": "https://www.metacritic.com/search/In%20a%20Holidaze/"
+        "imdb": "https://www.imdb.com/title/tt39386269/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Unholy%20Night",
+        "metacritic": "https://www.metacritic.com/search/Unholy%20Night/"
       }
     },
     {
@@ -2059,6 +1948,111 @@
       }
     },
     {
+      "tmdb_id": 1084814,
+      "imdb_id": "tt35495082",
+      "titulo_original": "Du fioul dans les artères",
+      "titulo_ingles": "Flesh & Fuel",
+      "ano": 2026,
+      "data_lancamento": "2026-12-02",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Alexis Manenti",
+        "Julian Świeżewski",
+        "Armindo Alves de Sa",
+        "Julie Duclos",
+        "Bernard Debreyne",
+        "Mohamed Makhtoumi",
+        "Stéphanie Chamot",
+        "Ridvan Mjaku"
+      ],
+      "diretor": "Pierre le Gall",
+      "generos": [
+        "Drama"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/f2MApfmXnpDnWhLEA0k6bZo8kOl.jpg",
+      "pais": [
+        "FR",
+        "PL"
+      ],
+      "idiomas": [
+        "en",
+        "fr",
+        "pl"
+      ],
+      "duracao": 91,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt35495082/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Flesh%20%26%20Fuel",
+        "metacritic": "https://www.metacritic.com/search/Flesh%20%26%20Fuel/"
+      }
+    },
+    {
+      "tmdb_id": 1078446,
+      "imdb_id": "tt32432428",
+      "titulo_original": "Violent Night 2",
+      "titulo_ingles": "Violent Night 2",
+      "ano": 2026,
+      "data_lancamento": "2026-12-02",
+      "data_qualificacao": "",
+      "sinopse_pt": "O Papai Noel se encontra preso em um shopping, em Nova Jersey, e isolado do Polo Norte. Ele precisa fazer justiça à sua maneira contra um implacável Senhor do Crime e seus capangas, que invadem o estabelecimento.",
+      "elenco": [
+        "David Harbour",
+        "Jared Harris",
+        "Daniela Melchior",
+        "Kristen Bell",
+        "Joe Pantoliano",
+        "Maxwell Jacob Friedman",
+        "Andrew Bachelor",
+        "Maggie Robertson"
+      ],
+      "diretor": "Tommy Wirkola",
+      "generos": [
+        "Ação",
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/e2olETeXHDasOr30feVU7JCxFJN.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en",
+        "de"
+      ],
+      "duracao": 110,
+      "rt_critica": 43,
+      "rt_publico": null,
+      "metacritic": 44,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": 43,
+      "atual_metacritic": 44,
+      "disponibilidade_br": {
+        "estado": "cinema"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt32432428/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Violent%20Night%202",
+        "metacritic": "https://www.metacritic.com/search/Violent%20Night%202/"
+      }
+    },
+    {
       "tmdb_id": 1568223,
       "imdb_id": "tt39328361",
       "titulo_original": "Claude",
@@ -2107,6 +2101,71 @@
         "imdb": "https://www.imdb.com/title/tt39328361/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Claude",
         "metacritic": "https://www.metacritic.com/search/Claude/"
+      }
+    },
+    {
+      "tmdb_id": 1588626,
+      "imdb_id": "tt34691287",
+      "titulo_original": "In a Holidaze",
+      "titulo_ingles": "In a Holidaze",
+      "ano": 2026,
+      "data_lancamento": "2026-12-02",
+      "data_qualificacao": "",
+      "sinopse_pt": "Presa em um loop temporal natalino, Mae precisa reviver as férias em família e se declarar para o crush de longa data se quiser conquistar o futuro que realmente deseja.",
+      "elenco": [
+        "Maddie Ziegler",
+        "Graham Phillips",
+        "Rob Lowe",
+        "Elias Kacavas",
+        "Patton Oswalt",
+        "Jackie Sandler",
+        "Gil Bellows",
+        "Andrea Anders"
+      ],
+      "diretor": "Tiffany Paulsen",
+      "generos": [
+        "Romance",
+        "Comédia",
+        "Fantasia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/9hK62ch7L3nP2wlfSKV1b35QEJt.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 107,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "streaming",
+        "servicos": [
+          {
+            "nome": "Netflix",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+          },
+          {
+            "nome": "Netflix Standard with Ads",
+            "tipo": "assinatura",
+            "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
+          }
+        ],
+        "link_br": "https://www.themoviedb.org/movie/1588626-in-a-holidaze/watch?locale=BR"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt34691287/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=In%20a%20Holidaze",
+        "metacritic": "https://www.metacritic.com/search/In%20a%20Holidaze/"
       }
     },
     {
@@ -2297,6 +2356,56 @@
       }
     },
     {
+      "tmdb_id": 1708090,
+      "imdb_id": "tt43339389",
+      "titulo_original": "La notte delle fragole",
+      "titulo_ingles": "La notte delle fragole",
+      "ano": 2026,
+      "data_lancamento": "2026-11-26",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Salvatore Ficarra",
+        "Valentino Picone",
+        "Vittoria Puccini",
+        "Anna Foglietta",
+        "Giulia Fiume",
+        "Enzo Casertano",
+        "Pif",
+        "Rocco Loschiavo"
+      ],
+      "diretor": "Alessandro Genovesi",
+      "generos": [
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/zW9saC1YPpD4VPVCyDbhsGdzjxu.jpg",
+      "pais": [
+        "IT"
+      ],
+      "idiomas": [
+        "it"
+      ],
+      "duracao": 91,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt43339389/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=La%20notte%20delle%20fragole",
+        "metacritic": "https://www.metacritic.com/search/La%20notte%20delle%20fragole/"
+      }
+    },
+    {
       "tmdb_id": 1715686,
       "imdb_id": "tt43589736",
       "titulo_original": "Mickey's Home Alone",
@@ -2423,56 +2532,6 @@
         "imdb": "https://www.imdb.com/title/tt33473834/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Scorpion",
         "metacritic": "https://www.metacritic.com/search/Scorpion/"
-      }
-    },
-    {
-      "tmdb_id": 1708090,
-      "imdb_id": "tt43339389",
-      "titulo_original": "La notte delle fragole",
-      "titulo_ingles": "La notte delle fragole",
-      "ano": 2026,
-      "data_lancamento": "2026-11-26",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Salvatore Ficarra",
-        "Valentino Picone",
-        "Vittoria Puccini",
-        "Anna Foglietta",
-        "Giulia Fiume",
-        "Enzo Casertano",
-        "Pif",
-        "Rocco Loschiavo"
-      ],
-      "diretor": "Alessandro Genovesi",
-      "generos": [
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/zW9saC1YPpD4VPVCyDbhsGdzjxu.jpg",
-      "pais": [
-        "IT"
-      ],
-      "idiomas": [
-        "it"
-      ],
-      "duracao": 91,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt43339389/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=La%20notte%20delle%20fragole",
-        "metacritic": "https://www.metacritic.com/search/La%20notte%20delle%20fragole/"
       }
     },
     {
@@ -2637,6 +2696,57 @@
       }
     },
     {
+      "tmdb_id": 1599329,
+      "imdb_id": "tt39201392",
+      "titulo_original": "All for Christmas",
+      "titulo_ingles": "All for Christmas",
+      "ano": 2026,
+      "data_lancamento": "2026-11-24",
+      "data_qualificacao": "",
+      "sinopse_pt": "",
+      "elenco": [
+        "Whitney Leavitt",
+        "Jesse Kove",
+        "Autumn Federici",
+        "JaNa Craig",
+        "Meredith Thomas",
+        "Ansley Gordon",
+        "Whitney Leavitt",
+        "Jenna Michno"
+      ],
+      "diretor": "Jake Helgren",
+      "generos": [
+        "Romance",
+        "Comédia"
+      ],
+      "poster_url": "https://image.tmdb.org/t/p/w500/h0IsIi6QxeFfsobZHABfyP3krHV.jpg",
+      "pais": [
+        "US"
+      ],
+      "idiomas": [
+        "en"
+      ],
+      "duracao": 87,
+      "rt_critica": null,
+      "rt_publico": null,
+      "metacritic": null,
+      "imdb_publico": null,
+      "criterio_qualificacao": "rt",
+      "historico": [],
+      "pico_rt": null,
+      "pico_metacritic": null,
+      "atual_rt": null,
+      "atual_metacritic": null,
+      "disponibilidade_br": {
+        "estado": "nao_lancado"
+      },
+      "links": {
+        "imdb": "https://www.imdb.com/title/tt39201392/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=All%20for%20Christmas",
+        "metacritic": "https://www.metacritic.com/search/All%20for%20Christmas/"
+      }
+    },
+    {
       "tmdb_id": 1802703,
       "imdb_id": "tt47597255",
       "titulo_original": "Rob Lowe: The Outsider",
@@ -2696,57 +2806,6 @@
         "imdb": "https://www.imdb.com/title/tt47597255/",
         "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Rob%20Lowe%3A%20The%20Outsider",
         "metacritic": "https://www.metacritic.com/search/Rob%20Lowe%3A%20The%20Outsider/"
-      }
-    },
-    {
-      "tmdb_id": 1599329,
-      "imdb_id": "tt39201392",
-      "titulo_original": "All for Christmas",
-      "titulo_ingles": "All for Christmas",
-      "ano": 2026,
-      "data_lancamento": "2026-11-24",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Whitney Leavitt",
-        "Jesse Kove",
-        "Autumn Federici",
-        "JaNa Craig",
-        "Meredith Thomas",
-        "Ansley Gordon",
-        "Whitney Leavitt",
-        "Jenna Michno"
-      ],
-      "diretor": "Jake Helgren",
-      "generos": [
-        "Romance",
-        "Comédia"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/h0IsIi6QxeFfsobZHABfyP3krHV.jpg",
-      "pais": [
-        "US"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 87,
-      "rt_critica": null,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": null,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt39201392/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=All%20for%20Christmas",
-        "metacritic": "https://www.metacritic.com/search/All%20for%20Christmas/"
       }
     },
     {
@@ -2857,91 +2916,39 @@
       }
     },
     {
-      "tmdb_id": 1287520,
-      "imdb_id": "tt9219630",
-      "titulo_original": "November 1963",
-      "titulo_ingles": "November 1963",
+      "tmdb_id": 1568060,
+      "imdb_id": "tt18351090",
+      "titulo_original": "Perfectos mentirosos",
+      "titulo_ingles": "Perfect Liars",
       "ano": 2026,
       "data_lancamento": "2026-11-20",
       "data_qualificacao": "",
-      "sinopse_pt": "",
+      "sinopse_pt": "Jude Derry chega à exclusiva Universidade de Tagus com uma missão secreta: se infiltrar no círculo dos irmãos Cash e descobrir a verdade sobre a morte do irmão dela. O que começa como vingança vira um perigoso triângulo de sedução, atração proibida e mentiras, que a empurra rumo a uma verdade para a qual talvez ela não esteja preparada. Baseado no romance de Alex Mírez.",
       "elenco": [
-        "John Travolta",
-        "Dermot Mulroney",
-        "Mandy Patinkin",
-        "Jefferson White",
-        "Robert Carlyle",
-        "Riley Davis",
-        "Neil Jackson",
-        "David MacInnis"
+        "Irene Balmes",
+        "Глеб Абросимов",
+        "Pau Simon",
+        "Pablo Scapigliati",
+        "Asier Etxeandia",
+        "Irene Ferreiro",
+        "Silvia Kal",
+        "Jorge Motos"
       ],
-      "diretor": "Roland Joffé",
-      "generos": [
-        "Crime",
-        "Thriller",
-        "Drama"
-      ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/aJdGySccVwjH0F4QMbNziOnIukZ.jpg",
-      "pais": [
-        "US",
-        "CA",
-        "DE"
-      ],
-      "idiomas": [
-        "en"
-      ],
-      "duracao": 107,
-      "rt_critica": 32,
-      "rt_publico": null,
-      "metacritic": null,
-      "imdb_publico": null,
-      "criterio_qualificacao": "rt",
-      "historico": [],
-      "pico_rt": null,
-      "pico_metacritic": null,
-      "atual_rt": 32,
-      "atual_metacritic": null,
-      "disponibilidade_br": {
-        "estado": "nao_lancado"
-      },
-      "links": {
-        "imdb": "https://www.imdb.com/title/tt9219630/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=November%201963",
-        "metacritic": "https://www.metacritic.com/search/November%201963/"
-      }
-    },
-    {
-      "tmdb_id": 1322273,
-      "imdb_id": "tt33044571",
-      "titulo_original": "ఆకాశం లో ఒక తార",
-      "titulo_ingles": "Aakasamlo Oka Tara",
-      "ano": 2026,
-      "data_lancamento": "2026-11-20",
-      "data_qualificacao": "",
-      "sinopse_pt": "",
-      "elenco": [
-        "Dulquer Salmaan",
-        "Satvika Veeravalli",
-        "Shruti Haasan",
-        "Ruhani Sharma",
-        "Swasika",
-        "మురళీ శర్మ",
-        "Gautham Vasudev Menon",
-        "Nassar"
-      ],
-      "diretor": "Pavan Sadineni",
+      "diretor": "Jesús Colmenar",
       "generos": [
         "Drama",
-        "Romance"
+        "Romance",
+        "Thriller"
       ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/lKgbxuLuupPgIUAw0Ren7ZlOHLg.jpg",
       "pais": [
-        "IN"
+        "ES",
+        "US"
       ],
       "idiomas": [
-        "te"
+        "es"
       ],
-      "duracao": 159,
+      "duracao": 108,
       "rt_critica": null,
       "rt_publico": null,
       "metacritic": null,
@@ -2956,22 +2963,22 @@
         "estado": "streaming",
         "servicos": [
           {
-            "nome": "Netflix",
+            "nome": "Amazon Prime Video",
             "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/gkBLKY6aHLKHmlyUlZW21l6hW4X.png"
+            "logo_url": "https://image.tmdb.org/t/p/w92/hZcSuXWwGHuXFqlxbDa4Vg4ry3S.png"
           },
           {
-            "nome": "Netflix Standard with Ads",
+            "nome": "Amazon Prime Video with Ads",
             "tipo": "assinatura",
-            "logo_url": "https://image.tmdb.org/t/p/w92/5LI5vushNklC7TYvvKit2uLZP38.png"
+            "logo_url": "https://image.tmdb.org/t/p/w92/qJ89rOiDeDFVbEwjTZv1QlCh0Ov.png"
           }
         ],
-        "link_br": "https://www.themoviedb.org/movie/1322273-akasm-lo-ok-tar/watch?locale=BR"
+        "link_br": "https://www.themoviedb.org/movie/1568060-perfectos-mentirosos/watch?locale=BR"
       },
       "links": {
-        "imdb": "https://www.imdb.com/title/tt33044571/",
-        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Aakasamlo%20Oka%20Tara",
-        "metacritic": "https://www.metacritic.com/search/Aakasamlo%20Oka%20Tara/"
+        "imdb": "https://www.imdb.com/title/tt18351090/",
+        "rotten_tomatoes": "https://www.rottentomatoes.com/search?search=Perfect%20Liars",
+        "metacritic": "https://www.metacritic.com/search/Perfect%20Liars/"
       }
     },
     {
@@ -3314,7 +3321,7 @@
         "Ação",
         "Thriller"
       ],
-      "poster_url": "https://image.tmdb.org/t/p/w500/iVYJbqGrAgwPAcihayklVRd7ZMF.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/2LX6pR3k44wXu2j2FgaTDB1Ulrz.jpg",
       "pais": [
         "IT",
         "US"
@@ -3322,7 +3329,7 @@
       "idiomas": [
         "en"
       ],
-      "duracao": 97,
+      "duracao": 95,
       "rt_critica": null,
       "rt_publico": null,
       "metacritic": null,
